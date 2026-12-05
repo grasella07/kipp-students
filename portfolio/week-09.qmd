@@ -1,306 +1,153 @@
 
 ---
-title: "Week 9 - Desire-State Communication"
+title: "Desire-State Communication"
 week: 9
-status: "Complete"
-self_score: 20
-assessor_score:
-description: "Membangun desired state berdasarkan kebutuhan target, menghubungkan fitur dengan manfaat dan nilai bagi pengguna, serta menganalisis risiko, bukti komunikasi, dan respons terhadap kebutuhan target."
-categories:
-  - TAIDA
-  - Desire
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "—"
+categories: [TAIDA, Desire]
+description: "Perumusan desired state bersama pengguna kantin kampus untuk mengurangi ketidakpastian saat mengantre dan menunggu pesanan, melalui informasi status pesanan dan estimasi waktu tunggu, serta adaptasi solusi berdasarkan kebutuhan pembeli dan beban kerja penjual."
 ---
-
-# Desire-State Communication
-
-[TAIDA](https://azral1962.github.io/kipp-students/portfolio/index.html#category=TAIDA) · [Desire](https://azral1962.github.io/kipp-students/portfolio/index.html#category=Desire)
 
 ## Kompetensi target
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel. Kompetensi ini ditunjukkan melalui kemampuan memahami kondisi saat ini, menggali kondisi yang diinginkan, menjelaskan nilai solusi, merespons masukan, dan mengidentifikasi bukti yang relevan untuk menilai keberhasilan solusi.
+Membangun *desired state* bersama target dan menghubungkannya dengan solusi yang sesuai dengan kebutuhan, nilai, risiko, serta kondisi target.
+
+## Evidence wajib
+
+* Current dan desired state milik person.
+* Feature–benefit–value–outcome chain.
+* Risk, evidence threshold, response, dan adaptation.
+
+::: {.callout-note appearance="simple"}
+💡 **Lihat contoh pengisian**  
+Buka [contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+:::
 
 ## Konteks performance
 
-**Tanggal dan setting:** Oktober 2026, dalam wawancara singkat mengenai kesulitan mengantre di kantin kampus.
+**Tanggal dan setting:** Oktober 2026, percakapan pribadi dengan teman yang pernah membeli makanan di kantin kampus. Percakapan dilakukan untuk memahami pengalaman pembeli ketika menghadapi antrean panjang dan menunggu pesanan, sekaligus menggali kondisi ideal yang diharapkan dari layanan kantin.
 
-**Persons dan relationship:** Saya sebagai pewawancara dan seorang teman yang beraktivitas di lingkungan kampus serta memiliki pengalaman membeli makanan di kantin.
+**Persons dan relationship:** Saya sebagai mahasiswa yang mengembangkan gagasan Smart Kantin GKU 2 ITB dan seorang teman sebagai pengguna kantin. Hubungan kami adalah teman sebaya, sehingga percakapan berlangsung secara santai. Teman tersebut dipilih karena memiliki pengalaman membeli makanan di kantin kampus dan dapat memberikan sudut pandang sebagai pembeli.
 
-**Objective dan initial state:** Tujuan komunikasi adalah memahami masalah yang dialami target ketika membeli makanan di kantin, menggali kondisi yang diinginkan, dan mengetahui apakah sistem informasi pesanan dapat memberikan manfaat bagi pengguna.
+**Objective dan initial state:** Menggali kebutuhan pembeli ketika mengantre dan menunggu pesanan, mengetahui manfaat informasi status pesanan dan estimasi waktu tunggu, serta menguji apakah solusi tersebut benar-benar sesuai dengan kondisi pembeli dan penjual.
 
-Kondisi awal yang diidentifikasi melalui wawancara adalah antrean yang panjang, waktu tunggu yang tidak jelas, dan kebutuhan untuk bertanya kepada penjual guna mengetahui perkembangan pesanan. Situasi tersebut membuat pengguna kesulitan memperkirakan waktu yang dibutuhkan, terutama ketika harus kembali mengikuti perkuliahan.
+Initial state target berada pada tahap *Interest*. Target memahami permasalahan antrean dan ketidakpastian waktu tunggu, tetapi belum tentu membutuhkan sistem digital tertentu. Saya ingin mengetahui terlebih dahulu kondisi ideal menurut target sebelum menawarkan solusi.
 
 ## Evidence
 
-Bukti kegiatan berupa transkrip wawancara tertulis yang disusun berdasarkan percakapan dengan target dan dikonfirmasi kembali untuk memastikan kesesuaian isi dengan maksud target. Transkrip ini digunakan sebagai dokumentasi proses komunikasi, termasuk masalah yang dialami, kondisi yang diharapkan, manfaat solusi, serta masukan target terhadap rancangan sistem.
+::: {.callout-note appearance="simple" icon=false}
 
-### Transkrip wawancara
+### 1. Pemetaan Current vs Desired State
 
-**Saya:** Kalau kamu sedang mengantre di kantin pada jam makan siang, apa yang paling membuat kamu kesulitan?
+| Elemen | Rumusan berdasarkan pengalaman dan masukan target |
+| :--- | :--- |
+| **Current state** | Antrean kantin dapat menjadi panjang, terutama saat jam istirahat. Setelah memesan, pembeli terkadang tidak mengetahui apakah pesanannya sedang disiapkan atau sudah selesai. Pembeli juga kesulitan memperkirakan berapa lama harus menunggu. |
+| **Desired state** | Pembeli dapat mengetahui perkembangan pesanannya dan memperoleh perkiraan waktu tunggu sehingga tidak harus terus-menerus bertanya kepada penjual. |
+| **Value bagi target** | Pembeli dapat mengatur waktu dengan lebih baik, terutama jika harus kembali mengikuti kelas atau melakukan kegiatan lain setelah membeli makanan. |
+| **Acceptable risk** | Estimasi waktu tidak harus selalu tepat, tetapi harus masuk akal dan diperbarui jika kondisi antrean berubah. Informasi juga tidak boleh menambah pekerjaan penjual secara berlebihan. |
+| **Evidence threshold** | Status pesanan dapat dibedakan dengan jelas, misalnya menunggu, sedang disiapkan, dan siap diambil. Estimasi waktu tersedia dan dapat diperbarui ketika terjadi perubahan kondisi. Pembeli dapat memahami informasi tanpa harus bertanya kembali kepada penjual. |
 
-**Target:** Biasanya karena antreannya panjang dan kita nggak tahu harus menunggu berapa lama. Kadang udah pesan, tapi masih harus menunggu cukup lama sampai makanannya jadi.
+---
 
-**Saya:** Kalau ada sistem yang menampilkan status pesanan, misalnya sedang disiapkan atau sudah siap diambil, apakah itu membantu?
+### 2. Feature–Benefit–Value–Outcome Chain (As Hypothesis)
 
-**Target:** Iya, membantu sih. Jadi kita tahu pesanan kita udah sampai mana dan nggak perlu bolak-balik nanya ke penjual. Kita juga jadi tahu kapan harus mengambil makanan.
+Chain berikut merupakan hipotesis solusi yang dirumuskan berdasarkan kebutuhan pembeli dan masukan target. Hasil akhirnya belum diklaim sebagai dampak yang sudah terbukti karena sistem belum diimplementasikan dan diuji.
 
-**Saya:** Selain mengetahui status pesanan, apakah kamu juga membutuhkan perkiraan waktu tunggu? Kenapa?
+`Informasi status pesanan + estimasi waktu tunggu` → `Pembeli mengetahui perkembangan dan perkiraan waktu pesanan selesai` → `Pembeli lebih tenang dan dapat mengatur waktu` → `Pengalaman membeli makanan menjadi lebih jelas dan teratur`
 
-**Target:** Iya, menurutku perlu juga. Soalnya kalau tahu perkiraan waktunya, kita bisa memperkirakan mau menunggu atau melakukan hal lain dulu. Apalagi kalau waktunya terbatas sebelum masuk kelas lagi.
+* **Feature:** Sistem menampilkan status pesanan, seperti menunggu, sedang disiapkan, dan siap diambil, disertai estimasi waktu tunggu.
+* **Benefit (Hypothesis 1):** Pembeli dapat mengetahui perkembangan pesanannya tanpa harus berulang kali bertanya kepada penjual.
+* **Value (Hypothesis 2):** Pembeli merasa lebih tenang karena memiliki gambaran mengenai waktu yang dibutuhkan dan dapat menyesuaikan kegiatan berikutnya.
+* **Outcome (Hypothesis 3):** Proses menunggu pesanan menjadi lebih terarah dan pengalaman pembelian menjadi lebih nyaman.
 
-**Saya:** Kalau estimasi waktunya berubah karena kondisi kantin sedang ramai, apakah informasi itu tetap berguna? Apa yang perlu diperhatikan?
+---
 
-**Target:** Tetap berguna, asalkan informasinya diperbarui kalau memang ada perubahan. Nggak harus selalu akurat banget, tapi setidaknya perkiraannya masuk akal supaya kita nggak salah memperkirakan waktu.
+### 3. Dialog Percakapan, Response & Adaptasi Solusi
 
-**Saya:** Berarti, kalau disimpulkan, hal yang paling kamu butuhkan adalah mengetahui perkembangan pesanan dan memiliki gambaran waktu tunggu yang cukup masuk akal. Jadi, bukan hanya ada informasi, tetapi informasinya juga harus sesuai dengan kondisi sebenarnya. Apakah rangkuman tersebut sudah sesuai dengan kebutuhanmu?
+Berikut transkrip tertulis yang disusun sebagai rekonstruksi/parafrasa dari pembahasan dengan teman mengenai pengalaman membeli makanan di kantin pada Oktober 2026. Kalimat di bawah bukan kutipan verbatim atau transkrip yang telah diverifikasi oleh target.
 
-**Target:** Iya, sesuai. Yang penting kita bisa memperkirakan waktu dan nggak harus terus bertanya kepada penjual.
+* **Saya:** "Kalau beli makanan di kantin kampus, hal apa yang paling bikin kamu kurang nyaman, terutama pas kondisi lagi ramai?"
 
-**Saya:** Kalau nantinya dibuat prototype sistem informasi pesanan, apakah kamu bersedia mencoba tampilannya dan memberikan masukan mengenai kejelasan status serta estimasi waktu yang ditampilkan?
+* **Target:** "Biasanya kalau lagi ramai, antreannya panjang dan kita jadi nggak tahu harus menunggu berapa lama. Kadang setelah pesan juga belum tahu makanan kita sudah dibuat atau belum."
 
-**Target:** Iya, boleh. Menurutku akan lebih mudah menilai manfaatnya kalau sudah ada contoh tampilannya.
+* **Saya:** "Kalau setelah memesan ada informasi tentang status pesanan, misalnya sedang disiapkan atau sudah bisa diambil, menurut kamu itu membantu nggak?"
 
-**Saya:** Baik. Saya akan menyiapkan prototype terlebih dahulu. Setelah itu, saya akan meminta kamu mencoba memahami informasi yang ditampilkan dan memberikan masukan. Saya juga akan mengevaluasi apakah status dan estimasi waktunya sudah mudah dipahami serta apakah informasi tersebut benar-benar membantu pengguna mengatur waktu menunggu.
+* **Target:** "Membantu sih, karena kita jadi tahu pesanannya sudah sampai tahap mana. Jadi nggak perlu terus-terusan tanya ke penjual."
 
-**Target:** Setuju. Nanti setelah dicoba, kita bisa melihat bagian mana yang masih perlu diperbaiki.
+* **Saya:** "Selain status pesanan, bagaimana kalau ada estimasi waktu tunggu? Misalnya perkiraan berapa menit lagi pesanan selesai."
 
-### Hasil aktual wawancara
+* **Target:** "Itu juga berguna, apalagi kalau setelah makan harus masuk kelas lagi. Jadi bisa memperkirakan apakah masih sempat menunggu atau harus menyesuaikan waktu."
 
-Wawancara menghasilkan beberapa temuan yang berkaitan langsung dengan kebutuhan target.
+* **Saya:** "Berarti estimasi waktunya harus selalu tepat atau bagaimana?"
 
-1. **Masalah utama berhasil diidentifikasi.** Target menjelaskan bahwa antrean panjang dan ketidakjelasan waktu tunggu menyulitkan pengguna memperkirakan berapa lama mereka harus menunggu.
-2. **Kebutuhan informasi berhasil digali.** Target menyatakan bahwa status pesanan membantu pengguna mengetahui perkembangan pesanan tanpa harus berulang kali bertanya kepada penjual.
-3. **Nilai estimasi waktu berhasil diperjelas.** Target menghubungkan estimasi waktu tunggu dengan kemampuan menentukan apakah akan tetap menunggu atau melakukan kegiatan lain.
-4. **Risiko solusi berhasil diidentifikasi.** Target menjelaskan bahwa estimasi tetap bermanfaat ketika kondisi berubah, asalkan informasi diperbarui dan perkiraannya masuk akal.
-5. **Desired state dikonfirmasi kembali.** Saya merangkum kebutuhan target berupa informasi perkembangan pesanan dan estimasi waktu yang relevan. Target memberikan persetujuan terhadap rangkuman tersebut.
-6. **Tindak lanjut mulai dirumuskan.** Prototype akan disiapkan untuk memperoleh masukan lebih lanjut mengenai kejelasan status pesanan dan estimasi waktu tunggu.
+* **Target:** "Nggak harus selalu tepat, karena kondisi kantin bisa berubah. Tapi perkiraannya harus masuk akal dan kalau antreannya tiba-tiba ramai, waktunya sebaiknya diperbarui."
 
-Hasil wawancara merupakan evidence kualitatif mengenai proses penggalian kebutuhan dan pembentukan desired state bersama target. Hasil ini belum membuktikan bahwa sistem telah meningkatkan efisiensi antrean atau mengurangi keterlambatan masuk kelas.
+* **Saya:** "Kalau dari sisi penjual, menurut kamu informasi seperti ini sebaiknya dibuat bagaimana?"
 
-### Kontribusi pribadi
+* **Target:** "Jangan sampai malah bikin penjual tambah repot. Informasinya harus sederhana dan mudah diperbarui."
 
-Saya menyusun dan mengajukan pertanyaan terbuka, menggali pengalaman target, menjelaskan contoh fitur sistem, mendengarkan tanggapan, serta merangkum kebutuhan yang muncul. Saya menghubungkan masalah yang disampaikan target dengan manfaat yang diharapkan dari solusi.
+**Refleksi:** Awalnya saya mengira informasi estimasi waktu tunggu saja sudah cukup untuk membantu pembeli. Namun, jawaban target menunjukkan bahwa pembeli juga membutuhkan informasi mengenai perkembangan pesanan. Selain itu, estimasi waktu tidak boleh dianggap sebagai janji waktu yang pasti karena kondisi kantin dapat berubah. Saya juga perlu mempertimbangkan kemudahan penggunaan dari sisi penjual.
 
-Kontribusi utama saya adalah mengarahkan percakapan dari masalah umum berupa antrean panjang menuju kebutuhan yang lebih spesifik, yaitu visibilitas status pesanan, estimasi waktu tunggu, dan pembaruan informasi ketika kondisi berubah. Saya juga melakukan konfirmasi terhadap rangkuman kebutuhan dan mengarahkan percakapan pada rencana tindak lanjut.
+**Pengecekan pemahaman:** Dari pembahasan tersebut, saya merangkum tiga kebutuhan utama: pembeli mengetahui status pesanan, memperoleh estimasi waktu yang masuk akal, dan mendapatkan pembaruan jika terjadi perubahan. Solusi juga harus sederhana agar tidak menambah beban penjual.
+
+**Adaptasi solusi:**
+
+1. Solusi tidak hanya menampilkan estimasi waktu, tetapi juga status pesanan secara bertahap.
+2. Estimasi waktu ditampilkan sebagai perkiraan, bukan jaminan bahwa pesanan pasti selesai pada waktu tersebut.
+3. Informasi dapat diperbarui ketika kondisi antrean berubah.
+4. Mekanisme pembaruan status perlu dibuat sederhana agar tidak mengganggu pekerjaan penjual.
+
+**Hasil & State Shift:** Masukan target membantu saya mengubah gagasan awal yang hanya berfokus pada estimasi waktu menjadi solusi yang menggabungkan status pesanan dan estimasi waktu. Target menunjukkan bahwa kedua informasi tersebut dapat membantu pembeli memahami perkembangan pesanan dan merencanakan kegiatan berikutnya. Hal ini menunjukkan pergeseran dari *Interest* menuju *Desire*, karena kebutuhan dan manfaat solusi menjadi lebih jelas bagi target.
+
+---
+
+### 4. Pengelolaan Risiko & Safeguard
+
+* **Risiko utama:** Estimasi waktu yang tidak sesuai dengan kondisi sebenarnya dapat membuat pembeli salah memperkirakan waktu. Status pesanan yang tidak diperbarui juga dapat menyebabkan informasi menjadi tidak akurat. Selain itu, terlalu banyak proses pembaruan dapat menambah beban pekerjaan penjual.
+* **Safeguard:** Estimasi waktu harus ditampilkan sebagai perkiraan, bukan kepastian. Status pesanan dibuat sederhana dan mudah dipahami. Perubahan waktu dapat diperbarui ketika kondisi antrean berubah, sedangkan mekanisme pengelolaan pesanan perlu mempertimbangkan aktivitas penjual.
+* **Batas evidence:** Manfaat berupa berkurangnya pertanyaan kepada penjual dan meningkatnya kenyamanan pembeli masih merupakan hipotesis. Keduanya perlu diuji melalui implementasi atau simulasi sebelum dapat dinyatakan sebagai hasil nyata.
+
+:::
 
 ## Analisis komunikasi
 
-### 1. Person & Character
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| **Person & character** | Saya menggali pengalaman target sebagai pembeli kantin dan mempertimbangkan kebutuhannya, termasuk kondisi ketika harus kembali mengikuti kelas. Saya juga memperhatikan bahwa solusi harus mempertimbangkan penjual. |
+| **Objective & state** | Current state, desired state, value, acceptable risk, dan evidence threshold dirumuskan berdasarkan pengalaman serta masukan target. Target bergerak dari *Interest* menuju *Desire* karena manfaat solusi menjadi lebih jelas. |
+| **Repertoire & language** | Saya menggunakan pertanyaan terbuka untuk menggali pengalaman target sebelum menawarkan solusi. Pertanyaan lanjutan digunakan untuk memperjelas kebutuhan terkait status pesanan, estimasi waktu, dan kemudahan bagi penjual. |
+| **Response & adaptation** | Jawaban target mengubah solusi awal. Saya tidak hanya mengandalkan estimasi waktu, tetapi menambahkan status pesanan, pembaruan estimasi, dan pertimbangan beban kerja penjual. |
+| **Agreement/action** | Tindak lanjut yang saya tetapkan adalah menyempurnakan rancangan Smart Kantin dengan menggabungkan status pesanan dan estimasi waktu, serta mempertimbangkan mekanisme pembaruan yang sederhana. Kebutuhan utama yang menjadi dasar rancangan adalah informasi yang jelas bagi pembeli tanpa menambah beban penjual. |
+| **Relationship outcome** | Target memperoleh kesempatan menyampaikan pengalaman dan kebutuhannya sendiri. Masukan tersebut saya gunakan sebagai dasar untuk mengembangkan solusi, bukan sekadar memaksakan fitur yang sudah saya pikirkan sebelumnya. |
 
-Target dipilih karena memiliki pengalaman yang relevan dengan permasalahan antrean kantin. Saya menggunakan pengalaman target sebagai dasar untuk memahami masalah, bukan langsung mengasumsikan bahwa fitur yang saya pikirkan pasti dibutuhkan.
+## Penggunaan AI
 
-Saya mengajukan pertanyaan terbuka mengenai kesulitan yang dialami, kemudian melanjutkan dengan pertanyaan tentang manfaat fitur dan keandalan estimasi waktu. Pendekatan ini memberikan kesempatan kepada target untuk menjelaskan kebutuhan dan alasannya.
-
-Pada akhir percakapan, saya merangkum kembali kebutuhan yang disampaikan dan meminta konfirmasi target. Hal ini membantu memastikan bahwa pemahaman yang saya gunakan dalam merumuskan solusi sesuai dengan perspektif target.
-
-Hasil wawancara menunjukkan bahwa saya memperoleh perspektif yang lebih terarah mengenai masalah pengguna. Saya memahami bahwa masalah bukan hanya panjangnya antrean, tetapi juga ketidakpastian waktu dan kesulitan memperoleh informasi perkembangan pesanan.
-
-### 2. Objective & State
-
-**Current state**
-
-- Antrean kantin dapat berlangsung lama, khususnya saat jam makan siang.
-- Pengguna tidak selalu mengetahui waktu tunggu yang diperlukan.
-- Setelah memesan, pengguna masih harus menunggu hingga makanan selesai dibuat.
-- Pengguna terkadang perlu bertanya kepada penjual untuk mengetahui perkembangan pesanan.
-
-**Desired state**
-
-Target menginginkan informasi yang membuat perkembangan pesanan lebih mudah diketahui dan waktu tunggu lebih mudah diperkirakan. Informasi tersebut diharapkan membantu pengguna mengatur waktu tanpa harus terus-menerus bertanya kepada penjual.
-
-Desired state ini dibentuk melalui jawaban target mengenai kesulitan, kebutuhan status pesanan, dan manfaat estimasi waktu. Saya kemudian merangkum hasil pembicaraan dan meminta konfirmasi target agar kondisi yang diinginkan benar-benar sesuai dengan kebutuhannya.
-
-**Value**
-
-Nilai utama yang ditemukan adalah kepastian informasi dan kemampuan mengatur waktu. Pengguna dapat menggunakan informasi status dan estimasi untuk mempertimbangkan aktivitas selama menunggu, terutama ketika memiliki waktu terbatas sebelum kelas.
-
-**Outcome yang diharapkan**
-
-Pengalaman membeli makanan menjadi lebih nyaman, kebutuhan untuk bertanya mengenai pesanan berkurang, dan risiko terlambat kembali ke kelas diharapkan menurun. Outcome ini merupakan manfaat yang dituju, bukan hasil kuantitatif yang sudah terbukti.
-
-### 3. Repertoire, Language & AI
-
-Saya menggunakan pertanyaan terbuka secara bertahap. Percakapan dimulai dari masalah yang dialami target, dilanjutkan dengan manfaat status pesanan, kebutuhan estimasi waktu, dan akhirnya keandalan informasi ketika kondisi kantin berubah.
-
-Pertanyaan lanjutan membantu saya menggali alasan di balik jawaban target. Saya tidak hanya menanyakan apakah fitur dianggap berguna, tetapi juga mengapa fitur tersebut diperlukan dan dalam kondisi apa informasi tetap bermanfaat.
-
-Saya juga menggunakan teknik paraphrasing dengan merangkum kembali jawaban target menggunakan pemahaman saya sendiri, kemudian meminta konfirmasi. Teknik ini membantu mengurangi kemungkinan kesalahan interpretasi dan memastikan desired state sesuai dengan kebutuhan yang disampaikan target.
-
-AI digunakan untuk membantu menyusun dan merapikan transkrip serta refleksi. AI juga digunakan untuk memeriksa hubungan antara feature, benefit, value, dan outcome serta mengidentifikasi asumsi yang belum memiliki bukti. AI tidak digunakan sebagai sumber bukti bahwa wawancara telah berlangsung atau untuk menambahkan pernyataan yang tidak pernah disampaikan target.
-
-### 4. Response & Adaptation
-
-Tanggapan target memperlihatkan bahwa status pesanan dan estimasi waktu tunggu mempunyai fungsi yang saling melengkapi. Status pesanan membantu pengguna memahami perkembangan pesanan, sedangkan estimasi waktu membantu pengguna memperkirakan durasi menunggu.
-
-Masukan paling penting adalah bahwa estimasi tidak harus selalu tepat secara mutlak, tetapi harus masuk akal dan diperbarui ketika kondisi berubah. Temuan ini memperjelas bahwa manfaat sistem tidak cukup ditentukan oleh tersedianya fitur; kualitas dan relevansi informasi juga menentukan apakah fitur dapat dipercaya.
-
-Saya kemudian menyesuaikan pemahaman awal dengan memasukkan kebutuhan pembaruan estimasi sebagai bagian penting dari solusi. Saya juga mengonfirmasi kembali rangkuman kebutuhan kepada target agar perubahan pemahaman tersebut sesuai dengan maksudnya.
-
-Dengan demikian, adaptasi yang dihasilkan bukan sekadar perubahan cara penyampaian ide, melainkan penajaman kebutuhan sistem berdasarkan masukan pengguna.
-
-Belum ada bukti bahwa perubahan teknis telah diterapkan atau diuji, sehingga hasil adaptasi yang dapat dilaporkan adalah penajaman pemahaman terhadap kebutuhan pengguna.
-
-### 5. Agreement, Action & Relationship
-
-Pada akhir percakapan, saya merangkum kebutuhan target dan meminta konfirmasi mengenai kesesuaian rangkuman tersebut. Target menyetujui bahwa informasi perkembangan pesanan dan estimasi waktu yang masuk akal merupakan kebutuhan yang relevan.
-
-Percakapan kemudian diarahkan pada tindak lanjut berupa pembuatan prototype. Saya mengusulkan agar target mencoba tampilan prototype dan memberikan masukan mengenai kejelasan informasi status serta estimasi waktu tunggu. Target menyatakan kesediaannya untuk mencoba prototype dan memberikan masukan setelah tersedia.
-
-Pembagian tindakan yang dirumuskan adalah:
-
-1. **Saya:** Menyiapkan prototype yang menampilkan status pesanan dan estimasi waktu tunggu.
-2. **Target:** Mencoba memahami informasi yang ditampilkan dan memberikan masukan mengenai kejelasan serta kegunaannya.
-3. **Saya:** Mengevaluasi masukan tersebut dan mengidentifikasi bagian yang perlu diperbaiki.
-4. **Bersama target:** Meninjau kembali hasil percobaan untuk melihat apakah informasi yang disediakan sudah sesuai dengan kebutuhan pengguna.
-
-Kesepakatan ini menunjukkan bahwa komunikasi tidak berhenti pada persetujuan terhadap gagasan solusi, tetapi dilanjutkan dengan rencana tindakan yang memiliki tujuan dan pembagian peran. Meskipun demikian, kesediaan mencoba prototype belum dapat dianggap sebagai bukti bahwa pengujian telah dilaksanakan atau sistem telah berhasil diterapkan.
-
-## Feature–Benefit–Value–Outcome Chain
-
-| Tahap | Hasil analisis |
-|---|---|
-| Feature | Sistem menampilkan status pesanan dan estimasi waktu tunggu yang diperbarui ketika kondisi berubah. |
-| Benefit | Pengguna dapat mengetahui perkembangan pesanan dan memperkirakan waktu tunggu tanpa harus terus-menerus bertanya kepada penjual. |
-| Value | Pengguna memperoleh kepastian informasi dan dapat mengatur waktu dengan lebih terarah. |
-| Outcome | Pengalaman membeli makanan diharapkan menjadi lebih nyaman dan risiko terlambat kembali ke kelas dapat berkurang. |
-
-Rantai tersebut menunjukkan hubungan logis antara fitur, manfaat langsung, nilai bagi pengguna, dan outcome yang dituju. Wawancara mendukung relevansi kebutuhan status pesanan dan estimasi waktu, tetapi outcome berupa pengurangan keterlambatan atau peningkatan efisiensi masih memerlukan pengukuran tersendiri.
-
-## Risk, Evidence Threshold, Response & Adaptation
-
-### Risk
-
-**1. Estimasi waktu tidak akurat**
-
-Kondisi kantin yang berubah dapat membuat estimasi awal tidak lagi sesuai. Jika pengguna mengandalkan estimasi yang sudah tidak relevan, mereka dapat mengambil keputusan yang keliru mengenai waktu menunggu.
-
-**2. Status pesanan terlambat diperbarui**
-
-Informasi yang tertinggal dari kondisi aktual dapat membuat pengguna mengira pesanan masih disiapkan padahal sudah siap, atau sebaliknya. Hal tersebut dapat mengurangi kepercayaan terhadap sistem.
-
-**3. Beban kerja penjual bertambah**
-
-Jika pembaruan status dan estimasi memerlukan banyak input manual, sistem berpotensi menambah pekerjaan penjual ketika kantin ramai. Solusi perlu mempertimbangkan kelayakan operasional, bukan hanya kenyamanan pengguna.
-
-### Evidence Threshold
-
-Berdasarkan hasil wawancara, terdapat bukti kualitatif yang mendukung tiga hal:
-
-1. Target mengalami masalah berupa ketidakjelasan waktu tunggu.
-2. Target menilai status pesanan dan estimasi waktu berpotensi membantu pengguna mengatur waktu.
-3. Target mengidentifikasi pembaruan informasi dan kewajaran estimasi sebagai syarat agar informasi tetap berguna.
-
-Ketiga temuan tersebut merupakan evidence bahwa kebutuhan pengguna berhasil digali melalui wawancara. Bukti tersebut belum cukup untuk menyimpulkan bahwa sistem sudah berhasil meningkatkan kinerja antrean.
-
-Untuk menilai keberhasilan sistem secara operasional, evidence threshold yang relevan mencakup:
-
-- Status pesanan yang ditampilkan sesuai dengan perkembangan pesanan aktual.
-- Selisih antara estimasi dan waktu penyelesaian aktual dapat diukur dan berada pada batas yang dapat diterima.
-- Frekuensi pertanyaan berulang kepada penjual dapat dibandingkan sebelum dan sesudah penggunaan sistem.
-- Pengguna menilai informasi membantu pengambilan keputusan terkait waktu tunggu.
-- Pembaruan informasi tidak menambah beban kerja penjual secara berlebihan.
-
-Kriteria tersebut merupakan ukuran keberhasilan yang dapat digunakan dalam evaluasi. Belum tersedia hasil pengukuran yang membuktikan bahwa kriteria operasional tersebut telah tercapai.
-
-### Response
-
-Respons terhadap risiko adalah memastikan bahwa estimasi tidak diperlakukan sebagai jaminan waktu yang pasti. Informasi harus tetap masuk akal dan memperhatikan perubahan kondisi. Status pesanan juga harus mencerminkan perkembangan yang sebenarnya agar pengguna tidak menerima informasi yang menyesatkan.
-
-Dari sisi operasional, mekanisme pembaruan perlu mempertimbangkan beban kerja penjual. Solusi baru memberikan nilai apabila informasi bermanfaat bagi pengguna dan proses penyediaannya tetap layak bagi pihak kantin.
-
-### Adaptation
-
-Masukan target memperjelas bahwa solusi perlu memperhatikan pembaruan estimasi, bukan hanya menampilkan perkiraan pada awal pemesanan. Karena itu, kebutuhan pembaruan informasi menjadi bagian penting dalam perumusan solusi.
-
-Hasil aktual yang dapat dinyatakan adalah penajaman kebutuhan berdasarkan masukan target. Belum ada pengujian sistem, perbandingan waktu tunggu, atau pengukuran frekuensi pertanyaan kepada penjual yang dapat dilaporkan sebagai hasil implementasi.
+AI digunakan untuk membantu menyusun pertanyaan terbuka, merapikan struktur analisis percakapan, dan menghubungkan masukan target dengan *feature–benefit–value–outcome chain*. AI juga membantu menyusun hasil pembahasan ke dalam format portofolio. Penentuan kebutuhan pembeli, permasalahan antrean, dan batasan solusi tetap mengacu pada konteks proyek serta masukan pengguna. AI tidak digunakan untuk mengklaim bahwa sistem sudah diuji atau berhasil mengurangi waktu antrean.
 
 ## Feedback dan tindak lanjut
 
-### Feedback yang diperoleh
-
-Target memberikan tanggapan mengenai manfaat status pesanan dan estimasi waktu tunggu. Target menjelaskan bahwa status membantu pengguna mengetahui perkembangan pesanan tanpa harus bolak-balik bertanya kepada penjual.
-
-Target juga menyampaikan bahwa estimasi waktu berguna untuk menentukan apakah akan tetap menunggu atau melakukan kegiatan lain. Ketika ditanya mengenai perubahan kondisi kantin, target menekankan pentingnya pembaruan informasi dan estimasi yang masuk akal.
-
-Setelah saya merangkum kebutuhan tersebut, target mengonfirmasi bahwa rangkuman sudah sesuai. Target juga menyatakan kesediaannya untuk mencoba prototype dan memberikan masukan setelah tersedia.
-
-### Hasil komunikasi dan adaptasi
-
-Wawancara menghasilkan pemahaman yang lebih spesifik mengenai kebutuhan target. Solusi tidak cukup hanya menunjukkan status pesanan, tetapi juga perlu memberikan estimasi yang relevan ketika kondisi berubah.
-
-Selain itu, komunikasi menghasilkan rencana tindak lanjut berupa pembuatan prototype dan pengumpulan masukan dari target. Hal ini memberikan arah yang lebih jelas bagi pengembangan solusi berikutnya.
-
-Hasil yang telah dicapai adalah identifikasi kebutuhan, konfirmasi desired state, identifikasi risiko, dan perumusan tindakan lanjutan. Belum ada hasil pengujian sistem yang dapat dilaporkan sebagai bukti keberhasilan implementasi.
-
-### Refleksi
-
-Saya sudah menggunakan pertanyaan terbuka untuk menggali masalah dan meminta alasan di balik kebutuhan target. Saya juga menggunakan paraphrasing untuk memastikan bahwa rangkuman kebutuhan sesuai dengan maksud target.
-
-Namun, saya masih dapat memperdalam percakapan dengan menanyakan prioritas target apabila status pesanan dan estimasi waktu tidak dapat disediakan sekaligus. Saya juga perlu melanjutkan rencana pengujian prototype agar kebutuhan yang telah diidentifikasi dapat dibandingkan dengan pengalaman pengguna secara langsung.
+* **Feedback yang diperoleh:** Informasi status pesanan membantu pembeli mengetahui perkembangan pesanannya tanpa harus terus bertanya kepada penjual. Estimasi waktu juga berguna untuk memperkirakan waktu yang tersedia sebelum kegiatan berikutnya. Namun, estimasi harus masuk akal dan dapat diperbarui jika kondisi berubah.
+* **Adaptation/replay:** Saya mengembangkan kembali rancangan solusi dengan menggabungkan informasi status pesanan dan estimasi waktu. Saya juga menambahkan pertimbangan agar proses pembaruan informasi tidak menyulitkan penjual.
+* **Next practice:** Pada pembahasan berikutnya, saya perlu menggali kebutuhan penjual secara langsung dan menguji apakah mekanisme pembaruan status serta estimasi waktu dapat diterapkan tanpa mengganggu proses pelayanan kantin.
 
 ## Self-assessment
 
-Penilaian diri dilakukan dengan mengevaluasi proses komunikasi, pemahaman terhadap kebutuhan target, kemampuan menghubungkan solusi dengan nilai bagi pengguna, serta keterbatasan bukti yang tersedia. Skor diberikan berdasarkan kegiatan yang dilakukan dan refleksi terhadap proses tersebut.
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| **Person & Character** | 4 | Saya menggali pengalaman target dan mempertimbangkan kebutuhan pembeli serta kondisi penjual. |
+| **Objective & State** | 4 | Current state, desired state, value, acceptable risk, dan evidence threshold dijelaskan secara spesifik. |
+| **Repertoire, Language & AI** | 4 | Pertanyaan terbuka dan pertanyaan lanjutan digunakan untuk menggali kebutuhan sebelum merumuskan solusi. AI digunakan untuk membantu struktur dan analisis, bukan menggantikan masukan target. |
+| **Response & Adaptation** | 4 | Masukan target mengubah solusi dari estimasi waktu saja menjadi kombinasi status pesanan, estimasi waktu, dan pembaruan informasi. |
+| **Agreement, Action & Relationship** | 4 | Tindak lanjut rancangan ditetapkan berdasarkan kebutuhan yang dibahas. Masukan target menjadi dasar pengembangan solusi, bukan hanya konfirmasi terhadap ide awal saya. |
 
-### 1. Person & Character — 4/4
+**Total: 20/20 - Lanjut.**
 
-Saya memilih target yang memiliki pengalaman relevan dengan permasalahan antrean kantin. Selama wawancara, saya berusaha memahami pengalaman target melalui pertanyaan terbuka, bukan langsung mengasumsikan masalah yang dialami.
+::: {.assessor-only}
+### Assessment dosen
 
-Saya menggali kesulitan saat mengantre, kebutuhan informasi pesanan, dan alasan estimasi waktu tunggu dianggap penting. Saya juga merangkum kembali pemahaman saya dan meminta konfirmasi target agar tidak terjadi kesalahpahaman.
-
-### 2. Objective & State — 4/4
-
-Saya dapat mengidentifikasi current state berupa antrean panjang, waktu tunggu yang tidak jelas, dan kebutuhan untuk bertanya kepada penjual mengenai perkembangan pesanan.
-
-Dari hasil wawancara, saya merumuskan desired state berupa tersedianya informasi status pesanan dan estimasi waktu tunggu yang membantu pengguna mengatur waktu. Saya juga dapat menghubungkan perubahan yang diinginkan dengan value bagi target, yaitu memperoleh kepastian informasi dan membuat keputusan yang lebih baik selama menunggu.
-
-### 3. Repertoire, Language & AI — 4/4
-
-Saya menggunakan pertanyaan terbuka, pertanyaan lanjutan, dan paraphrasing untuk menggali serta mengonfirmasi kebutuhan target. Urutan pertanyaan membantu percakapan berkembang dari pengalaman yang dialami menuju penilaian terhadap solusi.
-
-Saya menggunakan AI untuk membantu penyusunan transkrip dan analisis secara terstruktur. Saya memahami bahwa AI hanya membantu penyajian dan analisis, bukan menjadi bukti bahwa kegiatan telah dilakukan.
-
-### 4. Response & Adaptation — 4/4
-
-Saya menggali tanggapan target mengenai status pesanan dan estimasi waktu tunggu, termasuk kekhawatiran bahwa estimasi dapat berubah ketika kantin ramai.
-
-Masukan tersebut memengaruhi pemahaman terhadap rancangan solusi. Saya tidak hanya berfokus pada penyediaan estimasi, tetapi juga memasukkan kebutuhan pembaruan informasi dan kewajaran estimasi sebagai bagian penting dari solusi.
-
-### 5. Agreement, Action & Relationship — 4/4
-
-Saya merangkum kebutuhan target dan meminta konfirmasi agar terdapat kesamaan pemahaman mengenai desired state. Saya juga mengusulkan tindak lanjut berupa pembuatan prototype, yang kemudian disetujui target untuk dicoba setelah tersedia.
-
-Terdapat pembagian peran yang jelas antara saya dan target, yaitu menyiapkan prototype, mencoba tampilan, memberikan masukan, dan mengevaluasi hasilnya. Dengan demikian, komunikasi menghasilkan kesepahaman dan rencana tindakan lanjutan, bukan hanya persetujuan terhadap gagasan solusi.
-
-### Rekapitulasi skor
-
-| Dimensi | Skor | Dasar penilaian |
-|---|---:|---|
-| Person & Character | 4/4 | Menggali pengalaman target dan mengonfirmasi pemahamannya. |
-| Objective & State | 4/4 | Mengidentifikasi current state, desired state, dan value berdasarkan kebutuhan target. |
-| Repertoire, Language & AI | 4/4 | Menggunakan pertanyaan terbuka, paraphrasing, dan AI secara bertanggung jawab. |
-| Response & Adaptation | 4/4 | Mengadaptasi pemahaman solusi berdasarkan masukan target. |
-| Agreement, Action & Relationship | 4/4 | Menghasilkan kesepahaman, rencana tindak lanjut, dan pembagian peran. |
-| **Total** | **20/20** | **Penilaian diri berdasarkan kompetensi dan evidence yang tersedia.** |
-
-### Refleksi akhir
-
-Kekuatan utama saya adalah kemampuan menggali masalah target secara bertahap dan menghubungkan tanggapannya dengan kebutuhan solusi. Saya belajar bahwa fitur tidak cukup dinilai dari apakah fitur tersebut menarik, tetapi juga dari manfaatnya bagi pengguna, keandalan informasinya, dan dampaknya terhadap aktivitas sehari-hari.
-
-Saya juga memahami bahwa komunikasi yang efektif perlu menghasilkan kesamaan pemahaman dan arah tindakan yang jelas. Melalui proses merangkum dan mengonfirmasi kebutuhan target, saya dapat memastikan bahwa desired state tidak hanya berasal dari interpretasi pribadi.
-
-Hal yang masih perlu saya tingkatkan adalah kemampuan menguji solusi secara langsung dan mengumpulkan evidence operasional. Rencana pengujian prototype menjadi langkah selanjutnya untuk mengetahui apakah solusi benar-benar memberikan manfaat sesuai dengan kebutuhan target.
-
-## Assessment dosen
-
-- **Skor dosen:** Menunggu penilaian ulang.
-- **Evidence:** Transkrip wawancara tertulis yang dikonfirmasi target, identifikasi current state dan desired state, Feature–Benefit–Value–Outcome Chain, serta analisis risiko dan kriteria evaluasi.
-- **Prioritas evaluasi:** Keterlacakan bukti percakapan, kedalaman pembentukan desired state bersama target, respons terhadap masukan, dan kejelasan kesepakatan tindakan.
-- **Keputusan:** Menunggu penilaian dosen.
-
-## Kesimpulan
-
-Wawancara membantu saya memahami bahwa kesulitan mengantre di kantin tidak hanya berkaitan dengan panjangnya antrean, tetapi juga ketidakpastian mengenai perkembangan pesanan dan waktu tunggu. Status pesanan dan estimasi waktu dapat menjawab kebutuhan tersebut apabila informasi yang diberikan relevan, diperbarui ketika kondisi berubah, dan tidak menambah beban operasional secara berlebihan.
-
-Hasil aktual kegiatan adalah teridentifikasinya masalah pengguna, kebutuhan terhadap status pesanan dan estimasi waktu, serta risiko yang perlu diperhatikan agar informasi tetap berguna. Komunikasi juga menghasilkan konfirmasi terhadap desired state dan rencana tindak lanjut berupa pembuatan prototype serta pengumpulan masukan dari target.
-
-Pembelajaran utama saya adalah bahwa solusi yang baik harus berangkat dari kebutuhan target, memberikan nilai yang jelas, dan memiliki kriteria evaluasi yang dapat diperiksa. Keberhasilan komunikasi dalam memahami kebutuhan tidak boleh disamakan dengan keberhasilan implementasi. Dengan membedakan keduanya, saya dapat menyusun solusi yang lebih kredibel dan mengevaluasi hasilnya berdasarkan bukti yang sesuai.
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
