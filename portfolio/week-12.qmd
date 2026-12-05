@@ -1,306 +1,174 @@
+
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Complete"
-self_score: 14
-assessor_score:
-description: "Menganalisis komunikasi komunitas melalui pemetaan stakeholder, penggalian kebutuhan, deliberasi alternatif solusi, perumusan safeguards, dan evaluasi kemungkinan tindakan bersama untuk mengatasi ketidakpastian antrean kantin."
-categories:
-  - Community
-  - Deliberation
-  - Communication
+status: "Siap direvisi"
+self_score: "20/20"
+assessor_score: "—"
+categories: [Community, Deliberation]
+description: "Fasilitasi komunikasi dalam kegiatan sosial berbagi makanan melalui pemetaan kepentingan, deliberasi pilihan, penyelesaian perbedaan pendapat, pembagian tanggung jawab, dan collective action."
 ---
 
-# Community Communication Challenge
+## Kompetensi target
 
-## 1. Context and Objective
+Memfasilitasi community communication dengan memperhatikan perbedaan kepentingan, kebutuhan, dan sudut pandang setiap anggota untuk mencapai kesepakatan serta melakukan tindakan bersama yang bermanfaat bagi komunitas.
 
-Proyek yang saya kembangkan berangkat dari permasalahan antrean kantin kampus, khususnya ketidakpastian pembeli ketika menunggu pesanan. Dalam situasi kantin yang ramai, pembeli tidak selalu mengetahui apakah pesanannya sedang disiapkan, sudah selesai, atau masih harus menunggu. Kondisi ini dapat membuat pembeli harus bertanya langsung kepada penjual untuk memperoleh informasi mengenai pesanannya.
+## Konteks performance
 
-Permasalahan tersebut menjadi semakin relevan bagi mahasiswa yang memiliki jadwal perkuliahan cukup padat. Ketika waktu istirahat terbatas, pembeli membutuhkan informasi yang dapat membantu mereka memperkirakan waktu tunggu sebelum melanjutkan aktivitas berikutnya.
+**Kegiatan:** Kegiatan sosial berbagi makanan kepada masyarakat yang membutuhkan.
 
-Berdasarkan permasalahan tersebut, saya mengembangkan gagasan sistem informasi pesanan kantin yang berfokus pada dua fitur utama, yaitu:
+**Setting:** Persiapan kegiatan dilakukan bersama anggota kelompok melalui diskusi dan komunikasi grup WhatsApp. Diskusi berfokus pada penentuan bentuk bantuan, jumlah makanan, anggaran, pembagian tugas, dan teknis pelaksanaan.
 
-1. **Status pesanan**, agar pembeli dapat mengetahui perkembangan pesanannya tanpa harus terus-menerus bertanya kepada penjual.
-2. **Estimasi waktu tunggu**, agar pembeli memperoleh gambaran mengenai perkiraan waktu yang dibutuhkan sampai pesanannya selesai.
+**Persons dan relationship:** Kegiatan melibatkan saya dan beberapa anggota kelompok. Saya ikut membantu mengoordinasikan persiapan dan memastikan setiap anggota dapat menyampaikan pendapat. Setiap anggota memiliki pertimbangan yang berbeda berdasarkan kemampuan, waktu, dan tanggung jawab masing-masing.
 
-Pada minggu ini, fokus saya tidak hanya mengembangkan solusi berdasarkan sudut pandang pembeli, tetapi juga mempertimbangkan pihak lain yang berkaitan dengan permasalahan tersebut. Saya mulai memperhatikan bahwa solusi yang terlihat bermanfaat bagi pembeli belum tentu mudah diterapkan oleh penjual apabila tidak mempertimbangkan kondisi operasional kantin.
+**Objective dan initial state:** Tujuan utama adalah melaksanakan kegiatan sosial yang dapat memberikan manfaat secara langsung kepada penerima bantuan. Pada awalnya, kelompok memiliki tujuan yang sama, tetapi belum sepenuhnya menyepakati jenis bantuan, jumlah makanan, anggaran, dan pembagian tanggung jawab. Karena itu, diperlukan diskusi agar keputusan yang diambil dapat diterima dan dilaksanakan bersama.
 
-Tujuan dari Community Communication Challenge ini adalah memetakan pihak-pihak yang terlibat, memahami perbedaan kebutuhan dan kepentingan mereka, mempertimbangkan beberapa alternatif solusi, serta mengidentifikasi bentuk kesepahaman dan tindakan bersama yang memungkinkan untuk dilakukan.
+## Evidence
 
-## 2. Community Person Map
+### 1. Community Person Map: Fact / Story / Value / Position
 
-Permasalahan antrean kantin melibatkan beberapa pihak dengan peran dan kepentingan yang berbeda. Pemetaan stakeholder dilakukan untuk memahami siapa saja yang terdampak oleh permasalahan dan siapa yang perlu dilibatkan dalam pengembangan solusi.
+| Person | Fact yang dibawa | Story / Value | Position awal |
+| :--- | :--- | :--- | :--- |
+| **Saya** | Kegiatan membutuhkan persiapan, koordinasi, dan pembagian tugas | Kepedulian, tanggung jawab, dan kebermanfaatan | Mengusulkan agar persiapan dibagi secara jelas dan disepakati bersama |
+| **Anggota A** | Dana yang tersedia perlu disesuaikan dengan kebutuhan kegiatan | Efisiensi dan penggunaan dana secara bijak | Mengusulkan menu sederhana agar biaya tidak terlalu besar |
+| **Anggota B** | Makanan yang dibagikan perlu praktis dan mudah disiapkan | Kepedulian terhadap kenyamanan penerima bantuan | Mengutamakan makanan yang mudah dikemas dan dibagikan |
+| **Anggota C** | Persiapan membutuhkan tenaga dan waktu dari seluruh anggota | Kerja sama dan pemerataan tanggung jawab | Mengusulkan pembagian tugas sesuai kemampuan masing-masing |
+| **Anggota D** | Pelaksanaan membutuhkan koordinasi agar tidak terjadi pekerjaan yang tumpang tindih | Keteraturan dan kelancaran kegiatan | Mengusulkan pembagian tugas dan jadwal yang jelas |
 
-| Stakeholder | Peran | Kebutuhan dan Kepentingan | Tingkat Keterlibatan |
-|---|---|---|---|
-| Pembeli atau mahasiswa | Pengguna layanan kantin | Memperoleh informasi mengenai status pesanan dan perkiraan waktu tunggu | Telah digali melalui wawancara |
-| Penjual kantin | Pihak yang menerima dan menyiapkan pesanan | Menjaga kelancaran pelayanan tanpa menambah beban operasional secara berlebihan | Telah diajak berkomunikasi mengenai konsep solusi |
-| Pengelola kantin | Pihak yang berkaitan dengan pengaturan operasional kantin | Memastikan solusi sesuai dengan ketentuan dan kondisi operasional | Belum diwawancarai secara langsung |
-| Pengembang solusi | Pihak yang merancang sistem | Menghasilkan solusi yang bermanfaat, realistis, dan dapat digunakan | Terlibat dalam proses identifikasi, perancangan, dan evaluasi |
+**Common ground:** Seluruh anggota ingin kegiatan berjalan lancar dan memberikan manfaat kepada penerima bantuan. Perbedaan pendapat muncul dalam menentukan cara terbaik untuk mencapai tujuan tersebut, terutama terkait anggaran, jenis makanan, dan pembagian pekerjaan.
 
-Dari pemetaan tersebut, saya menyadari bahwa pembeli dan penjual memiliki sudut pandang yang berbeda. Pembeli lebih membutuhkan informasi yang jelas dan mudah diakses, sedangkan penjual perlu memastikan bahwa penyediaan informasi tersebut tidak mengganggu proses menyiapkan pesanan.
+---
 
-Pengelola kantin juga menjadi stakeholder yang perlu diperhatikan karena penerapan sistem dalam lingkungan kantin dapat berkaitan dengan kebijakan dan pengaturan operasional. Namun, karena belum ada komunikasi langsung dengan pengelola, kebutuhan dan sikap mereka belum dapat dipastikan.
+### 2. Tiga Frames & Enam Options
 
-Pemetaan ini membantu saya memahami bahwa solusi tidak cukup hanya dirancang berdasarkan kebutuhan pengguna. Solusi juga perlu mempertimbangkan kemampuan dan kesediaan pihak yang nantinya terlibat dalam pelaksanaannya.
+**Frames yang diuji:**
 
-## 3. Facts, Stories, Values, and Positions
+1. **Manfaat bagi penerima bantuan:** Kegiatan perlu berfokus pada kebutuhan penerima, bukan hanya pada keinginan penyelenggara.
+2. **Efisiensi sumber daya:** Jenis dan jumlah makanan perlu disesuaikan dengan anggaran, waktu, dan tenaga yang tersedia.
+3. **Kerja sama dan tanggung jawab:** Persiapan perlu melibatkan seluruh anggota dengan pembagian pekerjaan yang jelas.
 
-Untuk menghindari kesimpulan yang hanya didasarkan pada asumsi, saya membedakan informasi yang telah diperoleh, interpretasi terhadap kondisi, nilai yang perlu diperhatikan, dan posisi setiap stakeholder.
+Frame **manfaat bagi penerima bantuan** digunakan sebagai dasar untuk mengarahkan diskusi. Dengan frame ini, kelompok dapat mempertimbangkan apakah pilihan yang dibuat benar-benar sesuai dengan tujuan kegiatan sosial.
 
-| Aspek | Pembeli | Penjual Kantin | Pengelola Kantin |
-|---|---|---|---|
-| Facts | Wawancara dengan pembeli telah dilakukan untuk menggali pengalaman mengenai antrean dan ketidakpastian pesanan | Konsep status pesanan dan estimasi waktu tunggu telah disampaikan kepada penjual dan memperoleh persetujuan lisan | Belum ada informasi yang diperoleh melalui komunikasi langsung |
-| Stories | Pembeli dapat mengalami kesulitan memperkirakan waktu tunggu ketika tidak memperoleh informasi perkembangan pesanan | Penjual merupakan pihak yang terlibat langsung dalam penerimaan dan penyiapan pesanan | Pengelola kemungkinan memiliki pertimbangan terkait aturan dan operasional kantin, tetapi hal ini belum dikonfirmasi |
-| Values | Kejelasan informasi, efisiensi waktu, dan kenyamanan | Kelancaran pelayanan, kemudahan penggunaan, dan efisiensi pekerjaan | Keteraturan operasional dan kesesuaian dengan kebijakan kantin |
-| Position | Membutuhkan informasi yang membantu memahami perkembangan pesanan | Telah menyetujui arah konsep kedua fitur secara lisan | Belum dapat ditentukan karena belum ada komunikasi langsung |
+**Options yang dipertimbangkan:**
 
-Dari tabel tersebut, terdapat beberapa hal yang perlu dibedakan.
+| No | Opsi | Pertimbangan | Hasil |
+| :--- | :--- | :--- | :--- |
+| 1 | Menyediakan makanan dengan menu yang beragam | Memberikan variasi kepada penerima bantuan | Tidak dipilih |
+| 2 | Menyediakan menu sederhana dengan jumlah porsi yang disesuaikan | Menjaga biaya tetap terkendali | Dipilih |
+| 3 | Mengurangi jumlah makanan agar persiapan lebih mudah | Mengurangi beban persiapan | Tidak dipilih |
+| 4 | Membagi tugas berdasarkan kemampuan anggota | Membuat pekerjaan lebih terarah | Dipilih |
+| 5 | Mengerjakan seluruh persiapan secara bersama-sama | Meningkatkan kebersamaan | Tidak dipilih sepenuhnya |
+| 6 | Membagi tugas utama tetapi tetap membuka kesempatan untuk saling membantu | Menjaga tanggung jawab dan kerja sama | Dipilih |
 
-Pertama, pengalaman pembeli menjadi dasar untuk mengidentifikasi masalah. Kedua, tanggapan penjual memberikan perspektif tambahan bahwa rancangan solusi perlu memperhatikan proses pelayanan. Ketiga, pandangan pengelola kantin masih merupakan hal yang perlu digali, bukan fakta yang sudah diperoleh.
+---
 
-Saya juga menyadari bahwa persetujuan penjual terhadap konsep belum berarti seluruh aspek penerapan telah disepakati. Masih ada beberapa pertanyaan yang perlu dijawab, seperti bagaimana status pesanan akan diperbarui, siapa yang bertanggung jawab memperbarui informasi, dan bagaimana estimasi waktu tunggu ditentukan.
+### 3. Deliberation Evidence
 
-Dengan membedakan fakta dan asumsi, saya dapat menghindari kesimpulan yang terlalu jauh dari bukti yang tersedia.
+**Perbedaan pendapat mengenai jenis makanan dan anggaran.**
 
-## 4. Reframing: Three Frames
+Dalam diskusi, terdapat perbedaan pertimbangan mengenai jenis makanan yang akan disiapkan. Salah satu anggota menginginkan makanan yang lebih bervariasi, sedangkan anggota lainnya mempertimbangkan keterbatasan anggaran dan kemudahan persiapan.
 
-Agar permasalahan tidak hanya dilihat dari satu sudut pandang, saya mencoba membingkai ulang masalah melalui tiga perspektif.
+Saya mencoba mengarahkan pembahasan kembali pada tujuan utama kegiatan, yaitu memberikan bantuan yang bermanfaat. Dari pertimbangan tersebut, kelompok dapat membandingkan beberapa pilihan, seperti menyediakan menu yang lebih beragam atau memilih menu sederhana dengan jumlah porsi yang disesuaikan. Pilihan kedua dinilai lebih realistis karena tetap memperhatikan kebutuhan penerima bantuan tanpa membebani persiapan secara berlebihan.
 
-### Frame 1 — Queue Efficiency
+**Perbedaan pendapat mengenai pembagian tugas.**
 
-Permasalahan antrean tidak hanya berkaitan dengan lamanya waktu menunggu, tetapi juga bagaimana pembeli menggunakan waktu yang tersedia. Ketika pembeli tidak mengetahui perkembangan pesanan, mereka mungkin perlu bertanya langsung kepada penjual atau menunggu tanpa memperoleh kepastian informasi.
+Selain menentukan jenis makanan, kelompok juga membahas pembagian tanggung jawab. Ada pertimbangan agar seluruh anggota mengerjakan persiapan bersama-sama, tetapi cara tersebut berpotensi membuat tanggung jawab setiap orang menjadi kurang jelas.
 
-Dari perspektif ini, solusi perlu membantu pembeli memperoleh informasi secara lebih praktis sehingga interaksi yang tidak diperlukan dapat dikurangi.
+Sebagai alternatif, kelompok mempertimbangkan pembagian tugas berdasarkan kemampuan masing-masing anggota. Akhirnya, pendekatan yang digunakan adalah setiap anggota memiliki tanggung jawab utama, tetapi tetap dapat membantu anggota lain apabila terdapat kesulitan.
 
-### Frame 2 — Information Transparency
+**Penyesuaian keputusan.**
 
-Ketidakpastian muncul ketika informasi mengenai perkembangan pesanan tidak tersedia bagi pembeli. Oleh karena itu, status pesanan dapat menjadi sarana untuk memberikan informasi yang lebih transparan.
+Dari proses diskusi, keputusan tidak hanya berfokus pada pendapat awal, tetapi juga mempertimbangkan masukan anggota lainnya. Rencana yang semula dapat dibuat terlalu beragam disesuaikan menjadi lebih sederhana. Pembagian pekerjaan juga diarahkan agar setiap anggota memiliki tanggung jawab yang jelas tanpa menghilangkan semangat kerja sama.
 
-Informasi yang ditampilkan perlu mudah dipahami dan sesuai dengan kondisi pesanan yang sebenarnya. Estimasi waktu tunggu juga perlu dipahami sebagai perkiraan, bukan janji bahwa pesanan pasti selesai pada waktu tertentu.
+---
 
-### Frame 3 — Shared Operational Responsibility
+### 4. Sufficient Agreement, Dissent & Safeguard
 
-Solusi tidak dapat hanya berorientasi pada kenyamanan pembeli. Penjual juga perlu mempertimbangkan bagaimana sistem tersebut dapat digunakan tanpa menambah pekerjaan yang tidak sebanding dengan manfaatnya.
+**Rancangan kesepakatan akhir:**
 
-Dari perspektif ini, pengembangan solusi perlu melibatkan pihak yang menjalankan proses pelayanan. Masukan penjual menjadi penting untuk memastikan bahwa rancangan tidak hanya terlihat baik secara konsep, tetapi juga memungkinkan untuk diterapkan.
+| Aspek | Kesepakatan |
+| :--- | :--- |
+| Jenis bantuan | Menyediakan makanan yang layak, praktis, dan sesuai anggaran |
+| Jumlah makanan | Menyesuaikan jumlah porsi dengan kebutuhan dan kemampuan kelompok |
+| Persiapan | Membagi pekerjaan berdasarkan tanggung jawab masing-masing |
+| Koordinasi | Menyampaikan perkembangan persiapan melalui grup komunikasi |
+| Pelaksanaan | Anggota saling membantu apabila terdapat kendala |
 
-Ketiga frame tersebut memperlihatkan bahwa permasalahan antrean kantin memiliki hubungan antara efisiensi waktu, keterbukaan informasi, dan tanggung jawab operasional. Oleh karena itu, solusi perlu menyeimbangkan ketiganya.
+**Perbedaan pendapat yang tetap diperhatikan:**
 
-## 5. Options: Five Alternatives
+Tidak semua usulan dapat diterapkan secara bersamaan. Keinginan untuk menyediakan menu yang lebih beragam perlu disesuaikan dengan keterbatasan anggaran. Begitu juga dengan usulan untuk mengerjakan seluruh persiapan bersama-sama yang perlu disesuaikan agar setiap anggota tetap memiliki tanggung jawab utama.
 
-Berdasarkan hasil identifikasi masalah dan pemetaan stakeholder, saya mempertimbangkan lima alternatif solusi.
+Perbedaan tersebut tidak perlu dianggap sebagai hambatan, tetapi menjadi bahan pertimbangan dalam menentukan keputusan yang lebih realistis.
 
-| Alternatif | Deskripsi | Kelebihan | Kekurangan atau Risiko |
-|---|---|---|---|
-| 1. Konfirmasi langsung kepada penjual | Pembeli bertanya mengenai perkembangan pesanan secara langsung | Tidak membutuhkan sistem tambahan | Dapat mengganggu pelayanan apabila dilakukan berulang kali |
-| 2. Informasi status secara manual | Penjual memperbarui status pesanan melalui media informasi sederhana | Relatif mudah dipahami dan tidak memerlukan sistem yang kompleks | Membutuhkan kedisiplinan untuk memperbarui informasi |
-| 3. Papan informasi pesanan | Status pesanan ditampilkan melalui papan yang dapat dilihat pembeli | Informasi dapat diakses tanpa harus bertanya | Informasi perlu diperbarui secara berkala dan hanya dapat dilihat dari lokasi tertentu |
-| 4. Aplikasi khusus | Pembeli menggunakan aplikasi untuk melihat status dan estimasi pesanan | Berpotensi menyediakan fitur yang lebih lengkap | Membutuhkan proses pengembangan dan adaptasi pengguna |
-| 5. Website sederhana | Informasi pesanan dapat diakses melalui halaman web | Tidak mengharuskan pembeli memasang aplikasi tambahan | Tetap membutuhkan mekanisme pembaruan data dan perangkat pendukung |
+**Safeguards:**
 
-Kelima alternatif tersebut merupakan hasil eksplorasi dan analisis terhadap kemungkinan solusi, bukan lima opsi yang seluruhnya telah diuji atau dibahas bersama penjual.
+1. Setiap anggota dapat menyampaikan kendala dan pendapat selama persiapan.
+2. Pembagian tugas perlu mempertimbangkan kemampuan dan ketersediaan waktu anggota.
+3. Anggota lain dapat membantu apabila terdapat pekerjaan yang belum terselesaikan.
+4. Perubahan rencana harus dikomunikasikan kepada seluruh anggota.
+5. Penggunaan dana dan kebutuhan kegiatan perlu tetap mengikuti kesepakatan bersama.
 
-Setelah mempertimbangkan kebutuhan pembeli dan kondisi operasional, saya mempertahankan konsep sistem informasi dengan fitur status pesanan dan estimasi waktu tunggu sebagai arah pengembangan utama.
+---
 
-Kedua fitur tersebut dipilih karena berhubungan langsung dengan permasalahan yang ditemukan. Status pesanan memberikan informasi mengenai perkembangan pesanan, sedangkan estimasi waktu tunggu membantu pembeli memperkirakan waktu yang diperlukan.
+### 5. Collective Action & Review
 
-Namun, pilihan ini masih merupakan keputusan pada tingkat perancangan. Bentuk implementasi dan mekanisme operasionalnya tetap perlu divalidasi lebih lanjut bersama pihak kantin.
+Setelah rencana kegiatan disepakati, setiap anggota menjalankan tanggung jawab sesuai pembagian yang telah dibuat. Koordinasi tetap dilakukan agar perkembangan persiapan dapat diketahui bersama dan kendala dapat segera dibahas.
 
-## 6. Deliberation and Decision Rationale
+**Collective action:**
 
-Dalam proses deliberasi, saya mempertimbangkan tiga hal utama, yaitu manfaat bagi pembeli, kemudahan penggunaan bagi penjual, dan kemungkinan penerapan dalam kegiatan operasional kantin.
+- Menentukan kebutuhan makanan dan menyesuaikannya dengan anggaran.
+- Membagi tanggung jawab persiapan kepada setiap anggota.
+- Melakukan koordinasi mengenai perkembangan pekerjaan.
+- Saling membantu apabila terdapat anggota yang mengalami kesulitan.
+- Melaksanakan kegiatan berbagi makanan sesuai rencana.
+- Melakukan evaluasi setelah kegiatan selesai.
 
-Dari sisi pembeli, sistem perlu memberikan informasi yang jelas tanpa mengharuskan mereka bertanya secara berulang. Dari sisi penjual, sistem sebaiknya tidak menambah terlalu banyak langkah dalam proses pelayanan. Sementara itu, dari sisi pengelolaan kantin, penerapan solusi perlu memperhatikan kesesuaian dengan kondisi operasional yang berlaku.
+**Review:**
 
-Komunikasi dengan penjual menjadi salah satu bagian penting dalam proses tersebut. Saya telah menyampaikan konsep fitur status pesanan dan estimasi waktu tunggu kepada penjual kantin. Penjual memberikan persetujuan secara lisan terhadap arah rancangan kedua fitur tersebut.
+Evaluasi dilakukan dengan memperhatikan kesesuaian persiapan dengan rencana, pembagian tanggung jawab, dan komunikasi selama kegiatan. Dari proses ini, saya memahami bahwa keberhasilan kegiatan sosial tidak hanya ditentukan oleh bantuan yang diberikan, tetapi juga oleh proses kerja sama dan komunikasi di antara orang-orang yang terlibat.
 
-Tanggapan ini menjadi pertimbangan tambahan dalam mempertahankan arah pengembangan solusi. Meskipun demikian, saya tidak menganggap persetujuan tersebut sebagai persetujuan penuh terhadap implementasi sistem karena mekanisme teknis dan pembagian tanggung jawab belum dibahas secara menyeluruh.
+---
 
-Berdasarkan pertimbangan tersebut, keputusan yang saya ambil adalah:
+## Analisis komunikasi
 
-1. Mempertahankan fitur status pesanan sebagai fitur utama.
-2. Menambahkan estimasi waktu tunggu sebagai informasi pendukung.
-3. Memprioritaskan kemudahan penggunaan agar sistem tidak menyulitkan penjual.
-4. Memastikan informasi yang ditampilkan tidak menimbulkan ekspektasi yang keliru bagi pembeli.
-5. Melanjutkan validasi dengan pihak kantin sebelum membahas penerapan sistem.
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| **Person & Character** | Pihak yang terlibat memiliki pertimbangan berbeda mengenai anggaran, jenis bantuan, dan pembagian pekerjaan. Setiap sudut pandang perlu dipahami agar keputusan tidak hanya mengikuti satu pendapat. |
+| **Objective & State** | Tujuan bersama adalah melaksanakan kegiatan sosial yang bermanfaat dengan mempertimbangkan keterbatasan biaya, waktu, dan tenaga. |
+| **Repertoire & Language** | Tiga frame digunakan untuk melihat kegiatan dari sisi manfaat penerima, efisiensi sumber daya, serta kerja sama. Enam alternatif dipertimbangkan sebelum menentukan pendekatan yang paling realistis. |
+| **Response & Adaptation** | Rencana disesuaikan dengan pertimbangan mengenai anggaran dan pembagian pekerjaan. Pendekatan yang digunakan tidak hanya berfokus pada pembagian tugas, tetapi juga pada bantuan antarangggota. |
+| **Agreement & Action** | Kesepakatan diterjemahkan menjadi rencana persiapan, pembagian tanggung jawab, koordinasi, dan pelaksanaan kegiatan. |
+| **Relationship Outcome** | Diskusi memberikan ruang bagi anggota untuk menyampaikan pertimbangan masing-masing. Hal ini penting untuk menjaga kerja sama dan rasa tanggung jawab bersama. |
 
-Keputusan ini menunjukkan bahwa pengembangan solusi perlu mempertimbangkan masukan stakeholder, bukan hanya berdasarkan preferensi perancang.
+## Penggunaan AI
 
-## 7. Response and Adaptation
+AI digunakan untuk membantu menyusun catatan kegiatan ke dalam struktur portofolio Week 12, mengelompokkan informasi berdasarkan community person map, frames, options, deliberation, dan collective action, serta memeriksa kelengkapan elemen rubrik. AI berperan sebagai alat bantu penulisan dan penyusunan, bukan sebagai pengganti pengalaman maupun bukti kegiatan.
 
-Salah satu hal yang saya pelajari dari proses komunikasi adalah pentingnya menyesuaikan rancangan dengan kebutuhan pihak yang terlibat.
+## Feedback dan tindak lanjut
 
-Pada awalnya, saya lebih berfokus pada bagaimana pembeli dapat memperoleh informasi mengenai pesanannya. Namun, setelah mempertimbangkan perspektif penjual, saya menyadari bahwa sistem yang terlalu rumit justru berpotensi menambah beban pekerjaan.
+**Pembelajaran:** Saya memahami bahwa kegiatan sosial membutuhkan komunikasi yang baik karena setiap anggota dapat memiliki pertimbangan yang berbeda. Kesamaan tujuan tidak selalu berarti semua orang memiliki cara pandang yang sama mengenai pelaksanaannya.
 
-Oleh karena itu, saya mulai mengarahkan rancangan pada fitur yang memiliki fungsi jelas dan tidak berlebihan. Status pesanan dan estimasi waktu tunggu dipilih karena keduanya berkaitan langsung dengan kebutuhan informasi pembeli.
+**Adaptation:** Dalam kegiatan berikutnya, saya perlu memberikan ruang diskusi sejak awal, mempertimbangkan kemampuan setiap anggota, dan memastikan pembagian tanggung jawab dipahami bersama.
 
-Saya juga mempertimbangkan beberapa bentuk risiko yang dapat muncul ketika sistem digunakan. Misalnya, status pesanan yang tidak diperbarui dapat menyebabkan informasi menjadi tidak akurat. Estimasi waktu yang terlalu pasti juga dapat menimbulkan kekecewaan apabila pesanan selesai lebih lama dari perkiraan.
+**Next practice:** Saya akan berusaha memetakan kebutuhan, sumber daya, kemungkinan kendala, dan tanggung jawab setiap anggota sebelum kegiatan dimulai agar keputusan yang diambil lebih realistis dan dapat dilaksanakan bersama.
 
-Sebagai bentuk adaptasi, saya merumuskan beberapa prinsip pengembangan:
+## Self-assessment
 
-- Informasi status harus sederhana dan mudah dipahami.
-- Pembaruan status harus mempertimbangkan kesibukan penjual.
-- Estimasi waktu harus disampaikan sebagai perkiraan.
-- Sistem harus membantu proses pelayanan, bukan justru memperumitnya.
-- Masukan dari pengguna dan pihak kantin perlu menjadi dasar evaluasi.
+| Dimensi | Skor 1-4 | Evidence singkat |
+| :--- | :---: | :--- |
+| **Person & Character** | 4 | Mempertimbangkan perbedaan kepentingan dan sudut pandang pihak yang terlibat dalam kegiatan sosial. |
+| **Objective & State** | 4 | Mengidentifikasi tujuan kegiatan serta keterbatasan anggaran, waktu, dan tenaga. |
+| **Repertoire, Language & AI** | 4 | Menggunakan tiga frame dan enam opsi untuk membandingkan alternatif keputusan. |
+| **Response & Adaptation** | 4 | Menyesuaikan rencana berdasarkan pertimbangan sumber daya dan pembagian tanggung jawab. |
+| **Agreement, Action & Relationship** | 4 | Menyusun kesepakatan, safeguards, pembagian tugas, dan collective action. |
 
-Dengan demikian, proses adaptasi tidak hanya dilakukan dengan mengubah fitur, tetapi juga dengan mempertimbangkan dampak solusi terhadap pihak yang akan menggunakannya.
+**Total: 20/20 - Target penilaian mandiri.**
 
-## 8. Agreement, Dissent, and Safeguards
+::: {.assessor-only}
+### Assessment dosen
 
-### Agreement
-
-Kesepahaman yang telah diperoleh dalam proses ini adalah persetujuan lisan dari penjual kantin terhadap arah rancangan yang mencakup fitur status pesanan dan estimasi waktu tunggu.
-
-Persetujuan tersebut menjadi indikasi awal bahwa konsep solusi telah dikomunikasikan kepada pihak yang berkaitan langsung dengan pelayanan kantin.
-
-Namun, kesepahaman tersebut masih berada pada tingkat konsep. Belum ada kesepakatan formal mengenai penggunaan sistem, mekanisme pembaruan status, pembagian tanggung jawab, maupun jadwal uji coba.
-
-### Dissent and Unresolved Issues
-
-Belum terdapat dokumentasi penolakan atau perbedaan pendapat secara langsung dari penjual. Namun, terdapat beberapa hal yang masih perlu diklarifikasi sebelum solusi dapat diterapkan.
-
-1. Apakah proses pembaruan status dapat dilakukan tanpa mengganggu aktivitas penjual?
-2. Siapa yang akan bertanggung jawab memperbarui status pesanan?
-3. Bagaimana estimasi waktu tunggu dapat ditentukan secara realistis?
-4. Apakah perangkat dan jaringan yang dibutuhkan tersedia?
-5. Apakah pengelola kantin memberikan izin terhadap penerapan sistem?
-
-Pertanyaan tersebut merupakan isu yang belum terjawab, bukan bentuk penolakan yang sudah disampaikan stakeholder.
-
-### Safeguards
-
-Untuk mengantisipasi risiko dalam penerapan solusi, saya merumuskan beberapa safeguards berikut.
-
-| Risiko | Safeguard yang Dirancang | Tujuan |
-|---|---|---|
-| Status pesanan tidak sesuai kondisi sebenarnya | Menentukan mekanisme pembaruan status yang sederhana | Menjaga keakuratan informasi |
-| Estimasi waktu tidak tepat | Menampilkan estimasi sebagai perkiraan, bukan kepastian | Menghindari ekspektasi yang berlebihan |
-| Penjual merasa terbebani | Meminimalkan langkah pembaruan informasi | Menjaga kelancaran pelayanan |
-| Pembeli salah memahami informasi | Menggunakan istilah dan tampilan yang sederhana | Memudahkan pemahaman pengguna |
-| Sistem tidak sesuai dengan operasional kantin | Melakukan validasi sebelum penerapan | Mengurangi risiko ketidaksesuaian |
-
-Safeguards tersebut masih berupa prinsip dan rancangan pengamanan yang perlu diuji. Keberhasilannya belum dapat dinilai sebelum sistem digunakan dalam kondisi nyata.
-
-## 9. Collective Action and Review Plan
-
-Saya menyadari bahwa penyelesaian masalah antrean kantin membutuhkan keterlibatan beberapa pihak. Pengembangan sistem tidak dapat sepenuhnya dilakukan hanya dari sudut pandang perancang.
-
-Oleh karena itu, saya menyusun rencana tindakan bersama yang dapat dilakukan pada tahap berikutnya.
-
-| Tahap | Pihak yang Dilibatkan | Tindakan | Hasil yang Diharapkan |
-|---|---|---|---|
-| Validasi kebutuhan | Pembeli | Memastikan informasi yang disediakan sesuai dengan kebutuhan pengguna | Kebutuhan pengguna lebih terkonfirmasi |
-| Validasi operasional | Penjual kantin | Membahas proses pembaruan status dan estimasi waktu | Mekanisme yang sesuai dengan aktivitas pelayanan |
-| Validasi pengelolaan | Pengelola kantin | Memastikan ketentuan dan persyaratan penerapan | Kejelasan mengenai izin dan kewenangan |
-| Penyempurnaan rancangan | Perancang dan pihak terkait | Menyesuaikan fitur berdasarkan hasil validasi | Rancangan lebih realistis |
-| Uji coba terbatas | Pembeli dan penjual setelah memperoleh persetujuan | Mengamati penggunaan fitur dalam kondisi terbatas | Data awal untuk evaluasi |
-
-Rencana tersebut belum seluruhnya dilaksanakan. Pada tahap ini, tindakan yang telah dilakukan adalah menggali pengalaman pembeli, menyusun konsep solusi, dan mengomunikasikan arah rancangan kepada penjual kantin.
-
-Tahapan lainnya menjadi rencana lanjutan agar proses pengembangan tidak berhenti pada penyusunan konsep, tetapi dapat bergerak menuju validasi dan pengujian bersama stakeholder.
-
-## 10. Relationship Outcome
-
-Proses pengembangan solusi membuat saya memahami bahwa komunikasi dengan stakeholder memiliki peran penting dalam membangun hubungan dan memperoleh perspektif yang berbeda.
-
-Wawancara dengan pembeli membantu saya memahami permasalahan dari sisi pengguna. Sementara itu, komunikasi dengan penjual memberikan kesempatan untuk menyampaikan gagasan solusi kepada pihak yang terlibat langsung dalam pelayanan.
-
-Persetujuan lisan dari penjual terhadap arah rancangan menjadi perkembangan positif dalam proses komunikasi. Namun, saya juga memahami bahwa hubungan dan kesepahaman tidak dapat dianggap selesai hanya karena suatu gagasan memperoleh tanggapan positif.
-
-Masih diperlukan komunikasi lanjutan untuk membahas aspek teknis, operasional, serta kemungkinan penerapan. Pengelola kantin juga perlu dilibatkan agar keputusan yang diambil tidak hanya mempertimbangkan pembeli dan penjual.
-
-Dari pengalaman ini, saya belajar bahwa membangun hubungan dengan komunitas berarti bersedia mendengarkan, mempertimbangkan kepentingan pihak lain, dan tidak memaksakan solusi hanya karena solusi tersebut terlihat baik dari sudut pandang sendiri.
-
-## 11. Evidence and Personal Contribution
-
-Berikut merupakan rangkuman bukti dan kontribusi yang berkaitan dengan proses Community Communication Challenge.
-
-| No. | Evidence | Isi atau Informasi yang Ditunjukkan | Status |
-|---|---|---|---|
-| 1 | Catatan wawancara pembeli | Pengalaman pembeli mengenai antrean dan ketidakpastian informasi pesanan | Telah dilakukan |
-| 2 | Rancangan konsep sistem | Fokus solusi pada status pesanan dan estimasi waktu tunggu | Telah disusun |
-| 3 | Catatan komunikasi dengan penjual | Penyampaian konsep solusi dan persetujuan lisan penjual terhadap arah rancangan | Telah dilakukan |
-| 4 | Pemetaan stakeholder | Identifikasi kebutuhan, kepentingan, dan tingkat keterlibatan pihak terkait | Telah disusun |
-| 5 | Analisis alternatif solusi | Perbandingan lima alternatif berdasarkan manfaat dan risiko | Telah disusun |
-| 6 | Safeguards dan rencana tindakan bersama | Identifikasi risiko, langkah pengamanan, dan rencana validasi lanjutan | Telah disusun sebagai rencana |
-
-### Personal Contribution
-
-Dalam proses ini, kontribusi saya meliputi:
-
-1. Mengidentifikasi permasalahan berdasarkan pengalaman dan kebutuhan pembeli.
-2. Menggali informasi melalui wawancara dengan pembeli.
-3. Menyusun gagasan solusi yang berfokus pada status pesanan dan estimasi waktu tunggu.
-4. Mengomunikasikan konsep solusi kepada penjual kantin untuk memperoleh tanggapan.
-5. Memetakan stakeholder berdasarkan peran dan kepentingannya.
-6. Membandingkan beberapa alternatif solusi dengan mempertimbangkan manfaat dan risiko.
-7. Menyusun safeguards untuk mengantisipasi kemungkinan kendala dalam penerapan sistem.
-8. Merumuskan rencana validasi dan tindakan lanjutan bersama stakeholder.
-
-Bukti yang perlu dilampirkan pada bagian ini adalah dokumentasi rancangan yang benar-benar dibuat, catatan wawancara pembeli, serta catatan komunikasi dengan penjual. Catatan komunikasi dengan penjual merupakan dokumentasi retrospektif berdasarkan pengalaman komunikasi langsung, bukan transkrip verbatim.
-
-## 12. AI Use and Human Judgment
-
-Dalam penyusunan Community Communication Challenge ini, saya menggunakan AI sebagai alat bantu untuk mengorganisasi informasi, mengembangkan alternatif solusi, memetakan stakeholder, dan menyusun analisis secara lebih terstruktur.
-
-AI juga membantu saya mengidentifikasi kemungkinan risiko dan menyusun pertanyaan yang perlu dipertimbangkan sebelum solusi diterapkan.
-
-Namun, penggunaan AI tidak menggantikan proses komunikasi dan pengambilan keputusan yang melibatkan manusia. Informasi mengenai pengalaman pembeli dan tanggapan penjual tetap berasal dari interaksi yang telah dilakukan. Sementara itu, alternatif solusi, safeguards, dan rencana tindakan bersama digunakan sebagai bahan analisis dan pengembangan rancangan.
-
-Saya tetap perlu memeriksa kesesuaian setiap hasil yang dihasilkan AI dengan kondisi proyek. Hal ini penting agar tidak terjadi pencampuran antara fakta yang benar-benar diperoleh, interpretasi, dan kemungkinan yang baru direncanakan.
-
-Dengan demikian, AI digunakan untuk membantu proses berpikir dan dokumentasi, sedangkan penilaian terhadap kebutuhan stakeholder dan keputusan pengembangan tetap menjadi tanggung jawab saya.
-
-## 13. Feedback and Next Practice
-
-Dari proses ini, saya menyadari bahwa salah satu hal yang masih perlu ditingkatkan adalah kedalaman komunikasi dengan stakeholder non-pembeli.
-
-Meskipun sudah terdapat komunikasi dengan penjual dan persetujuan lisan terhadap konsep solusi, informasi mengenai kendala operasional belum digali secara mendalam. Saya juga belum melakukan komunikasi langsung dengan pengelola kantin.
-
-Untuk memperbaiki hal tersebut, saya merencanakan beberapa langkah berikut:
-
-1. Melakukan diskusi lanjutan dengan penjual mengenai proses pembaruan status pesanan.
-2. Menggali apakah estimasi waktu tunggu dapat ditentukan berdasarkan kondisi pelayanan sehari-hari.
-3. Menanyakan kemungkinan kendala yang dapat muncul apabila sistem digunakan.
-4. Melibatkan pengelola kantin untuk memahami persyaratan penerapan.
-5. Mengumpulkan masukan dari pembeli setelah rancangan diperlihatkan atau diuji.
-6. Memperbaiki rancangan berdasarkan masukan yang benar-benar diperoleh.
-
-Saya juga perlu lebih teliti dalam membedakan antara persetujuan terhadap gagasan dan persetujuan terhadap pelaksanaan. Keduanya memiliki tingkat komitmen yang berbeda dan perlu didokumentasikan secara terpisah.
-
-## 14. Reflection
-
-Melalui kegiatan ini, saya semakin memahami bahwa komunikasi komunitas tidak hanya berkaitan dengan kemampuan menyampaikan gagasan, tetapi juga kemampuan mendengarkan dan memahami kebutuhan pihak lain.
-
-Pada awal pengembangan, saya lebih banyak melihat permasalahan dari sisi pembeli. Saya berpikir bahwa penyediaan status pesanan dan estimasi waktu tunggu dapat membantu mengurangi ketidakpastian ketika menunggu pesanan. Namun, setelah mempertimbangkan perspektif penjual, saya menyadari bahwa solusi yang baik juga harus mempertimbangkan kemudahan penggunaan dan kondisi operasional.
-
-Saya belajar bahwa persetujuan terhadap suatu konsep merupakan langkah awal yang penting, tetapi belum cukup untuk memastikan bahwa solusi dapat diterapkan. Masih ada proses validasi, pembahasan teknis, dan koordinasi dengan pihak terkait yang perlu dilakukan.
-
-Saya juga belajar untuk tidak langsung menganggap asumsi sebagai fakta. Contohnya, saya dapat memperkirakan bahwa penjual membutuhkan sistem yang sederhana, tetapi kebutuhan tersebut tetap perlu dikonfirmasi melalui komunikasi langsung. Begitu juga dengan pengelola kantin yang belum saya ajak berdiskusi.
-
-Ke depannya, saya ingin lebih aktif melibatkan stakeholder sejak tahap awal perancangan. Dengan begitu, solusi yang dikembangkan tidak hanya menjawab masalah secara teori, tetapi juga lebih sesuai dengan kebutuhan dan kondisi komunitas yang akan menggunakannya.
-
-## 15. Self-Assessment
-
-Berdasarkan proses yang telah dilakukan, saya memberikan penilaian diri sebagai berikut.
-
-| Dimension | Score | Reflection |
-|---|---:|---|
-| Person & Character | 3/4 | Saya telah berusaha memahami perspektif pembeli dan penjual serta mempertimbangkan kepentingan pihak yang berbeda. Namun, keterlibatan stakeholder masih perlu diperluas. |
-| Objective & State | 3/4 | Saya dapat mengidentifikasi masalah, memetakan stakeholder, dan menentukan arah solusi. Namun, validasi terhadap pengelola kantin dan kondisi operasional belum dilakukan. |
-| Repertoire, Language & AI | 3/4 | Saya menggunakan AI untuk membantu menyusun analisis dan alternatif solusi, tetapi tetap perlu memeriksa kesesuaian hasilnya dengan bukti dan kondisi sebenarnya. |
-| Response & Adaptation | 3/4 | Saya mempertimbangkan masukan penjual dan menyesuaikan arah rancangan agar lebih memperhatikan kebutuhan operasional. Namun, pengujian terhadap penyesuaian tersebut belum dilakukan. |
-| Agreement, Action & Relationship | 2/4 | Sudah terdapat persetujuan lisan dari penjual terhadap konsep solusi, tetapi belum ada kesepakatan formal, tindakan kolektif yang terlaksana, maupun pelibatan langsung pengelola kantin. |
-
-**Total Self-Assessment: 14/20**
-
-Saya memberikan nilai tersebut karena sudah terdapat perkembangan dalam proses identifikasi masalah, komunikasi dengan stakeholder, dan penyusunan solusi. Namun, saya belum dapat memberikan penilaian lebih tinggi pada aspek Agreement, Action & Relationship karena bukti kesepakatan dan tindakan bersama masih terbatas.
-
-## 16. Assessment Dosen
-
-| Assessment | Score |
-|---|---:|
-| Assessor Score | |
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
