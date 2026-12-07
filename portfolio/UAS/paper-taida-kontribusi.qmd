@@ -59,7 +59,7 @@ Di luar koordinasi, saya menyusun tiga bagian utama:
 
 | Bukti | Hasil |
 |---|---|
-| Status artefak | 7 artefak, Learning Path, dan Agent Package sudah punya PR; PR #2, #3, #4, #15, dan #37 sudah di-*merge* |
+| Status artefak | 7 artefak, Learning Path, dan Agent Package sudah punya PR; PR #2, #3, #4, #15, #37, #38, #39, #41, dan #42 sudah di-*merge* koordinator (per 7 Desember 2026) |
 | Uji agen v0.1 | 5 dari 5 skenario lulus |
 | Uji ulang v0.2 | T3 (*overclaim*) lulus; T4 (minta paper + DOI) sebagian → diperbaiki di v0.3 |
 | Uji ulang v0.3 | T4 lulus: 3 referensi dalam tabel, setiap baris punya status verifikasi, ketiga DOI asli |
