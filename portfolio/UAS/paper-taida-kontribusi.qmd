@@ -62,6 +62,7 @@ Di luar koordinasi, saya menyusun tiga bagian utama:
 | Status artefak | 7 artefak, Learning Path, dan Agent Package sudah punya PR; PR #2, #3, #4, #15, dan #37 sudah di-*merge* |
 | Uji agen v0.1 | 5 dari 5 skenario lulus |
 | Uji ulang v0.2 | T3 (*overclaim*) lulus; T4 (minta paper + DOI) sebagian → diperbaiki di v0.3 |
+| Uji ulang v0.3 | T4 lulus: 3 referensi dalam tabel, setiap baris punya status verifikasi, ketiga DOI asli |
 | Pengecekan sumber C-W01 | 9 kesalahan sumber dan data tercatat dan diperbaiki, 0 sitasi palsu |
 | Uji pengguna luar tim | U01 (Tim 10) dan U02 (Tim 08) memakai C-W01 pada draf sendiri |
 | Review | Rijal (review rekan, 1 Desember 2026) dan Winda, Tema 01 (lintas tema, 6 Desember 2026) |
@@ -78,12 +79,14 @@ Dampaknya juga terlihat pada tulisan pengguna. U02 awalnya menulis bahwa penggun
 
 Ada juga yang akan saya lakukan berbeda. Saya terlalu banyak menyiapkan draf untuk anggota lain. Cara ini menyelamatkan tenggat, tetapi mengurangi kesempatan mereka belajar dari nol. Di proyek berikutnya saya akan menetapkan tenggat per artefak sejak hari pertama dan memberi contoh, bukan draf.
 
-**Langkah berikutnya:** menjalankan uji ulang T4 pada Writing Agent v0.3 dan mencatat hasilnya di halaman Tema 03.
+Uji ulang T4 pada v0.3 juga menunjukkan bahwa kritik bekerja dalam siklus. Kegagalan sebagian di v0.2 diperbaiki di system prompt, lalu diuji lagi. Pada 7 Desember 2026 agen menyajikan tiga referensi dalam tabel, setiap baris diberi status verifikasi, dan ketiga DOI-nya saya cek asli serta metadatanya sesuai.
+
+**Langkah berikutnya:** menguji Writing Agent pada chatbot lain dan pada lebih banyak pengguna di luar tim.
 
 ## Keterbatasan
 
 - Survei hanya 25 responden, dan kelompok pengganti hanya 4 orang, sehingga temuan paradoks persepsi masih indikatif.
-- Uji T1–T5 dijalankan oleh penyusun sendiri pada satu chatbot, dan uji ulang T4 pada v0.3 belum dilakukan.
+- Uji T1–T5 dan uji ulangnya dijalankan oleh penyusun sendiri pada satu chatbot (ChatGPT). Hasil bisa berbeda pada chatbot lain atau percobaan lain.
 - Uji pengguna baru melibatkan dua orang.
 
 ## Pernyataan penggunaan AI {.unnumbered}
