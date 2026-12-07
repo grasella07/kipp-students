@@ -1,0 +1,121 @@
+---
+title: "Dari Dua Tim Menjadi Satu Agen"
+subtitle: "Kontribusi saya sebagai L/C Tim 05 dalam mengoordinasikan pembangunan Writing Agent (Tema 03 AI for Academic Writing)"
+author: "Grasella (18225079)"
+date: 2026-12-07
+lang: id
+format:
+  revealjs:
+    slide-number: true
+    theme: simple
+---
+
+## T – Target {.smaller}
+
+**Tujuan:** setelah 5 menit, pendengar tahu bagaimana tujuh artefak dari dua tim menjadi satu agen yang teruji, apa peran saya di dalamnya, dan tiga pelajaran untuk L/C berikutnya.
+
+- Ringkasan visual dari paper *Dari Dua Tim Menjadi Satu Agen*
+- Tema 03: AI for Academic Writing
+- Tim 05 + Tim 06: 7 artefak, 1 Learning Path, 1 Writing Agent
+- Peran saya: L/C Tim 05, penyusun C-W01, Learning Path, dan Agent Package
+
+::: notes
+Buka dengan konteks singkat: proyek ini dikerjakan dua tim dalam satu repo bersama, dan saya bertugas menyatukannya.
+:::
+
+## A – Attention: empat risiko di awal {.smaller}
+
+| Risiko | Kenapa berbahaya |
+|---|---|
+| Artefak tidak nyambung | 7 tulisan lepas tidak bisa jadi satu agen |
+| Alur GitHub baru | *fork*, *branch*, PR belum dikuasai sebagian besar anggota |
+| Anggota tidak dapat dihubungi | Tugasnya terancam kosong |
+| Review hanya dari dalam | Panduan minta review lintas tim dan 2 penguji luar tim |
+
+::: notes
+Tekankan risiko pertama: tanpa masalah pengguna yang sama, agen tidak punya dasar.
+:::
+
+## I – Interest: mulai dari pengguna {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Survei 25 mahasiswa, 11 fakultas**
+
+- 23 dari 25 memakai AI untuk menulis
+- 56% memakai AI setidaknya seminggu sekali
+- Parafrase 3,84 vs sitasi 1,76 (skala 1–5)
+:::
+::: {.column width="50%"}
+**Wawancara R01–R03**
+
+- Referensi AI tidak ditemukan
+- Ringkasan AI tidak sesuai jurnal
+- Tulisan AI kaku, bukan gaya sendiri
+:::
+::::
+
+Semua artefak dipetakan ke kebutuhan ini dalam satu tabel di halaman Tema 03.
+
+::: notes
+Ini keputusan pertama saya: data survei capstone saya dijadikan bukti discovery bersama untuk dua tim.
+:::
+
+## I – Interest: tiga keputusan koordinasi {.smaller}
+
+Dasar bersama: survei dan wawancara di slide sebelumnya → Writing Agent dirancang sebagai **pendamping**, karena kelompok pengganti (n = 4) merasa kemampuannya paling naik (5,00), tetapi paling tidak percaya diri menulis tanpa AI (2,00 vs 3,88 pada pendamping).
+
+1. **Pembagian tugas tertulis + panduan GitHub langkah demi langkah** untuk setiap anggota
+2. **Mengalihkan tugas yang macet** ke Dimas dan Rijal, dicatat terbuka di tabel pembagian tugas
+3. **Mencari kritik dari luar tim:** reviewer lintas tema dan uji ke 2 mahasiswa tim lain
+
+Yang saya bangun: **C-W01**, **Learning Path**, dan **Writing Agent v0.3** (Mode Coach + Mode Review, tidak menulis esai, tidak mengarang referensi).
+
+::: notes
+Jelaskan bahwa keputusan kedua paling berat: memilih tidak menunggu, tapi tetap jujur mencatatnya.
+:::
+
+## D – Desire: hasilnya {.smaller}
+
+| Bukti | Hasil |
+|---|---|
+| Status PR | Semua artefak sudah punya PR; #2, #3, #4 di-*merge* |
+| Uji agen v0.1 | **5/5** skenario lulus |
+| Jejak perbaikan C-W01 | **9** kesalahan sumber dan data diperbaiki, 0 sitasi palsu |
+| Uji pengguna | U01 (Tim 10), U02 (Tim 08) |
+| Review | Rijal (rekan), Winda (lintas tema) |
+
+## D – Desire: kritik yang mengubah karya {.smaller}
+
+- **Review Rijal** → tambah reviewer lintas tema dan uji pengguna
+- **Uji U01 dan U02** → Langkah 1 dipersempit ke 3–5 klaim kunci; Langkah 2 diberi alternatif *paywall*
+- **Review Winda** → ditambah penjelasan istilah statistik
+
+> U02: "ponsel berat **menyebabkan** rabun jauh" → diubah menjadi **hubungan asosiasi**
+>
+> U01: angka **92%** yang salah konteks dari ringkasan abstrak AI ditemukan
+
+::: notes
+Pesan utamanya: masalah terbesar justru ditemukan oleh orang di luar tim.
+:::
+
+## A – Action: pelajaran untuk L/C berikutnya {.smaller}
+
+1. **Mulai dari satu bukti pengguna yang sama**
+2. **Catat masalah tim secara terbuka**, jangan menunggu
+3. **Cari kritik yang tidak nyaman** dari luar tim
+
+**Yang akan saya ubah:** terlalu banyak menyiapkan draf untuk anggota lain. Berikutnya: tenggat per artefak sejak hari pertama, beri contoh, bukan draf.
+
+**Langkah berikutnya:** uji ulang T4 pada Writing Agent v0.3.
+
+## Keterbatasan dan deklarasi AI {.smaller}
+
+- Survei 25 responden (kelompok pengganti hanya 4 orang); uji T1–T5 dijalankan penyusun sendiri; uji pengguna baru 2 orang.
+- AI generatif membantu mencari literatur, menyusun kuesioner, kode, visual, draf artefak, pesan koordinasi, serta draf paper dan slide deck ini. Semua angka dan sitasi diperiksa ke sumber aslinya.
+
+**Coba Writing Agent:** Buku Academic Commons → Tema 03
+
+::: notes
+Tutup dengan ajakan mencoba agen dan terima kasih.
+:::

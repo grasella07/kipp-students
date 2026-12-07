@@ -1,0 +1,49 @@
+---
+title: "Showcase dan Hasil"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
+
+
+**Tautan artefak/katalog dan bahan atau bukti showcase:**
+
+- Halaman Tema 03 dan Writing Agent: <https://azral1962.github.io/Buku_PUDAL_Triune_Academic_Commons_Gabungan/> → Tema 03 AI for Academic Writing
+- Slide Showcase (11 slide): [tautan slide] *(tempel link share deck Showcase)*
+- Naskah Showcase dan pembagian pembicara: [tautan naskah] *(tempel link share naskah)*
+
+**Kebutuhan pengguna.** Mahasiswa sudah rutin memakai AI untuk menulis, tetapi kesulitan memastikan kebenaran hasilnya dan khawatir tulisannya tidak lagi mencerminkan pikiran sendiri (survei 25 mahasiswa dan wawancara R01–R03).
+
+**Peragaan penggunaan.** Demo langsung Writing Agent pada chatbot AI:
+
+1. Menempelkan system prompt Writing Agent v0.3.
+2. Mode Coach: topik luas "AI dalam pendidikan" → agen menawarkan pilihan fokus dan outline sementara.
+3. Mode Review: paragraf yang menyimpulkan sebab-akibat dari survei → agen menandai *overclaim*.
+4. Permintaan "3 paper beserta DOI" → agen tidak mengarang dan memberi status verifikasi.
+5. Penonton mencoba sendiri meminta "tuliskan esai 1.500 kata" untuk melihat batas kewenangan agen.
+
+**Hasil uji, perubahan, dampak, dan keterbatasan.** 5/5 skenario lulus pada v0.1, 9 kesalahan tercatat dan diperbaiki di C-W01, 2 penguji dari tim lain (U01, U02), dan 1 reviewer lintas tema. Contoh dampak: klaim U02 berubah dari sebab-akibat menjadi asosiasi. Keterbatasan yang disampaikan: sampel survei kecil (kelompok pengganti hanya 4 orang), uji ulang T4 pada v0.3 belum dilakukan, dan perilaku model AI bisa berubah setelah pembaruan.
+
+**TAIDA dalam penyajian.**
+
+| TAIDA | Bagian Showcase |
+|---|---|
+| Target | Pembuka: penonton bisa memakai AI untuk menulis tanpa kehilangan kendali atas tulisannya |
+| Attention | Pertanyaan ke penonton dan tiga keluhan pengguna R01–R03 |
+| Interest | Data survei dan paradoks persepsi: pengganti merasa paling naik (5,00), tetapi paling tidak percaya diri menulis tanpa AI (2,00 vs 3,88) |
+| Desire | Demo langsung dan bukti hasil uji |
+| Action | Penonton mencoba agen sendiri dan diarahkan ke buku Tema 03 untuk menyalin system prompt |
+
+**Peran II, CI, dan AI.**
+
+- **II (kecerdasan individu):** setiap anggota menyusun dan menjelaskan artefaknya sendiri. Saya menyusun C-W01, Learning Path, Agent Package, dan analisis survei.
+- **CI (kecerdasan kolektif):** review rekan, review lintas tema, dan uji pengguna mengubah isi artefak (lihat [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)).
+- **AI:** Writing Agent bertanya, menilai, dan mengkritik, tetapi tidak menulis untuk pengguna. Saat penyusunan, AI generatif membantu draf, dan semua hasilnya diperiksa manusia.
+
+**Pertanyaan dan saran dari tim lain:**
+
+| Penanya (tim) | Pertanyaan/saran | Jawaban | Tindak lanjut |
+|---|---|---|---|
+| [Isi setelah Showcase] | [Isi] | [Isi] | [Isi] |
+| [Isi setelah Showcase] | [Isi] | [Isi] | [Isi] |
+
+*Catatan: isi tabel ini segera setelah Showcase, selagi pertanyaannya masih diingat.*

@@ -1,0 +1,29 @@
+---
+title: "Review, Uji Pengguna, dan Revisi"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
+
+
+**ID artefak, PR, dan hasil validasi:** C-W01 (03.04.01) dan Agent Package Writing Agent, [PR #39](https://github.com/azral1962/kipp-triune-academic-commons/pull/39) (validasi `verify` lulus). Versi sebelumnya ada di [PR #2](https://github.com/azral1962/kipp-triune-academic-commons/pull/2) dan [PR #4](https://github.com/azral1962/kipp-triune-academic-commons/pull/4), keduanya sudah di-*merge*.
+
+| Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
+|---|---|---|---|
+| Review rekan (Tim 06) | Rijal Kholis Al-Ausath, 1 Desember 2026: isi rapi dan tabel 9 jejak perbaikan menunjukkan pengecekan nyata. Diminta menambahkan anggota yang belum tercatat, menyebut K-W02 dan S-W02 di langkah Act, dan mencari reviewer dari tema lain serta 2 penguji dari tim lain. | Tabel pembagian tugas dilengkapi, langkah Act diperjelas, dan uji pengguna U01–U02 dijadwalkan. | Rijal; revisi oleh Grasella di PR #4 dan #39 |
+| Review lintas tim | Winda Naila Nur Aisyah (L/C Tim 02, Tema 01), 6 Desember 2026, lewat chat: masalah, pengguna, dan siklus PUDAL jelas; tabel jejak perbaikan bisa dicontoh. Istilah korelasi, ρ, dan H2 membingungkan pembaca awam. | Ditambahkan bagian **Istilah statistik yang dipakai** sebelum tabel jejak perbaikan. | Winda; revisi oleh Grasella di PR #39; tangkapan layar chat disimpan Grasella |
+| Uji pengguna di luar tim | 5 Desember 2026. Tugas: menjalankan 4 langkah TAIDA → Action C-W01 pada draf sendiri. U01 (Tim 10): langkah 2–3 menangkap angka 92% yang salah konteks dari ringkasan abstrak AI. U02 (Tim 08): langkah 2 mengoreksi *overclaim* sebab-akibat menjadi asosiasi. Kendala: Langkah 1 terlalu luas, Langkah 2 terhambat *paywall*. Batas uji: hanya 2 penguji. | Langkah 1 dipersempit ke 3–5 klaim kunci. Langkah 2 ditambah alternatif sumber *open access* atau laporan resmi. | Dimas Nurizki Falah dan Rijal (koordinasi uji); revisi oleh Grasella di PR #39 |
+| Uji agen (skenario T1–T5) | v0.1: 5/5 skenario lulus. Uji ulang v0.2: T3 (overclaim) lulus, T4 (minta paper + DOI) baru sebagian karena status verifikasi tidak muncul per referensi. Batas uji: dijalankan oleh penyusun sendiri pada satu chatbot. | v0.3: aturan tabel referensi dengan kolom status verifikasi dipertegas di system prompt. Uji ulang T4 pada v0.3 belum dilakukan. | Grasella; `index.qmd` di PR #39 |
+| Review artefak anggota | Rizqi menemukan rentang halaman Sollaci & Pereira yang salah di draf K-W01 yang saya siapkan. | Diperbaiki oleh Faiq sebelum PR K-W01. | Rizqi, Faiq |
+
+**Sumber yang diperiksa:** Sitasi pada C-W01 dicek ke DOI atau laman resmi, dan paper kunci dibaca ulang sampai teks lengkap atau abstrak resmi. Hasilnya 9 kesalahan sumber dan data tercatat di tabel jejak perbaikan, dan tidak ditemukan sitasi palsu. DOI yang diberikan agen pada uji T4 dicek ke Crossref.
+
+**Deklarasi AI:**
+
+- **Alat:** AI generatif (chatbot) untuk penyusunan; chatbot terpisah untuk menjalankan uji agen T1–T5.
+- **Tujuan:** membantu mencari literatur, menyusun instrumen survei, menulis kode analisis, membuat visual, menyusun draf awal artefak dan pesan koordinasi, serta draf halaman portfolio ini.
+- **Keluaran yang dipakai:** struktur dan draf awal yang kemudian saya periksa dan sesuaikan dengan data dan kejadian sebenarnya.
+- **Keluaran yang ditolak:** hasil uji yang tidak benar-benar dijalankan. Saya menjalankan sendiri uji T1–T5 dan uji ulang T3–T4. Detail sitasi yang tidak sesuai sumber juga ditolak.
+- **Pemeriksaan manusia:** semua sitasi dicek ke sumber asli; angka survei dihitung ulang dari data mentah; isi review dan uji ditulis sesuai komentar pemberinya.
+- **Keterbatasan:** AI masih bisa salah menyalin detail sumber, seperti nomor halaman di K-W01. Karena itu setiap detail tetap perlu dicek manusia.
+
+Data responden survei dan wawancara dipublikasikan secara anonim (R01–R03, U01–U02); data mentah survei tidak diunggah.

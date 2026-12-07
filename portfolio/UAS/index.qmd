@@ -1,0 +1,38 @@
+---
+title: "Portfolio UAS — KIPP Triune Academic Commons"
+status: "Dalam proses"
+---
+
+Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:**
+
+| Butir | Isi |
+|---|---|
+| Penyusun portfolio | Grasella — 18225079 (GitHub: grasella07), L/C Tim 05 |
+| Tema | 03 — AI for Academic Writing (agen: Writing Agent) |
+| Tim pasangan | Tim 05: Grasella, Faiq, Nathanael, Michelle, Dimas Nurizki Falah · Tim 06: Rijal Kholis Al-Ausath, Rizqi, Omerio Orlando Manalu, Davindra, Kezia Caren Cahyadi (tidak dapat dihubungi; tugas dialihkan) |
+| Repo resmi | <https://github.com/azral1962/kipp-triune-academic-commons> |
+| Buku/katalog | <https://azral1962.github.io/Buku_PUDAL_Triune_Academic_Commons_Gabungan/> |
+| Periode | November – Desember 2026 |
+| Status | Semua 7 artefak, Learning Path, dan Agent Package sudah punya PR. PR #2, #3, #4 sudah di-*merge*; PR lain menunggu review/merge koordinator. |
+
+- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
+- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
+- [Showcase dan Hasil](03-showcase.qmd)
+- [Refleksi Individual](04-refleksi-individual.qmd)
+
+**Bukti tambahan (pesan TAIDA tentang kontribusi saya):**
+
+- [Paper: Dari Dua Tim Menjadi Satu Agen](paper-taida-kontribusi.qmd)
+- [Slide deck TAIDA](slides-taida-kontribusi.qmd)
+
+## Pemeriksaan submisi
+
+- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+
+[Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

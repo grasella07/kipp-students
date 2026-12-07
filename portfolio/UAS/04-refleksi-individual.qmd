@@ -1,0 +1,18 @@
+---
+title: "Refleksi Individual"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
+
+
+Portfolio ini milik individu. Refleksi anggota lain ada di portfolio masing-masing, dan refleksi tim tercatat di C-W01 bagian Peer review, uji pengguna, dan refleksi.
+
+## Grasella — 18225079
+
+- **Kontribusi:** Sebagai L/C Tim 05, saya mengoordinasikan Tim 05 dan Tim 06 untuk tujuh artefak Tema 03. Saya menyusun C-W01 ([PR #2](https://github.com/azral1962/kipp-triune-academic-commons/pull/2), [#4](https://github.com/azral1962/kipp-triune-academic-commons/pull/4), [#39](https://github.com/azral1962/kipp-triune-academic-commons/pull/39)), Learning Path ([PR #3](https://github.com/azral1962/kipp-triune-academic-commons/pull/3)), dan Agent Package Writing Agent v0.3 (PR #39). Saya juga menyediakan data survei 25 mahasiswa sebagai bukti discovery bersama dan menguji agen dengan skenario T1–T5. Keputusan penting saya adalah mengalihkan tugas anggota yang tidak dapat dihubungi ke Dimas dan Rijal, alih-alih menunggu, dan mencatatnya terbuka di tabel pembagian tugas. Proses lengkapnya saya ceritakan dalam [paper TAIDA](paper-taida-kontribusi.qmd) dan [slide deck](slides-taida-kontribusi.qmd).
+
+- **Komunikasi dan kolaborasi:** Review Rijal pada PR pertama mengubah rencana saya. Ia menunjukkan bahwa review dari Tim 06 hanya terhitung review rekan, sehingga C-W01 masih butuh reviewer dari tema lain dan uji ke mahasiswa tim lain. Karena itu saya meminta review dari Winda (Tim 02, Tema 01), sementara Dimas dan Rijal mengoordinasikan uji ke U01 dan U02. Hasil uji itu membuat Langkah 1 dan 2 C-W01 direvisi. Saya juga belajar mengganti pesan panjang yang jarang dibaca dengan pesan singkat bernomor yang menyebut nama penanggung jawab dan langkah berikutnya.
+
+- **Integritas AI:** Saya memakai AI generatif untuk membantu mencari literatur, menyusun kuesioner, menulis kode analisis, membuat visual, menyusun draf artefak dan pesan koordinasi, serta draf portfolio dan refleksi ini. Saya menolak memakai hasil uji yang tidak benar-benar dijalankan: uji T1–T5 dan uji ulang T3–T4 saya jalankan sendiri. Semua sitasi saya cek ke DOI atau laman resmi. Keterbatasannya terlihat di K-W01: draf yang saya siapkan dengan bantuan AI memuat nomor halaman yang salah, dan baru ketahuan saat Rizqi mereview.
+
+- **Pembelajaran:** Saya belajar bahwa masukan paling berguna datang dari orang di luar tim yang benar-benar mencoba karya kita, bukan dari pemeriksaan sendiri. Saya juga sadar terlalu banyak menyiapkan draf untuk anggota lain. Langkah perbaikan yang bisa diperiksa: menjalankan uji ulang T4 pada Writing Agent v0.3 dan mencatat hasilnya di `index.qmd` Tema 03. Untuk proyek berikutnya, saya akan menetapkan tenggat per artefak sejak hari pertama.
