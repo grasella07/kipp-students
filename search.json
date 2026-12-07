@@ -2308,6 +2308,69 @@
     "text": "Tindak lanjut dan batas bukti\n\n1. Rencana tindak lanjut dua minggu\n\n\n\n\n\n\n\n\nWaktu atau kegiatan\nTindakan\nBukti yang dicatat\n\n\n\n\nSaat tugas diberikan\nMembaca instruksi dan mengidentifikasi bagian yang perlu dikerjakan\nTanggal tugas diberikan dan tanggal mulai\n\n\nSatu sampai dua hari pertama, jika memungkinkan\nMemulai pengerjaan meskipun hanya selama 15 menit\nWaktu mulai dan bagian yang berhasil dikerjakan\n\n\nSetiap hari\nMengalokasikan sekitar satu sampai dua jam untuk belajar di luar kelas dalam sesi yang lebih pendek\nDurasi belajar aktual dan jumlah sesi\n\n\nSebelum belajar\nMenjauhkan ponsel atau mengaktifkan mode fokus\nApakah strategi fokus digunakan\n\n\nKetika bingung\nMenandai konsep yang belum dipahami dan mencoba langkah kecil\nBagian yang sulit dan upaya yang telah dilakukan\n\n\nJika masih kesulitan\nMencari contoh sederhana, referensi, atau bertanya kepada teman\nSumber bantuan yang digunakan dan hasilnya\n\n\nSetelah belajar\nMencatat kemajuan dan bagian yang masih sulit\nBagian selesai, hasil latihan, dan pemahaman\n\n\nAkhir dua minggu\nMenilai konsistensi dan menentukan strategi yang perlu dipertahankan atau diubah\nRekap waktu mulai, durasi, kemajuan, dan hambatan\n\n\n\nTarget durasi belajar satu sampai dua jam per hari merupakan sasaran yang direncanakan, bukan klaim bahwa mahasiswa telah melaksanakannya setiap hari.\n\n\n2. Batas bukti dan validitas kesimpulan\nKesimpulan dalam laporan ini perlu dibaca dengan memperhatikan batas bukti berikut:\n\nPengalaman menunda tugas pemrograman merupakan pengalaman nyata yang dilaporkan oleh mahasiswa.\nRespons Dimas merupakan bagian dari simulasi karakter fiktif. Tidak ada klaim bahwa Dimas nyata telah melakukan eksperimen belajar tiga hari.\nHasil asesmen menunjukkan bahwa mahasiswa dapat mengidentifikasi hambatan dan merumuskan alternatif tindakan. Hasil ini tidak membuktikan bahwa perilaku belajar sudah berubah secara konsisten.\nRencana dua minggu merupakan rencana tindak lanjut. Evaluasi keberhasilannya membutuhkan catatan pelaksanaan yang benar-benar dibuat selama periode tersebut.\nPenilaian enam dimensi merupakan usulan AI yang perlu ditinjau oleh dosen, khususnya apabila rubrik resmi mensyaratkan bukti tambahan atau transkrip lengkap.\n\n\n\n3. Kesimpulan akhir\nBerdasarkan asesmen, simulasi, evaluasi, dan uji ulang, mahasiswa telah mengidentifikasi pola penundaan yang dipicu oleh kebingungan dan merumuskan strategi yang lebih operasional untuk menghadapinya. Strategi tersebut mencakup memulai selama 15 menit, membagi tugas menjadi bagian kecil, mengurangi distraksi ponsel, mencari bantuan secara bertahap, dan mengevaluasi kemajuan berdasarkan hasil yang dapat diamati.\nDalam komunikasi interpersonal, mahasiswa memperoleh pembelajaran mengenai pentingnya memahami perspektif target sebelum menawarkan solusi. Simulasi Dimas menunjukkan bagaimana pertanyaan terbuka, indikator yang terukur, dan penghargaan terhadap otonomi dapat digunakan untuk merancang percobaan yang lebih sesuai dengan kebutuhan target.\nDengan demikian, hasil utama yang dapat dinyatakan saat ini adalah peningkatan kejelasan pemahaman dan perencanaan tindakan. Perubahan kebiasaan belajar yang nyata masih perlu diperiksa melalui penerapan dan pencatatan selama dua minggu. Laporan ini tidak menyamakan niat, rencana, atau persetujuan dalam simulasi dengan bukti keberhasilan pelaksanaan."
   },
   {
+    "objectID": "portfolio/UAS/paper-taida-kontribusi.html",
+    "href": "portfolio/UAS/paper-taida-kontribusi.html",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "",
+    "text": "Tulisan ini ditujukan untuk asesor UAS dan mahasiswa yang akan menjadi L/C (leader/coordinator) di proyek kolaboratif berikutnya. Setelah membacanya, pembaca diharapkan tahu bagaimana tujuh artefak dari dua tim menjadi satu agen yang teruji, apa peran saya di dalamnya, dan tiga pelajaran yang bisa dipakai L/C berikutnya. Isi tulisan ini sama dengan slide deck TAIDA pendampingnya.\nRingkasan. Tema 03 menuntut Tim 05 dan Tim 06 menghasilkan tujuh artefak, satu Learning Path, dan satu Agent Package yang saling terhubung. Masalahnya, dua tim bekerja dengan ritme berbeda, satu anggota tidak dapat dihubungi, dan sebagian besar anggota baru pertama kali memakai alur fork–branch–pull request. Saya menyelesaikannya dengan tiga keputusan: memakai data survei saya sebagai dasar bersama, mengalihkan tugas yang macet secara terbuka, dan sengaja mencari kritik dari luar tim. Hasilnya, semua artefak sudah punya PR, Writing Agent lulus 5 dari 5 skenario uji pada v0.1, dan C-W01 direvisi berdasarkan uji dua pengguna dari tim lain."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kontribusi.html#target",
+    "href": "portfolio/UAS/paper-taida-kontribusi.html#target",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "",
+    "text": "Tulisan ini ditujukan untuk asesor UAS dan mahasiswa yang akan menjadi L/C (leader/coordinator) di proyek kolaboratif berikutnya. Setelah membacanya, pembaca diharapkan tahu bagaimana tujuh artefak dari dua tim menjadi satu agen yang teruji, apa peran saya di dalamnya, dan tiga pelajaran yang bisa dipakai L/C berikutnya. Isi tulisan ini sama dengan slide deck TAIDA pendampingnya.\nRingkasan. Tema 03 menuntut Tim 05 dan Tim 06 menghasilkan tujuh artefak, satu Learning Path, dan satu Agent Package yang saling terhubung. Masalahnya, dua tim bekerja dengan ritme berbeda, satu anggota tidak dapat dihubungi, dan sebagian besar anggota baru pertama kali memakai alur fork–branch–pull request. Saya menyelesaikannya dengan tiga keputusan: memakai data survei saya sebagai dasar bersama, mengalihkan tugas yang macet secara terbuka, dan sengaja mencari kritik dari luar tim. Hasilnya, semua artefak sudah punya PR, Writing Agent lulus 5 dari 5 skenario uji pada v0.1, dan C-W01 direvisi berdasarkan uji dua pengguna dari tim lain."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kontribusi.html#attention-masalah-yang-saya-hadapi",
+    "href": "portfolio/UAS/paper-taida-kontribusi.html#attention-masalah-yang-saya-hadapi",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "1 Attention: masalah yang saya hadapi",
+    "text": "1 Attention: masalah yang saya hadapi\nPada awal proyek, Tema 03 hanya berupa daftar tugas: tujuh artefak (K-W01, K-W02, S-W01, S-W02, P-W01, P-W02, C-W01), satu Learning Path berbasis PUDAL, dan satu Writing Agent. Semua dikerjakan oleh dua tim dalam satu repositori bersama dan harus selesai sebelum Showcase.\nSebagai L/C Tim 05, saya melihat empat risiko.\n\nArtefak tidak nyambung. Setiap anggota memegang artefak sendiri. Tanpa masalah pengguna yang sama, tujuh artefak bisa menjadi tujuh tulisan lepas, padahal agen harus menggabungkan semuanya.\nAlur GitHub baru. Sebagian besar anggota belum pernah memakai fork, branch, dan pull request. Satu kesalahan, misalnya mengedit langsung di fork tanpa sync, bisa membuat PR bentrok.\nAnggota tidak dapat dihubungi. Satu anggota Tim 06 tidak merespons selama pengerjaan, sehingga tugasnya terancam kosong.\nReview hanya dari dalam. Review dari tim pasangan mudah didapat, tetapi panduan proyek meminta review lintas tim dan uji ke minimal dua pengguna dari luar tim."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kontribusi.html#interest-apa-yang-saya-lakukan",
+    "href": "portfolio/UAS/paper-taida-kontribusi.html#interest-apa-yang-saya-lakukan",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "2 Interest: apa yang saya lakukan",
+    "text": "2 Interest: apa yang saya lakukan\nSaya mengerjakan koordinasi ini dengan siklus PUDAL yang sama dengan isi Learning Path kami.\n\n2.1 Perceive dan Understand: mulai dari pengguna\nSaya memutuskan bahwa semua artefak harus berangkat dari satu bukti kebutuhan pengguna. Bukti itu saya ambil dari survei capstone saya terhadap 25 mahasiswa dari 11 fakultas. Hasilnya, 23 dari 25 responden sudah memakai AI untuk menulis, dan 56% memakainya setidaknya sekali seminggu. AI paling sering dipakai untuk parafrase (skor 3,84 dari 5) dan paling jarang untuk sitasi (1,76).\nTim 05 kemudian mewawancarai tiga calon pengguna (R01–R03). Keluhannya sejalan dengan survei: referensi dari AI tidak ditemukan, ringkasan AI tidak sesuai jurnal asli, dan tulisan AI terasa kaku. Temuan ini saya petakan ke artefak dalam satu tabel kebutuhan → artefak di halaman Tema 03, sehingga setiap anggota tahu kebutuhan mana yang dijawab artefaknya.\nSurvei juga memberi prinsip desain. Mahasiswa yang memakai AI sebagai pengganti (n = 4) merasa kemampuannya paling naik (5,00), tetapi paling tidak percaya diri menulis tanpa AI (2,00). Kelompok pendamping (n = 17) skornya 3,88. Karena itu Writing Agent sengaja dirancang sebagai pendamping: bertanya, menilai, dan mengkritik, tetapi tidak menulis untuk pengguna.\n\n\n2.2 Decide: tiga keputusan koordinasi\nKeputusan 1: pembagian tugas tertulis dan panduan langkah demi langkah. Saya membagi artefak per anggota di dokumen bersama, lengkap dengan nama, ID artefak, dan langkah GitHub yang harus dilakukan. Untuk anggota yang belum paham alurnya, saya menjelaskan langkah fork, sync, branch, dan PR satu per satu.\nKeputusan 2: mengalihkan tugas yang macet, tidak menunggu. Saat satu anggota Tim 06 tetap tidak dapat dihubungi, saya mengalihkan tugasnya ke Dimas dan Rijal. Pengalihan itu saya catat terbuka di tabel pembagian tugas C-W01, supaya asesor dan anggota lain tahu siapa mengerjakan apa. Untuk artefak yang tertinggal, saya juga menyiapkan draf awal yang kemudian dipakai atau diganti oleh pemilik artefaknya, dengan atribusi yang ditulis di file.\nKeputusan 3: mencari kritik dari luar tim. Saya tidak berhenti di review rekan. Saya meminta review dari L/C tema lain, dan Dimas serta Rijal mengoordinasikan uji ke dua mahasiswa dari tim lain.\n\n\n2.3 Act: yang saya bangun\nDi luar koordinasi, saya menyusun tiga bagian utama:\n\nC-W01 (Revisi draf dengan jejak perbaikan). Case study ini memakai draf capstone saya sebagai kasus nyata. Saya mengecek sitasi ke DOI atau laman resmi dan membaca ulang paper kunci sampai teks lengkap atau abstrak resmi. Hasilnya, 9 kesalahan sumber dan data tercatat di tabel jejak perbaikan, dan tidak ditemukan sitasi palsu.\nLearning Path Tema 03. Halaman ini merangkai ketujuh artefak dalam satu perjalanan PUDAL.\nWriting Agent v0.3. Satu system prompt dengan Mode Coach untuk menyusun outline dan Mode Review untuk mengkritik 3–5 klaim kunci. Batasnya tegas: tidak menulis esai utuh dan tidak mengarang referensi. Saya menyusun lima skenario uji (T1–T5) dan menjalankannya sendiri."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kontribusi.html#desire-hasil-dan-bukti",
+    "href": "portfolio/UAS/paper-taida-kontribusi.html#desire-hasil-dan-bukti",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "3 Desire: hasil dan bukti",
+    "text": "3 Desire: hasil dan bukti\n\n\n\n\n\n\n\nBukti\nHasil\n\n\n\n\nStatus artefak\n7 artefak, Learning Path, dan Agent Package sudah punya PR; PR #2, #3, #4, #15, dan #37 sudah di-merge\n\n\nUji agen v0.1\n5 dari 5 skenario lulus\n\n\nUji ulang v0.2\nT3 (overclaim) lulus; T4 (minta paper + DOI) sebagian → diperbaiki di v0.3\n\n\nPengecekan sumber C-W01\n9 kesalahan sumber dan data tercatat dan diperbaiki, 0 sitasi palsu\n\n\nUji pengguna luar tim\nU01 (Tim 10) dan U02 (Tim 08) memakai C-W01 pada draf sendiri\n\n\nReview\nRijal (review rekan, 1 Desember 2026) dan Winda, Tema 01 (lintas tema, 6 Desember 2026)\n\n\n\nKritik dari luar tim terbukti mengubah karya. Review Rijal membuat kami menambah reviewer lintas tema dan uji pengguna. Uji U01 dan U02 menunjukkan Langkah 1 C-W01 terlalu luas dan Langkah 2 terhambat paywall. Akibatnya, Langkah 1 dipersempit ke 3–5 klaim kunci dan Langkah 2 diberi alternatif sumber open access. Review Winda membuat kami menambahkan penjelasan istilah statistik untuk pembaca awam.\nDampaknya juga terlihat pada tulisan pengguna. U02 awalnya menulis bahwa penggunaan ponsel berat “secara langsung menyebabkan” rabun jauh. Setelah menjalankan langkah C-W01, klaimnya diubah menjadi hubungan asosiasi. U01 menemukan angka 92% yang salah konteks karena AI keliru menyimpulkan abstrak."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kontribusi.html#action-pelajaran-untuk-lc-berikutnya",
+    "href": "portfolio/UAS/paper-taida-kontribusi.html#action-pelajaran-untuk-lc-berikutnya",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "4 Action: pelajaran untuk L/C berikutnya",
+    "text": "4 Action: pelajaran untuk L/C berikutnya\n\nMulai dari satu bukti pengguna yang sama. Data survei dan wawancara membuat tujuh artefak punya arah yang sama, dan setiap anggota bisa menjelaskan kenapa artefaknya penting.\nCatat masalah tim secara terbuka. Mengalihkan tugas yang macet lebih baik daripada menunggu, asalkan dicatat jujur di tabel pembagian tugas.\nCari kritik yang tidak nyaman. Uji oleh orang di luar tim menemukan masalah yang tidak terlihat oleh penyusun.\n\nAda juga yang akan saya lakukan berbeda. Saya terlalu banyak menyiapkan draf untuk anggota lain. Cara ini menyelamatkan tenggat, tetapi mengurangi kesempatan mereka belajar dari nol. Di proyek berikutnya saya akan menetapkan tenggat per artefak sejak hari pertama dan memberi contoh, bukan draf.\nLangkah berikutnya: menjalankan uji ulang T4 pada Writing Agent v0.3 dan mencatat hasilnya di halaman Tema 03."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kontribusi.html#keterbatasan",
+    "href": "portfolio/UAS/paper-taida-kontribusi.html#keterbatasan",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "5 Keterbatasan",
+    "text": "5 Keterbatasan\n\nSurvei hanya 25 responden, dan kelompok pengganti hanya 4 orang, sehingga temuan paradoks persepsi masih indikatif.\nUji T1–T5 dijalankan oleh penyusun sendiri pada satu chatbot, dan uji ulang T4 pada v0.3 belum dilakukan.\nUji pengguna baru melibatkan dua orang."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kontribusi.html#pernyataan-penggunaan-ai",
+    "href": "portfolio/UAS/paper-taida-kontribusi.html#pernyataan-penggunaan-ai",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "Pernyataan penggunaan AI",
+    "text": "Pernyataan penggunaan AI\nSaya memakai AI generatif untuk membantu mencari literatur, menyusun instrumen survei, menulis kode analisis, membuat visual, menyusun draf artefak dan pesan koordinasi, serta menyusun draf paper ini dan slide deck pendampingnya. Semua angka diambil dari data survei, file artefak, dan catatan review yang sebenarnya. Sitasi dicek ke sumber asli, dan hasil uji agen berasal dari uji yang saya jalankan sendiri. Saya bertanggung jawab atas seluruh isi tulisan ini."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kontribusi.html#tautan-bukti",
+    "href": "portfolio/UAS/paper-taida-kontribusi.html#tautan-bukti",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "Tautan bukti",
+    "text": "Tautan bukti\n\nRepo resmi: https://github.com/azral1962/kipp-triune-academic-commons\nC-W01 dan Agent Package: PR #39; versi awal PR #2 dan PR #4\nLearning Path: PR #3\nBuku Academic Commons: https://azral1962.github.io/Buku_PUDAL_Triune_Academic_Commons_Gabungan/"
+  },
+  {
     "objectID": "lk/lk-13.html",
     "href": "lk/lk-13.html",
     "title": "Lembar Kerja Bab 13",
@@ -5236,6 +5299,62 @@
     "title": "Lembar Kerja Bab 14",
     "section": "",
     "text": "Jika konteks profesional atau akademik menuntut transparansi, gunakan format standar berikut:\n“Draf pesan ini disusun dengan bantuan AI sebagai [Sebutkan Peran AI, misal: pelatih/penerjemah], namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada [Nama Pengguna].”"
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida-kontribusi.html#t-target",
+    "href": "portfolio/UAS/slides-taida-kontribusi.html#t-target",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "T – Target",
+    "text": "T – Target\nTujuan: setelah membaca slide ini, pembaca tahu bagaimana tujuh artefak dari dua tim menjadi satu agen yang teruji, apa peran saya di dalamnya, dan tiga pelajaran untuk L/C berikutnya.\n\nRingkasan visual dari paper Dari Dua Tim Menjadi Satu Agen\nTema 03: AI for Academic Writing\nTim 05 + Tim 06: 7 artefak, 1 Learning Path, 1 Writing Agent\nPeran saya: L/C Tim 05, penyusun C-W01, Learning Path, dan Agent Package\n\n\nBuka dengan konteks singkat: proyek ini dikerjakan dua tim dalam satu repo bersama, dan saya bertugas menyatukannya."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida-kontribusi.html#a-attention-empat-risiko-di-awal",
+    "href": "portfolio/UAS/slides-taida-kontribusi.html#a-attention-empat-risiko-di-awal",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "A – Attention: empat risiko di awal",
+    "text": "A – Attention: empat risiko di awal\n\n\n\n\n\n\n\nRisiko\nKenapa berbahaya\n\n\n\n\nArtefak tidak nyambung\n7 tulisan lepas tidak bisa jadi satu agen\n\n\nAlur GitHub baru\nfork, branch, PR belum dikuasai sebagian besar anggota\n\n\nAnggota tidak dapat dihubungi\nTugasnya terancam kosong\n\n\nReview hanya dari dalam\nPanduan minta review lintas tim dan 2 penguji luar tim\n\n\n\n\nTekankan risiko pertama: tanpa masalah pengguna yang sama, agen tidak punya dasar."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida-kontribusi.html#i-interest-mulai-dari-pengguna",
+    "href": "portfolio/UAS/slides-taida-kontribusi.html#i-interest-mulai-dari-pengguna",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "I – Interest: mulai dari pengguna",
+    "text": "I – Interest: mulai dari pengguna\n\n\nSurvei 25 mahasiswa, 11 fakultas\n\n23 dari 25 memakai AI untuk menulis\n56% memakai AI setidaknya seminggu sekali\nParafrase 3,84 vs sitasi 1,76 (skala 1–5)\n\n\nWawancara R01–R03\n\nReferensi AI tidak ditemukan\nRingkasan AI tidak sesuai jurnal\nTulisan AI kaku, bukan gaya sendiri\n\n\nSemua artefak dipetakan ke kebutuhan ini dalam satu tabel di halaman Tema 03.\n\nIni keputusan pertama saya: data survei capstone saya dijadikan bukti discovery bersama untuk dua tim."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida-kontribusi.html#i-interest-tiga-keputusan-koordinasi",
+    "href": "portfolio/UAS/slides-taida-kontribusi.html#i-interest-tiga-keputusan-koordinasi",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "I – Interest: tiga keputusan koordinasi",
+    "text": "I – Interest: tiga keputusan koordinasi\nDasar bersama: survei dan wawancara di slide sebelumnya → Writing Agent dirancang sebagai pendamping, karena kelompok pengganti (n = 4) merasa kemampuannya paling naik (5,00), tetapi paling tidak percaya diri menulis tanpa AI (2,00 vs 3,88 pada pendamping).\n\nPembagian tugas tertulis + panduan GitHub langkah demi langkah untuk setiap anggota\nMengalihkan tugas yang macet ke Dimas dan Rijal, dicatat terbuka di tabel pembagian tugas\nMencari kritik dari luar tim: reviewer lintas tema dan uji ke 2 mahasiswa tim lain\n\nYang saya bangun: C-W01, Learning Path, dan Writing Agent v0.3 (Mode Coach + Mode Review, tidak menulis esai, tidak mengarang referensi).\n\nJelaskan bahwa keputusan kedua paling berat: memilih tidak menunggu, tapi tetap jujur mencatatnya."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida-kontribusi.html#d-desire-hasilnya",
+    "href": "portfolio/UAS/slides-taida-kontribusi.html#d-desire-hasilnya",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "D – Desire: hasilnya",
+    "text": "D – Desire: hasilnya\n\n\n\n\n\n\n\nBukti\nHasil\n\n\n\n\nStatus PR\nSemua artefak sudah punya PR; #2, #3, #4, #15, #37 di-merge\n\n\nUji agen v0.1\n5/5 skenario lulus\n\n\nJejak perbaikan C-W01\n9 kesalahan sumber dan data diperbaiki, 0 sitasi palsu\n\n\nUji pengguna\nU01 (Tim 10), U02 (Tim 08)\n\n\nReview\nRijal (rekan), Winda (lintas tema)"
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida-kontribusi.html#d-desire-kritik-yang-mengubah-karya",
+    "href": "portfolio/UAS/slides-taida-kontribusi.html#d-desire-kritik-yang-mengubah-karya",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "D – Desire: kritik yang mengubah karya",
+    "text": "D – Desire: kritik yang mengubah karya\n\nReview Rijal → tambah reviewer lintas tema dan uji pengguna\nUji U01 dan U02 → Langkah 1 dipersempit ke 3–5 klaim kunci; Langkah 2 diberi alternatif paywall\nReview Winda → ditambah penjelasan istilah statistik\n\n\nU02: “ponsel berat menyebabkan rabun jauh” → diubah menjadi hubungan asosiasi\nU01: angka 92% yang salah konteks dari ringkasan abstrak AI ditemukan\n\n\nPesan utamanya: masalah terbesar justru ditemukan oleh orang di luar tim."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida-kontribusi.html#a-action-pelajaran-untuk-lc-berikutnya",
+    "href": "portfolio/UAS/slides-taida-kontribusi.html#a-action-pelajaran-untuk-lc-berikutnya",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "A – Action: pelajaran untuk L/C berikutnya",
+    "text": "A – Action: pelajaran untuk L/C berikutnya\n\nMulai dari satu bukti pengguna yang sama\nCatat masalah tim secara terbuka, jangan menunggu\nCari kritik yang tidak nyaman dari luar tim\n\nYang akan saya ubah: terlalu banyak menyiapkan draf untuk anggota lain. Berikutnya: tenggat per artefak sejak hari pertama, beri contoh, bukan draf.\nLangkah berikutnya: uji ulang T4 pada Writing Agent v0.3."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida-kontribusi.html#keterbatasan-dan-deklarasi-ai",
+    "href": "portfolio/UAS/slides-taida-kontribusi.html#keterbatasan-dan-deklarasi-ai",
+    "title": "Dari Dua Tim Menjadi Satu Agen",
+    "section": "Keterbatasan dan deklarasi AI",
+    "text": "Keterbatasan dan deklarasi AI\n\nSurvei 25 responden (kelompok pengganti hanya 4 orang); uji T1–T5 dijalankan penyusun sendiri; uji pengguna baru 2 orang.\nAI generatif membantu mencari literatur, menyusun kuesioner, kode, visual, draf artefak, pesan koordinasi, serta draf paper dan slide deck ini. Semua angka dan sitasi diperiksa ke sumber aslinya.\n\nCoba Writing Agent: Buku Academic Commons → Tema 03\n\nTutup dengan ajakan mencoba agen dan terima kasih."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225079.html",
