@@ -1,0 +1,98 @@
+---
+title: "Dari Dua Tim Menjadi Satu Agen"
+subtitle: "Kontribusi saya sebagai L/C Tim 05 dalam mengoordinasikan pembangunan Writing Agent (Tema 03 AI for Academic Writing)"
+author: "Grasella (18225079) — L/C Tim 05"
+date: 2026-12-07
+lang: id
+format:
+  html:
+    toc: true
+    number-sections: true
+---
+
+## Target {.unnumbered}
+
+Tulisan ini ditujukan untuk asesor UAS dan mahasiswa yang akan menjadi L/C (*leader/coordinator*) di proyek kolaboratif berikutnya. Setelah membacanya, pembaca diharapkan tahu bagaimana tujuh artefak dari dua tim menjadi satu agen yang teruji, apa peran saya di dalamnya, dan tiga pelajaran yang bisa dipakai L/C berikutnya. Isi tulisan ini sama dengan [slide deck TAIDA](slides-taida-kontribusi.qmd) pendampingnya.
+
+**Ringkasan.** Tema 03 menuntut Tim 05 dan Tim 06 menghasilkan tujuh artefak, satu Learning Path, dan satu Agent Package yang saling terhubung. Masalahnya, dua tim bekerja dengan ritme berbeda, satu anggota tidak dapat dihubungi, dan sebagian besar anggota baru pertama kali memakai alur *fork–branch–pull request*. Saya menyelesaikannya dengan tiga keputusan: memakai data survei saya sebagai dasar bersama, mengalihkan tugas yang macet secara terbuka, dan sengaja mencari kritik dari luar tim. Hasilnya, semua artefak sudah punya PR, Writing Agent lulus 5 dari 5 skenario uji pada v0.1, dan C-W01 direvisi berdasarkan uji dua pengguna dari tim lain.
+
+## Attention: masalah yang saya hadapi
+
+Pada awal proyek, Tema 03 hanya berupa daftar tugas: tujuh artefak (K-W01, K-W02, S-W01, S-W02, P-W01, P-W02, C-W01), satu Learning Path berbasis PUDAL, dan satu Writing Agent. Semua dikerjakan oleh dua tim dalam satu repositori bersama dan harus selesai sebelum Showcase.
+
+Sebagai L/C Tim 05, saya melihat empat risiko.
+
+1. **Artefak tidak nyambung.** Setiap anggota memegang artefak sendiri. Tanpa masalah pengguna yang sama, tujuh artefak bisa menjadi tujuh tulisan lepas, padahal agen harus menggabungkan semuanya.
+2. **Alur GitHub baru.** Sebagian besar anggota belum pernah memakai *fork*, *branch*, dan *pull request*. Satu kesalahan, misalnya mengedit langsung di fork tanpa *sync*, bisa membuat PR bentrok.
+3. **Anggota tidak dapat dihubungi.** Satu anggota Tim 06 tidak merespons selama pengerjaan, sehingga tugasnya terancam kosong.
+4. **Review hanya dari dalam.** Review dari tim pasangan mudah didapat, tetapi panduan proyek meminta review lintas tim dan uji ke minimal dua pengguna dari luar tim.
+
+## Interest: apa yang saya lakukan
+
+Saya mengerjakan koordinasi ini dengan siklus PUDAL yang sama dengan isi Learning Path kami.
+
+### Perceive dan Understand: mulai dari pengguna
+
+Saya memutuskan bahwa semua artefak harus berangkat dari satu bukti kebutuhan pengguna. Bukti itu saya ambil dari survei capstone saya terhadap 25 mahasiswa dari 11 fakultas. Hasilnya, 23 dari 25 responden sudah memakai AI untuk menulis, dan 56% memakainya setidaknya sekali seminggu. AI paling sering dipakai untuk parafrase (skor 3,84 dari 5) dan paling jarang untuk sitasi (1,76).
+
+Tim 05 kemudian mewawancarai tiga calon pengguna (R01–R03). Keluhannya sejalan dengan survei: referensi dari AI tidak ditemukan, ringkasan AI tidak sesuai jurnal asli, dan tulisan AI terasa kaku. Temuan ini saya petakan ke artefak dalam satu tabel kebutuhan → artefak di halaman Tema 03, sehingga setiap anggota tahu kebutuhan mana yang dijawab artefaknya.
+
+Survei juga memberi prinsip desain. Mahasiswa yang memakai AI sebagai pengganti (n = 4) merasa kemampuannya paling naik (5,00), tetapi paling tidak percaya diri menulis tanpa AI (2,00). Kelompok pendamping (n = 17) skornya 3,88. Karena itu Writing Agent sengaja dirancang sebagai pendamping: bertanya, menilai, dan mengkritik, tetapi tidak menulis untuk pengguna.
+
+### Decide: tiga keputusan koordinasi
+
+**Keputusan 1: pembagian tugas tertulis dan panduan langkah demi langkah.** Saya membagi artefak per anggota di dokumen bersama, lengkap dengan nama, ID artefak, dan langkah GitHub yang harus dilakukan. Untuk anggota yang belum paham alurnya, saya menjelaskan langkah *fork*, *sync*, *branch*, dan PR satu per satu.
+
+**Keputusan 2: mengalihkan tugas yang macet, tidak menunggu.** Saat satu anggota Tim 06 tetap tidak dapat dihubungi, saya mengalihkan tugasnya ke Dimas dan Rijal. Pengalihan itu saya catat terbuka di tabel pembagian tugas C-W01, supaya asesor dan anggota lain tahu siapa mengerjakan apa. Untuk artefak yang tertinggal, saya juga menyiapkan draf awal yang kemudian dipakai atau diganti oleh pemilik artefaknya, dengan atribusi yang ditulis di file.
+
+**Keputusan 3: mencari kritik dari luar tim.** Saya tidak berhenti di review rekan. Saya meminta review dari L/C tema lain, dan Dimas serta Rijal mengoordinasikan uji ke dua mahasiswa dari tim lain.
+
+### Act: yang saya bangun
+
+Di luar koordinasi, saya menyusun tiga bagian utama:
+
+- **C-W01 (Revisi draf dengan jejak perbaikan).** Case study ini memakai draf capstone saya sebagai kasus nyata. Saya mengecek sitasi ke DOI atau laman resmi dan membaca ulang paper kunci sampai teks lengkap atau abstrak resmi. Hasilnya, 9 kesalahan sumber dan data tercatat di tabel jejak perbaikan, dan tidak ditemukan sitasi palsu.
+- **Learning Path Tema 03.** Halaman ini merangkai ketujuh artefak dalam satu perjalanan PUDAL.
+- **Writing Agent v0.3.** Satu system prompt dengan Mode Coach untuk menyusun outline dan Mode Review untuk mengkritik 3–5 klaim kunci. Batasnya tegas: tidak menulis esai utuh dan tidak mengarang referensi. Saya menyusun lima skenario uji (T1–T5) dan menjalankannya sendiri.
+
+## Desire: hasil dan bukti
+
+| Bukti | Hasil |
+|---|---|
+| Status artefak | 7 artefak, Learning Path, dan Agent Package sudah punya PR; PR #2, #3, #4, #15, dan #37 sudah di-*merge* |
+| Uji agen v0.1 | 5 dari 5 skenario lulus |
+| Uji ulang v0.2 | T3 (*overclaim*) lulus; T4 (minta paper + DOI) sebagian → diperbaiki di v0.3 |
+| Pengecekan sumber C-W01 | 9 kesalahan sumber dan data tercatat dan diperbaiki, 0 sitasi palsu |
+| Uji pengguna luar tim | U01 (Tim 10) dan U02 (Tim 08) memakai C-W01 pada draf sendiri |
+| Review | Rijal (review rekan, 1 Desember 2026) dan Winda, Tema 01 (lintas tema, 6 Desember 2026) |
+
+Kritik dari luar tim terbukti mengubah karya. Review Rijal membuat kami menambah reviewer lintas tema dan uji pengguna. Uji U01 dan U02 menunjukkan Langkah 1 C-W01 terlalu luas dan Langkah 2 terhambat *paywall*. Akibatnya, Langkah 1 dipersempit ke 3–5 klaim kunci dan Langkah 2 diberi alternatif sumber *open access*. Review Winda membuat kami menambahkan penjelasan istilah statistik untuk pembaca awam.
+
+Dampaknya juga terlihat pada tulisan pengguna. U02 awalnya menulis bahwa penggunaan ponsel berat "secara langsung menyebabkan" rabun jauh. Setelah menjalankan langkah C-W01, klaimnya diubah menjadi hubungan asosiasi. U01 menemukan angka 92% yang salah konteks karena AI keliru menyimpulkan abstrak.
+
+## Action: pelajaran untuk L/C berikutnya
+
+1. **Mulai dari satu bukti pengguna yang sama.** Data survei dan wawancara membuat tujuh artefak punya arah yang sama, dan setiap anggota bisa menjelaskan kenapa artefaknya penting.
+2. **Catat masalah tim secara terbuka.** Mengalihkan tugas yang macet lebih baik daripada menunggu, asalkan dicatat jujur di tabel pembagian tugas.
+3. **Cari kritik yang tidak nyaman.** Uji oleh orang di luar tim menemukan masalah yang tidak terlihat oleh penyusun.
+
+Ada juga yang akan saya lakukan berbeda. Saya terlalu banyak menyiapkan draf untuk anggota lain. Cara ini menyelamatkan tenggat, tetapi mengurangi kesempatan mereka belajar dari nol. Di proyek berikutnya saya akan menetapkan tenggat per artefak sejak hari pertama dan memberi contoh, bukan draf.
+
+**Langkah berikutnya:** menjalankan uji ulang T4 pada Writing Agent v0.3 dan mencatat hasilnya di halaman Tema 03.
+
+## Keterbatasan
+
+- Survei hanya 25 responden, dan kelompok pengganti hanya 4 orang, sehingga temuan paradoks persepsi masih indikatif.
+- Uji T1–T5 dijalankan oleh penyusun sendiri pada satu chatbot, dan uji ulang T4 pada v0.3 belum dilakukan.
+- Uji pengguna baru melibatkan dua orang.
+
+## Pernyataan penggunaan AI {.unnumbered}
+
+Saya memakai AI generatif untuk membantu mencari literatur, menyusun instrumen survei, menulis kode analisis, membuat visual, menyusun draf artefak dan pesan koordinasi, serta menyusun draf paper ini dan slide deck pendampingnya. Semua angka diambil dari data survei, file artefak, dan catatan review yang sebenarnya. Sitasi dicek ke sumber asli, dan hasil uji agen berasal dari uji yang saya jalankan sendiri. Saya bertanggung jawab atas seluruh isi tulisan ini.
+
+## Tautan bukti {.unnumbered}
+
+- Repo resmi: <https://github.com/azral1962/kipp-triune-academic-commons>
+- C-W01 dan Agent Package: [PR #39](https://github.com/azral1962/kipp-triune-academic-commons/pull/39); versi awal [PR #2](https://github.com/azral1962/kipp-triune-academic-commons/pull/2) dan [PR #4](https://github.com/azral1962/kipp-triune-academic-commons/pull/4)
+- Learning Path: [PR #3](https://github.com/azral1962/kipp-triune-academic-commons/pull/3)
+- Buku Academic Commons: <https://azral1962.github.io/Buku_PUDAL_Triune_Academic_Commons_Gabungan/>
