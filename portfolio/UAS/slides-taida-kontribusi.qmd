@@ -79,8 +79,9 @@ Jelaskan bahwa keputusan kedua paling berat: memilih tidak menunggu, tapi tetap 
 
 | Bukti | Hasil |
 |---|---|
-| Status PR | Semua artefak sudah punya PR; #2, #3, #4, #15, #37 di-*merge* |
+| Status PR | Semua artefak sudah punya PR; #2, #3, #4, #15, #37, #38, #39, #41, #42 di-*merge* |
 | Uji agen v0.1 | **5/5** skenario lulus |
+| Uji ulang T4 v0.3 | **Lulus**: tabel + status verifikasi per baris, 3 DOI asli |
 | Jejak perbaikan C-W01 | **9** kesalahan sumber dan data diperbaiki, 0 sitasi palsu |
 | Uji pengguna | U01 (Tim 10), U02 (Tim 08) |
 | Review | Rijal (rekan), Winda (lintas tema) |
@@ -107,11 +108,11 @@ Pesan utamanya: masalah terbesar justru ditemukan oleh orang di luar tim.
 
 **Yang akan saya ubah:** terlalu banyak menyiapkan draf untuk anggota lain. Berikutnya: tenggat per artefak sejak hari pertama, beri contoh, bukan draf.
 
-**Langkah berikutnya:** uji ulang T4 pada Writing Agent v0.3.
+**Langkah berikutnya:** uji Writing Agent di chatbot lain dan ke lebih banyak pengguna luar tim.
 
 ## Keterbatasan dan deklarasi AI {.smaller}
 
-- Survei 25 responden (kelompok pengganti hanya 4 orang); uji T1–T5 dijalankan penyusun sendiri; uji pengguna baru 2 orang.
+- Survei 25 responden (kelompok pengganti hanya 4 orang); uji T1–T5 dan uji ulangnya dijalankan penyusun sendiri di satu chatbot; uji pengguna baru 2 orang.
 - AI generatif membantu mencari literatur, menyusun kuesioner, kode, visual, draf artefak, pesan koordinasi, serta draf paper dan slide deck ini. Semua angka dan sitasi diperiksa ke sumber aslinya.
 
 **Coba Writing Agent:** Buku Academic Commons → Tema 03
