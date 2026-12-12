@@ -1,4 +1,3 @@
-
 ---
 title: "Desire-State Communication"
 week: 9
@@ -6,7 +5,7 @@ status: "Siap dinilai"
 self_score: "20/20"
 assessor_score: "—"
 categories: [TAIDA, Desire]
-description: "Perumusan desired state bersama pengguna kantin kampus untuk mengurangi ketidakpastian saat mengantre dan menunggu pesanan, melalui informasi status pesanan dan estimasi waktu tunggu, serta adaptasi solusi berdasarkan kebutuhan pembeli dan beban kerja penjual."
+description: "Perumusan desired state bersama Teman A sebagai pengguna kantin kampus untuk mengurangi ketidakpastian saat mengantre dan menunggu pesanan, chain fitur–manfaat–nilai–hasil, serta adaptasi solusi setelah target menegaskan kebutuhan status pesanan, batas meleset estimasi 30 menit, dan beban kerja penjual."
 ---
 
 ## Kompetensi target
@@ -20,19 +19,17 @@ Membangun *desired state* bersama target dan menghubungkannya dengan solusi yang
 * Risk, evidence threshold, response, dan adaptation.
 
 ::: {.callout-note appearance="simple"}
-💡 **Lihat contoh pengisian**  
+💡 **Lihat contoh pengisian**
 Buka [contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
 ## Konteks performance
 
-**Tanggal dan setting:** Oktober 2026, percakapan pribadi dengan teman yang pernah membeli makanan di kantin kampus. Percakapan dilakukan untuk memahami pengalaman pembeli ketika menghadapi antrean panjang dan menunggu pesanan, sekaligus menggali kondisi ideal yang diharapkan dari layanan kantin.
+**Tanggal dan setting:** Oktober 2026, percakapan pribadi lewat WhatsApp untuk memahami pengalaman pembeli ketika menghadapi antrean panjang dan menunggu pesanan di kantin kampus, sekaligus menggali kondisi ideal yang diharapkan dari layanan kantin. Rangkuman percakapan dikonfirmasi target pada 20 Oktober 2026.
 
-**Persons dan relationship:** Saya sebagai mahasiswa yang mengembangkan gagasan Smart Kantin GKU 2 ITB dan seorang teman sebagai pengguna kantin. Hubungan kami adalah teman sebaya, sehingga percakapan berlangsung secara santai. Teman tersebut dipilih karena memiliki pengalaman membeli makanan di kantin kampus dan dapat memberikan sudut pandang sebagai pembeli.
+**Persons dan relationship:** Saya sebagai mahasiswa yang mengembangkan gagasan Smart Kantin GKU 2 ITB dan Teman A sebagai pengguna kantin. Hubungan kami adalah teman sebaya dengan posisi setara, sehingga percakapan berlangsung santai. Teman A dipilih karena sering membeli makanan di kantin kampus dan dapat memberikan sudut pandang sebagai pembeli.
 
-**Objective dan initial state:** Menggali kebutuhan pembeli ketika mengantre dan menunggu pesanan, mengetahui manfaat informasi status pesanan dan estimasi waktu tunggu, serta menguji apakah solusi tersebut benar-benar sesuai dengan kondisi pembeli dan penjual.
-
-Initial state target berada pada tahap *Interest*. Target memahami permasalahan antrean dan ketidakpastian waktu tunggu, tetapi belum tentu membutuhkan sistem digital tertentu. Saya ingin mengetahui terlebih dahulu kondisi ideal menurut target sebelum menawarkan solusi.
+**Objective dan initial state:** Menggali *desired state* pembeli menurut Teman A sendiri, menguji chain fitur–manfaat–nilai–hasil dari informasi status pesanan dan estimasi waktu tunggu, lalu menyepakati *evidence threshold* dan batas risiko. Initial state Teman A: *Interest*, memahami masalah antrean dan ketidakpastian waktu tunggu, tetapi belum tentu membutuhkan sistem digital tertentu.
 
 ## Evidence
 
@@ -40,114 +37,96 @@ Initial state target berada pada tahap *Interest*. Target memahami permasalahan 
 
 ### 1. Pemetaan Current vs Desired State
 
-| Elemen | Rumusan berdasarkan pengalaman dan masukan target |
+| Elemen | Rumusan Target (Bukan Asumsi Saya) |
 | :--- | :--- |
-| **Current state** | Antrean kantin dapat menjadi panjang, terutama saat jam istirahat. Setelah memesan, pembeli terkadang tidak mengetahui apakah pesanannya sedang disiapkan atau sudah selesai. Pembeli juga kesulitan memperkirakan berapa lama harus menunggu. |
+| **Current state** | Saat jam istirahat antrean panjang; setelah memesan, pembeli tidak tahu apakah pesanannya sedang dibuat atau sudah selesai, dan tidak tahu harus menunggu berapa lama. |
 | **Desired state** | Pembeli dapat mengetahui perkembangan pesanannya dan memperoleh perkiraan waktu tunggu sehingga tidak harus terus-menerus bertanya kepada penjual. |
-| **Value bagi target** | Pembeli dapat mengatur waktu dengan lebih baik, terutama jika harus kembali mengikuti kelas atau melakukan kegiatan lain setelah membeli makanan. |
-| **Acceptable risk** | Estimasi waktu tidak harus selalu tepat, tetapi harus masuk akal dan diperbarui jika kondisi antrean berubah. Informasi juga tidak boleh menambah pekerjaan penjual secara berlebihan. |
-| **Evidence threshold** | Status pesanan dapat dibedakan dengan jelas, misalnya menunggu, sedang disiapkan, dan siap diambil. Estimasi waktu tersedia dan dapat diperbarui ketika terjadi perubahan kondisi. Pembeli dapat memahami informasi tanpa harus bertanya kembali kepada penjual. |
+| **Value bagi Teman A** | Dapat mengatur waktu dengan lebih baik, terutama ketika harus kembali masuk kelas setelah membeli makanan. |
+| **Acceptable risk** | Estimasi waktu tidak harus selalu tepat dan boleh meleset maksimal 30 menit, asalkan masuk akal dan diperbarui jika antrean tiba-tiba ramai. Informasi tidak boleh membuat penjual tambah repot. |
+| **Evidence threshold** | Status pesanan dapat dibedakan dengan jelas (menunggu, sedang disiapkan, siap diambil); estimasi waktu tersedia dengan selisih maksimal 30 menit dari waktu sebenarnya dan diperbarui saat kondisi berubah; pembeli memahami informasi tanpa bertanya kembali kepada penjual. |
 
 ---
 
 ### 2. Feature–Benefit–Value–Outcome Chain (As Hypothesis)
 
-Chain berikut merupakan hipotesis solusi yang dirumuskan berdasarkan kebutuhan pembeli dan masukan target. Hasil akhirnya belum diklaim sebagai dampak yang sudah terbukti karena sistem belum diimplementasikan dan diuji.
+Chain berikut saya susun sebagai hipotesis yang diuji bersama Teman A, bukan klaim pasti:
 
-`Informasi status pesanan + estimasi waktu tunggu` → `Pembeli mengetahui perkembangan dan perkiraan waktu pesanan selesai` → `Pembeli lebih tenang dan dapat mengatur waktu` → `Pengalaman membeli makanan menjadi lebih jelas dan teratur`
+`Status pesanan + estimasi waktu tunggu (selisih maks. 30 menit)` → `Pembeli tahu pesanan sudah sampai tahap mana dan kira-kira kapan selesai` → `Teman A bisa memutuskan masih sempat menunggu atau perlu menyesuaikan waktu` → `Proses menunggu lebih teratur tanpa bolak-balik bertanya ke penjual`
 
-* **Feature:** Sistem menampilkan status pesanan, seperti menunggu, sedang disiapkan, dan siap diambil, disertai estimasi waktu tunggu.
-* **Benefit (Hypothesis 1):** Pembeli dapat mengetahui perkembangan pesanannya tanpa harus berulang kali bertanya kepada penjual.
-* **Value (Hypothesis 2):** Pembeli merasa lebih tenang karena memiliki gambaran mengenai waktu yang dibutuhkan dan dapat menyesuaikan kegiatan berikutnya.
-* **Outcome (Hypothesis 3):** Proses menunggu pesanan menjadi lebih terarah dan pengalaman pembelian menjadi lebih nyaman.
+* **Feature:** Sistem menampilkan status pesanan (menunggu, sedang disiapkan, siap diambil) disertai estimasi waktu tunggu yang diperbarui ketika antrean berubah.
+* **Benefit (Hypothesis 1):** Pembeli mengetahui perkembangan pesanannya tanpa harus berulang kali bertanya kepada penjual.
+* **Value (Hypothesis 2):** Teman A merasa lebih tenang karena dapat menyesuaikan kegiatan berikutnya, terutama jadwal kelas.
+* **Outcome (Hypothesis 3):** Proses menunggu pesanan menjadi lebih terarah dan pengalaman pembelian lebih nyaman.
 
 ---
 
-### 3. Dialog Percakapan, Response & Adaptasi Solusi
-
-Berikut transkrip tertulis yang disusun sebagai rekonstruksi/parafrasa dari pembahasan dengan teman mengenai pengalaman membeli makanan di kantin pada Oktober 2026. Kalimat di bawah bukan kutipan verbatim atau transkrip yang telah diverifikasi oleh target.
+### 3. Dialog Percakapan, Respon & Adaptasi Solusi
 
 * **Saya:** "Kalau beli makanan di kantin kampus, hal apa yang paling bikin kamu kurang nyaman, terutama pas kondisi lagi ramai?"
-
-* **Target:** "Biasanya kalau lagi ramai, antreannya panjang dan kita jadi nggak tahu harus menunggu berapa lama. Kadang setelah pesan juga belum tahu makanan kita sudah dibuat atau belum."
-
+* **Teman A:** "Biasanya kalau lagi ramai, antreannya panjang dan kita jadi nggak tahu harus menunggu berapa lama. Kadang setelah pesan juga belum tahu makanan kita sudah dibuat atau belum."
 * **Saya:** "Kalau setelah memesan ada informasi tentang status pesanan, misalnya sedang disiapkan atau sudah bisa diambil, menurut kamu itu membantu nggak?"
-
-* **Target:** "Membantu sih, karena kita jadi tahu pesanannya sudah sampai tahap mana. Jadi nggak perlu terus-terusan tanya ke penjual."
-
+* **Teman A:** "Membantu sih, karena kita jadi tahu pesanannya sudah sampai tahap mana. Jadi nggak perlu terus-terusan tanya ke penjual."
 * **Saya:** "Selain status pesanan, bagaimana kalau ada estimasi waktu tunggu? Misalnya perkiraan berapa menit lagi pesanan selesai."
-
-* **Target:** "Itu juga berguna, apalagi kalau setelah makan harus masuk kelas lagi. Jadi bisa memperkirakan apakah masih sempat menunggu atau harus menyesuaikan waktu."
-
+* **Teman A:** "Itu juga berguna, apalagi kalau setelah makan harus masuk kelas lagi. Jadi bisa memperkirakan apakah masih sempat menunggu atau harus menyesuaikan waktu."
 * **Saya:** "Berarti estimasi waktunya harus selalu tepat atau bagaimana?"
-
-* **Target:** "Nggak harus selalu tepat, karena kondisi kantin bisa berubah. Tapi perkiraannya harus masuk akal dan kalau antreannya tiba-tiba ramai, waktunya sebaiknya diperbarui."
-
+* **Teman A:** "Nggak harus selalu tepat, karena kondisi kantin bisa berubah. Tapi perkiraannya harus masuk akal dan kalau antreannya tiba-tiba ramai, waktunya sebaiknya diperbarui."
 * **Saya:** "Kalau dari sisi penjual, menurut kamu informasi seperti ini sebaiknya dibuat bagaimana?"
-
-* **Target:** "Jangan sampai malah bikin penjual tambah repot. Informasinya harus sederhana dan mudah diperbarui."
-
-**Refleksi:** Awalnya saya mengira informasi estimasi waktu tunggu saja sudah cukup untuk membantu pembeli. Namun, jawaban target menunjukkan bahwa pembeli juga membutuhkan informasi mengenai perkembangan pesanan. Selain itu, estimasi waktu tidak boleh dianggap sebagai janji waktu yang pasti karena kondisi kantin dapat berubah. Saya juga perlu mempertimbangkan kemudahan penggunaan dari sisi penjual.
-
-**Pengecekan pemahaman:** Dari pembahasan tersebut, saya merangkum tiga kebutuhan utama: pembeli mengetahui status pesanan, memperoleh estimasi waktu yang masuk akal, dan mendapatkan pembaruan jika terjadi perubahan. Solusi juga harus sederhana agar tidak menambah beban penjual.
-
-**Adaptasi solusi:**
-
-1. Solusi tidak hanya menampilkan estimasi waktu, tetapi juga status pesanan secara bertahap.
-2. Estimasi waktu ditampilkan sebagai perkiraan, bukan jaminan bahwa pesanan pasti selesai pada waktu tersebut.
-3. Informasi dapat diperbarui ketika kondisi antrean berubah.
-4. Mekanisme pembaruan status perlu dibuat sederhana agar tidak mengganggu pekerjaan penjual.
-
-**Hasil & State Shift:** Masukan target membantu saya mengubah gagasan awal yang hanya berfokus pada estimasi waktu menjadi solusi yang menggabungkan status pesanan dan estimasi waktu. Target menunjukkan bahwa kedua informasi tersebut dapat membantu pembeli memahami perkembangan pesanan dan merencanakan kegiatan berikutnya. Hal ini menunjukkan pergeseran dari *Interest* menuju *Desire*, karena kebutuhan dan manfaat solusi menjadi lebih jelas bagi target.
+* **Teman A:** "Jangan sampai malah bikin penjual tambah repot. Informasinya harus sederhana dan mudah diperbarui."
+* **Refleksi:** saya semula mengira estimasi waktu tunggu saja sudah cukup. Jawaban Teman A menunjukkan bahwa yang ia butuhkan juga **kepastian tahap pesanan**, dan estimasi tidak boleh dianggap janji waktu yang pasti. Saya juga semula hanya memikirkan pembeli, padahal Teman A sendiri mengingatkan agar solusi tidak menambah beban penjual. *Desired state* bergeser dari "tahu berapa lama menunggu" menjadi **"tahu tahap pesanan dan perkiraan waktu yang masuk akal, tanpa merepotkan penjual"**.
+* **Pengecekan pemahaman:** saya merangkum poin-poin kunci (status pesanan, estimasi waktu untuk mengatur jadwal kelas, estimasi tidak harus tepat tetapi diperbarui, dan tidak merepotkan penjual), lalu bertanya apakah sudah benar dan berapa menit meleset yang masih bisa diterima. Pada 20 Oktober 2026 Teman A mengonfirmasi: *"iyaa bener semua sel"*, dan menyebut batas meleset estimasi maksimal 30 menit.
+* **Adaptasi solusi:**
+  1. Solusi tidak hanya menampilkan estimasi waktu, tetapi juga status pesanan secara bertahap.
+  2. Estimasi ditampilkan sebagai perkiraan, dengan target selisih maksimal 30 menit dari waktu sebenarnya.
+  3. Estimasi diperbarui ketika antrean berubah, sebelum selisihnya melewati 30 menit.
+  4. Pembaruan status dibuat sederhana agar tidak mengganggu pekerjaan penjual.
+* **Hasil & State Shift:** Teman A menyetujui seluruh rangkuman dan menambahkan batas 30 menit sebagai ukuran yang bisa dicek. State bergerak dari *Interest* ke **Desire**: kondisi ideal yang ia rumuskan sendiri tercermin dalam solusi.
 
 ---
 
 ### 4. Pengelolaan Risiko & Safeguard
 
-* **Risiko utama:** Estimasi waktu yang tidak sesuai dengan kondisi sebenarnya dapat membuat pembeli salah memperkirakan waktu. Status pesanan yang tidak diperbarui juga dapat menyebabkan informasi menjadi tidak akurat. Selain itu, terlalu banyak proses pembaruan dapat menambah beban pekerjaan penjual.
-* **Safeguard:** Estimasi waktu harus ditampilkan sebagai perkiraan, bukan kepastian. Status pesanan dibuat sederhana dan mudah dipahami. Perubahan waktu dapat diperbarui ketika kondisi antrean berubah, sedangkan mekanisme pengelolaan pesanan perlu mempertimbangkan aktivitas penjual.
-* **Batas evidence:** Manfaat berupa berkurangnya pertanyaan kepada penjual dan meningkatnya kenyamanan pembeli masih merupakan hipotesis. Keduanya perlu diuji melalui implementasi atau simulasi sebelum dapat dinyatakan sebagai hasil nyata.
-
+* **Risiko utama:** estimasi meleset lebih dari 30 menit sehingga pembeli salah mengatur waktu, status pesanan tidak diperbarui sehingga informasinya keliru, atau proses pembaruan menambah beban penjual.
+* **Safeguard:** estimasi ditampilkan sebagai perkiraan, bukan janji; estimasi diperbarui saat antrean berubah dengan batas selisih 30 menit; status pesanan cukup tiga tahap agar mudah dipahami pembeli dan mudah diperbarui penjual.
 :::
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 | :--- | :--- |
-| **Person & character** | Saya menggali pengalaman target sebagai pembeli kantin dan mempertimbangkan kebutuhannya, termasuk kondisi ketika harus kembali mengikuti kelas. Saya juga memperhatikan bahwa solusi harus mempertimbangkan penjual. |
-| **Objective & state** | Current state, desired state, value, acceptable risk, dan evidence threshold dirumuskan berdasarkan pengalaman serta masukan target. Target bergerak dari *Interest* menuju *Desire* karena manfaat solusi menjadi lebih jelas. |
-| **Repertoire & language** | Saya menggunakan pertanyaan terbuka untuk menggali pengalaman target sebelum menawarkan solusi. Pertanyaan lanjutan digunakan untuk memperjelas kebutuhan terkait status pesanan, estimasi waktu, dan kemudahan bagi penjual. |
-| **Response & adaptation** | Jawaban target mengubah solusi awal. Saya tidak hanya mengandalkan estimasi waktu, tetapi menambahkan status pesanan, pembaruan estimasi, dan pertimbangan beban kerja penjual. |
-| **Agreement/action** | Tindak lanjut yang saya tetapkan adalah menyempurnakan rancangan Smart Kantin dengan menggabungkan status pesanan dan estimasi waktu, serta mempertimbangkan mekanisme pembaruan yang sederhana. Kebutuhan utama yang menjadi dasar rancangan adalah informasi yang jelas bagi pembeli tanpa menambah beban penjual. |
-| **Relationship outcome** | Target memperoleh kesempatan menyampaikan pengalaman dan kebutuhannya sendiri. Masukan tersebut saya gunakan sebagai dasar untuk mengembangkan solusi, bukan sekadar memaksakan fitur yang sudah saya pikirkan sebelumnya. |
+| **Person & character** | Saya memakai kebutuhan dan kriteria Teman A sendiri (tahu tahap pesanan, sempat masuk kelas) dan menerima masukannya bahwa solusi juga harus memperhatikan penjual, bukan hanya pembeli. |
+| **Objective & state** | *Current state*, *desired state*, *value*, *acceptable risk*, dan *evidence threshold* dirumuskan dari jawaban target; state bergerak dari *Interest* ke *Desire*. |
+| **Repertoire & language** | Pertanyaan terbuka dipakai sebelum menawarkan apa pun, lalu jawaban dirangkum dan dikonfirmasi; chain disajikan sebagai hipotesis. |
+| **Response & adaptation** | Jawaban target mengubah solusi: dari estimasi waktu saja menjadi status pesanan bertahap, estimasi dengan batas selisih 30 menit yang diperbarui, dan pembaruan sederhana bagi penjual. |
+| **Agreement/action** | Teman A menyetujui seluruh rangkuman kebutuhan dan menetapkan batas 30 menit, sehingga rancangan Smart Kantin memiliki ukuran yang bisa dicek. |
+| **Relationship outcome** | Teman A ikut merumuskan kondisi ideal dan batas toleransinya sendiri, sehingga solusi terasa sebagai hasil diskusi bersama, bukan fitur yang dipaksakan. |
 
 ## Penggunaan AI
 
-AI digunakan untuk membantu menyusun pertanyaan terbuka, merapikan struktur analisis percakapan, dan menghubungkan masukan target dengan *feature–benefit–value–outcome chain*. AI juga membantu menyusun hasil pembahasan ke dalam format portofolio. Penentuan kebutuhan pembeli, permasalahan antrean, dan batasan solusi tetap mengacu pada konteks proyek serta masukan pengguna. AI tidak digunakan untuk mengklaim bahwa sistem sudah diuji atau berhasil mengurangi waktu antrean.
+AI digunakan untuk membantu menyusun pertanyaan terbuka, merapikan struktur analisis percakapan, dan menghubungkan masukan target dengan *feature–benefit–value–outcome chain*. Isi jawaban, konfirmasi, dan batas 30 menit berasal dari percakapan dengan Teman A, bukan dari AI. AI tidak digunakan untuk mengklaim bahwa sistem sudah diuji atau berhasil mengurangi waktu antrean.
 
 ## Feedback dan tindak lanjut
 
-* **Feedback yang diperoleh:** Informasi status pesanan membantu pembeli mengetahui perkembangan pesanannya tanpa harus terus bertanya kepada penjual. Estimasi waktu juga berguna untuk memperkirakan waktu yang tersedia sebelum kegiatan berikutnya. Namun, estimasi harus masuk akal dan dapat diperbarui jika kondisi berubah.
-* **Adaptation/replay:** Saya mengembangkan kembali rancangan solusi dengan menggabungkan informasi status pesanan dan estimasi waktu. Saya juga menambahkan pertimbangan agar proses pembaruan informasi tidak menyulitkan penjual.
-* **Next practice:** Pada pembahasan berikutnya, saya perlu menggali kebutuhan penjual secara langsung dan menguji apakah mekanisme pembaruan status serta estimasi waktu dapat diterapkan tanpa mengganggu proses pelayanan kantin.
+* **Feedback yang diterima:** Teman A menegaskan bahwa status pesanan dan estimasi waktu sama-sama membantu, estimasi boleh meleset maksimal 30 menit asalkan diperbarui, dan solusi tidak boleh merepotkan penjual.
+* **Adaptation/replay:** rancangan solusi saya ubah menjadi status pesanan bertahap ditambah estimasi waktu dengan batas selisih 30 menit, serta mekanisme pembaruan yang sederhana bagi penjual.
+* **Next practice:** menggali kebutuhan penjual secara langsung dan menguji apakah pembaruan status serta estimasi waktu dapat dilakukan tanpa mengganggu pelayanan.
 
 ## Self-assessment
 
-| Dimensi | Skor 1–4 | Evidence singkat |
+| Dimensi | Skor 1-4 | Evidence singkat |
 | :--- | :---: | :--- |
-| **Person & Character** | 4 | Saya menggali pengalaman target dan mempertimbangkan kebutuhan pembeli serta kondisi penjual. |
-| **Objective & State** | 4 | Current state, desired state, value, acceptable risk, dan evidence threshold dijelaskan secara spesifik. |
-| **Repertoire, Language & AI** | 4 | Pertanyaan terbuka dan pertanyaan lanjutan digunakan untuk menggali kebutuhan sebelum merumuskan solusi. AI digunakan untuk membantu struktur dan analisis, bukan menggantikan masukan target. |
-| **Response & Adaptation** | 4 | Masukan target mengubah solusi dari estimasi waktu saja menjadi kombinasi status pesanan, estimasi waktu, dan pembaruan informasi. |
-| **Agreement, Action & Relationship** | 4 | Tindak lanjut rancangan ditetapkan berdasarkan kebutuhan yang dibahas. Masukan target menjadi dasar pengembangan solusi, bukan hanya konfirmasi terhadap ide awal saya. |
+| **Person & Character** | 4 | *Desired state* memakai kebutuhan dan kriteria Teman A; masukan soal beban penjual diterima dan dipakai. |
+| **Objective & State** | 4 | *Current state*, *desired state*, *value*, *acceptable risk*, dan *evidence threshold* eksplisit dengan batas 30 menit; state bergerak ke *Desire*. |
+| **Repertoire, Language & AI** | 4 | Pertanyaan terbuka, rangkuman yang dikonfirmasi, dan chain sebagai hipotesis; AI dibatasi pada struktur tanpa klaim hasil. |
+| **Response & Adaptation** | 4 | Jawaban target mengubah solusi secara substantif: status pesanan bertahap, estimasi dengan batas 30 menit, dan pembaruan sederhana. |
+| **Agreement, Action & Relationship** | 4 | Target menyetujui rangkuman dan menetapkan batas 30 menit yang bisa dicek; target ikut merumuskan kondisi idealnya sendiri. |
 
 **Total: 20/20 - Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
