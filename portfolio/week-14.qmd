@@ -1,17 +1,16 @@
-
 ---
 title: "AI-Mediated Communication Design"
 week: 14
 status: "Siap dinilai"
-self_score: "16/20"
+self_score: "20/20"
 assessor_score: "—"
 categories: [AI, Ethics]
-description: "Penggunaan AI sebagai copilot dalam membuat poster edukasi digital tentang pengurangan sampah plastik sekali pakai: pembagian peran AI dan manusia, prompt dan output, revisi manusia, serta pemeriksaan privasi, wewenang, dan risiko komunikasi."
+description: "Penggunaan AI sebagai copilot dalam membuat poster edukasi digital tentang pengurangan sampah plastik sekali pakai: pembagian peran AI dan manusia, prompt dan output, lima revisi manusia, review privasi dan wewenang, publikasi di Instagram Story 16 Oktober 2026, serta revisi setelah feedback pembaca."
 ---
 
 ## Kompetensi target
 
-Memilih dan membatasi peran AI dalam merancang komunikasi publik dengan tetap menjaga kemampuan manusia, tanggung jawab, akurasi informasi, privasi, wewenang, dan hubungan dengan audiens.
+Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
 
 ## Evidence wajib
 
@@ -19,20 +18,18 @@ Memilih dan membatasi peran AI dalam merancang komunikasi publik dengan tetap me
 * AI role, prompt/output, serta human revision.
 * Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
+::: {.callout-note appearance="simple"}
+💡 **Lihat contoh pengisian**
+Buka [contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+:::
+
 ## Konteks performance
 
-**Setting:** Pembuatan poster edukasi digital bertema "Mulai dari Kebiasaan Kecil, Kurangi Sampah Plastik". Poster dibuat untuk menyampaikan informasi mengenai kebiasaan sederhana yang dapat dilakukan dalam kehidupan sehari-hari untuk mengurangi penggunaan plastik sekali pakai.
+**Tanggal dan setting:** Kamis, 16 Oktober 2026 pukul 20.00, publikasi poster edukasi digital "Mulai dari Kebiasaan Kecil, Kurangi Sampah Plastik" di Instagram Story pribadi (tercatat di arsip story). Poster disusun dengan bantuan AI, lalu dikirim kepada seorang teman dari fakultas lain melalui WhatsApp untuk dimintai tanggapan.
 
-**Persons dan relationship:**
+**Persons dan relationship:** Saya sebagai pembuat konten yang bertanggung jawab atas isi; AI sebagai copilot penyusunan ide dan bahasa; mahasiswa dan masyarakat umum sebagai target audiens; seorang teman dari fakultas lain sebagai pembaca yang memberi tanggapan setelah publikasi; serta masyarakat dan lingkungan sebagai konteks masalah, bukan pihak yang diwakili secara resmi.
 
-1. **Saya sebagai pembuat konten:** bertanggung jawab menentukan pesan utama, memilih informasi, memeriksa isi, dan memastikan poster mudah dipahami.
-2. **AI sebagai copilot:** membantu mengembangkan ide, memberikan alternatif judul, menyusun kalimat singkat, dan memberikan saran struktur informasi.
-3. **Target audiens:** mahasiswa dan masyarakat umum yang diharapkan dapat memahami serta mempertimbangkan kebiasaan mengurangi sampah plastik.
-4. **Masyarakat dan lingkungan:** menjadi konteks permasalahan yang dibahas dalam poster, bukan pihak yang diwakili secara resmi oleh konten.
-
-**Objective:** Menghasilkan poster edukasi yang informatif, sederhana, dan mudah dipahami sehingga audiens mengetahui beberapa kebiasaan praktis untuk mengurangi penggunaan plastik sekali pakai.
-
-**Initial state:** Saya ingin menyampaikan ajakan mengurangi penggunaan plastik sekali pakai melalui media visual yang sederhana dan mudah dipahami. Saya menggunakan AI untuk membantu mengembangkan ide, menyusun informasi, dan memperbaiki bahasa. Setelah mengevaluasi hasilnya, saya menentukan isi dan pesan akhir poster berdasarkan tujuan komunikasi.
+**Objective dan initial state:** Menghasilkan poster edukasi yang informatif, sederhana, dan tidak menghakimi, dengan AI membantu ide dan bahasa tetapi tidak menentukan fakta, pesan akhir, maupun hubungan dengan audiens. Initial state: saya ingin mengajak audiens mengurangi plastik sekali pakai lewat media visual, tetapi pesan, struktur, dan bahasanya belum tersusun.
 
 ## Evidence
 
@@ -41,14 +38,15 @@ Memilih dan membatasi peran AI dalam merancang komunikasi publik dengan tetap me
 
 | Tugas | AI role | Human responsibility |
 | :--- | :--- | :--- |
-| Mengembangkan ide poster | **Copilot:** memberikan alternatif topik, judul, dan sudut pandang | Memilih tema yang relevan dan menentukan tujuan komunikasi |
-| Menyusun isi poster | **Copilot:** memberikan alternatif poin informasi dan ajakan | Memastikan informasi sesuai dengan tujuan dan tidak menyesatkan |
-| Menyederhanakan bahasa | **Copilot:** memberikan pilihan kalimat yang lebih singkat | Memilih kalimat yang mudah dipahami oleh target audiens |
-| Menentukan informasi faktual | Tidak didelegasikan sepenuhnya | Memeriksa kembali kebenaran informasi sebelum digunakan |
-| Menentukan desain akhir | Memberikan saran susunan informasi dan elemen visual | Menentukan hierarki teks, gambar, dan tampilan poster |
-| Mempublikasikan dan menanggapi audiens | Tidak didelegasikan | Tetap menjadi tanggung jawab saya |
+| Mengembangkan ide poster | **Copilot:** alternatif topik, judul, dan sudut pandang | Memilih tema dan menentukan tujuan komunikasi |
+| Menyusun isi poster | **Copilot:** alternatif poin informasi dan ajakan | Memastikan informasi sesuai tujuan dan tidak menyesatkan |
+| Menyederhanakan bahasa | **Copilot:** pilihan kalimat yang lebih singkat | Memilih kalimat yang mudah dipahami audiens |
+| Menentukan informasi faktual | Tidak didelegasikan | Memeriksa kebenaran informasi sebelum dipakai |
+| Menentukan desain akhir | Saran susunan informasi dan elemen visual | Menentukan hierarki teks, gambar, dan tampilan poster |
+| Mempublikasikan dan meminta tanggapan pembaca | **Tidak didelegasikan** | Saya memposting sendiri dan meminta tanggapan teman secara langsung |
+| Menilai dan menindaklanjuti feedback | **Tidak didelegasikan** | Saya yang memutuskan bahwa masukan teman perlu diikuti dan merevisi poster |
 
-AI digunakan sebagai alat bantu penyusunan konten, bukan sebagai pihak yang menentukan seluruh isi poster. Saya tetap bertanggung jawab atas informasi dan pesan yang disampaikan kepada publik.
+---
 
 ### 2. Prompt & Output
 
@@ -56,44 +54,23 @@ AI digunakan sebagai alat bantu penyusunan konten, bukan sebagai pihak yang mene
 
 "Bantu saya membuat konten poster edukasi digital bertema pengurangan sampah plastik sekali pakai. Target audiensnya mahasiswa dan masyarakat umum. Berikan judul yang menarik, tiga kebiasaan sederhana yang dapat dilakukan sehari-hari, serta kalimat ajakan yang singkat. Gunakan bahasa Indonesia yang sederhana dan tidak menggurui. Hindari klaim berlebihan dan informasi yang belum jelas kebenarannya."
 
-**Output AI:**
+**Output AI (draf awal):** judul "Selamatkan Bumi, Hentikan Sampah Plastik!", empat saran isi (membawa botol minum sendiri, membawa tas belanja ulang pakai, menghindari sedotan dan alat makan plastik jika ada alternatif, mengajak orang lain menjaga lingkungan), serta saran ilustrasi bumi, botol minum, tas belanja, dan tempat sampah. Beberapa kalimat masih terlalu umum, terkesan menggurui, dan belum menunjukkan bahwa perubahan bisa dimulai bertahap.
 
-AI memberikan konsep poster dengan judul "Selamatkan Bumi, Hentikan Sampah Plastik!" dan beberapa saran isi:
-
-1. Membawa botol minum sendiri untuk mengurangi penggunaan botol plastik sekali pakai.
-2. Membawa tas belanja yang dapat digunakan berulang kali.
-3. Menghindari penggunaan sedotan dan alat makan plastik jika tersedia alternatif.
-4. Mengajak orang lain untuk ikut menjaga lingkungan.
-
-AI juga menyarankan penggunaan ilustrasi bumi, botol minum, tas belanja, dan tempat sampah sebagai elemen visual poster.
-
-Hasil awal tersebut kemudian saya evaluasi karena beberapa kalimat masih terlalu umum, terkesan menggurui, dan belum menunjukkan bahwa perubahan kebiasaan dapat dimulai secara bertahap.
+---
 
 ### 3. Human Revision
 
-Saya tidak langsung menggunakan seluruh output AI. Saya mengevaluasi dan menyesuaikan isi agar pesan poster lebih realistis, mudah dipahami, dan tidak berlebihan.
+**Sebelum publikasi:**
 
-| Output AI | Revisi manusia | Alasan |
+| Output AI | Revisi saya | Alasan |
 | :--- | :--- | :--- |
-| "Selamatkan Bumi, Hentikan Sampah Plastik!" | "Mulai dari Kebiasaan Kecil, Kurangi Sampah Plastik" | Judul baru lebih realistis dan tidak memberikan kesan bahwa masalah dapat diselesaikan secara instan |
-| "Hentikan penggunaan plastik sekali pakai" | "Kurangi penggunaan plastik sekali pakai jika tersedia alternatif" | Tidak semua penggunaan plastik dapat dihindari dalam setiap situasi |
-| "Jangan gunakan botol plastik lagi" | "Bawa botol minum sendiri ketika memungkinkan" | Ajakan lebih sederhana dan dapat diterapkan secara bertahap |
-| "Ajak semua orang menyelamatkan bumi" | "Mulai dari diri sendiri dan ajak orang di sekitar" | Pesan lebih dekat dengan tindakan yang dapat dilakukan audiens |
-| "Plastik merusak lingkungan" | Menjelaskan bahwa sampah plastik yang tidak dikelola dengan baik dapat mencemari lingkungan | Informasi menjadi lebih jelas dan tidak menyederhanakan seluruh persoalan sampah plastik |
+| "Selamatkan Bumi, Hentikan Sampah Plastik!" | "Mulai dari Kebiasaan Kecil, Kurangi Sampah Plastik" | Lebih realistis; tidak memberi kesan masalah selesai secara instan |
+| "Hentikan penggunaan plastik sekali pakai" | "Kurangi penggunaan plastik sekali pakai jika tersedia alternatif" | Tidak semua penggunaan plastik bisa dihindari |
+| "Jangan gunakan botol plastik lagi" | "Bawa botol minum sendiri ketika memungkinkan" | Ajakan lebih sederhana dan bisa dilakukan bertahap |
+| "Ajak semua orang menyelamatkan bumi" | "Mulai dari diri sendiri dan ajak orang di sekitar" | Lebih dekat dengan tindakan yang bisa dilakukan audiens |
+| "Plastik merusak lingkungan" | Sampah plastik yang tidak dikelola dengan baik dapat mencemari lingkungan | Lebih tepat dan tidak menyederhanakan persoalan |
 
-Revisi dilakukan agar pesan yang dihasilkan tidak hanya menarik secara visual, tetapi juga memiliki makna yang jelas dan dapat diterapkan oleh audiens. Keputusan akhir mengenai isi dan kalimat poster tetap saya tentukan.
-
-### 4. Public Artifact
-
-**Media:** Poster edukasi digital.
-
-**Judul:** "Mulai dari Kebiasaan Kecil, Kurangi Sampah Plastik"
-
-**Target audiens:** Mahasiswa dan masyarakat umum.
-
-**Tujuan:** Mengajak audiens mempertimbangkan kebiasaan sederhana untuk mengurangi penggunaan plastik sekali pakai.
-
-**Isi poster:**
+**Versi yang dipublikasikan (16 Oktober 2026):**
 
 | Bagian | Konten |
 | :--- | :--- |
@@ -104,89 +81,62 @@ Revisi dilakukan agar pesan yang dihasilkan tidak hanya menarik secara visual, t
 | Tips 3 | **Kurangi kemasan sekali pakai.** Pilih alternatif yang dapat digunakan kembali apabila tersedia dan sesuai kebutuhan. |
 | Penutup | Perubahan tidak harus dimulai dari hal besar. Mulai dari kebiasaan kecil yang dapat dilakukan secara konsisten. |
 
-**Draft caption:**
+**Setelah publikasi:** poster saya kirim ke seorang teman dari fakultas lain melalui WhatsApp. Tanggapannya:
 
-Mengurangi sampah plastik tidak harus selalu dimulai dari perubahan besar. Ada beberapa kebiasaan sederhana yang bisa kita coba dalam kehidupan sehari-hari.
+> "baguss, tapi mungkin bisa dibikin lebih menarik dan kurangin penggunaan kata kata yg terlalu banyak"
 
-Mulai dari membawa botol minum sendiri, menggunakan tas belanja ulang pakai, hingga mengurangi penggunaan kemasan sekali pakai jika tersedia alternatif.
+Saya menilai masukan ini sah: poster ditujukan untuk dibaca sekilas di Story, sementara tiap tips masih berisi kalimat penjelasan yang cukup panjang. Saya kemudian merevisi poster sesuai komentar tersebut, yaitu mengurangi jumlah kata dan memperbaiki tampilan agar lebih menarik. AI tidak dipakai untuk menilai apakah masukan itu benar; keputusan untuk mengikutinya adalah keputusan saya.
 
-Tidak semua penggunaan plastik bisa dihindari, tetapi kita tetap bisa mulai mengurangi penggunaannya sesuai kemampuan dan kondisi masing-masing.
+---
 
-Yuk, mulai dari kebiasaan kecil!
+### 4. Privacy, Authority & Risk Review
 
-### 5. Privacy, Authority & Risk Review
+* **Privacy:** tidak ada data pribadi, foto orang, atau informasi milik orang lain di poster. Teman yang memberi tanggapan tidak disebut namanya.
+* **Authority:** poster adalah edukasi dan ajakan pribadi di akun sendiri; tidak mengatasnamakan ITB, organisasi, lembaga lingkungan, atau instansi pemerintah, dan AI tidak dipakai untuk mengklaim kampanye resmi.
+* **Akurasi:** klaim dibatasi pada kebiasaan sederhana; AI tidak dijadikan satu-satunya sumber kebenaran informasi, dan tidak ada klaim dampak lingkungan dalam angka.
+* **Risiko komunikasi:** menghindari kalimat yang menyalahkan pengguna plastik, membuat audiens merasa bersalah, atau mengesankan bahwa masalah lingkungan hanya tanggung jawab individu.
 
-**Privacy:**
-- Tidak menggunakan data pribadi atau informasi milik orang lain dalam pembuatan poster.
-- Tidak memasukkan foto seseorang tanpa izin.
-- Konten berisi ajakan umum sehingga tidak membutuhkan informasi identitas audiens.
-
-**Authority:**
-- Poster dibuat sebagai bentuk edukasi dan ajakan pribadi.
-- Tidak mengatasnamakan ITB, organisasi, lembaga lingkungan, atau instansi pemerintah.
-- AI tidak digunakan untuk membuat klaim bahwa poster merupakan kampanye resmi atau program dari suatu lembaga.
-
-**Accuracy:**
-- Informasi diperiksa agar tidak memberikan klaim yang berlebihan.
-- Ajakan dibuat realistis dengan mempertimbangkan bahwa tidak semua kondisi memungkinkan seseorang menghindari plastik sepenuhnya.
-- AI tidak dijadikan satu-satunya sumber untuk menentukan kebenaran informasi.
-
-**Risk review:**
-- Menghindari kalimat yang menyalahkan orang yang masih menggunakan plastik.
-- Tidak menggunakan pesan yang membuat audiens merasa bersalah atau dihakimi.
-- Memastikan ajakan tidak memberikan kesan bahwa perubahan lingkungan hanya menjadi tanggung jawab individu.
-- Memilih bahasa yang mengajak dan memberikan alternatif, bukan memerintah.
-
-**Alasan tidak menggunakan lebih banyak AI:**
-
-Saya tidak menyerahkan seluruh proses pembuatan poster kepada AI karena pemilihan pesan dan penilaian terhadap kelayakan informasi tetap membutuhkan pertimbangan manusia. AI juga tidak digunakan untuk menentukan fakta tanpa pemeriksaan, membuat klaim dampak lingkungan, atau mempublikasikan konten secara otomatis. Dengan demikian, AI membantu proses penyusunan konten tanpa mengambil alih tanggung jawab saya sebagai pembuat pesan.
+**Alasan tidak menggunakan lebih banyak AI:** pemilihan pesan dan penilaian kelayakan informasi butuh pertimbangan manusia. AI tidak dipakai untuk menentukan fakta, membuat klaim dampak lingkungan, memposting otomatis, atau meminta dan menanggapi feedback pembaca. Hubungan dengan pembaca, termasuk meminta tanggapan teman dan memutuskan revisi, saya tangani langsung.
 :::
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 | :--- | :--- |
-| **Person & character** | Saya berperan sebagai pembuat konten yang bertanggung jawab terhadap pesan, sedangkan AI berperan sebagai copilot yang membantu penyusunan bahasa dan struktur. |
-| **Objective & state** | Tujuan komunikasi adalah menyampaikan ajakan mengurangi sampah plastik melalui kebiasaan sederhana. Ide awal telah dikembangkan menjadi poster edukasi digital dengan judul, informasi utama, dan ajakan yang jelas. |
-| **Repertoire & language** | Prompt digunakan untuk memperoleh alternatif judul dan isi. Beberapa kalimat diperbaiki agar lebih realistis, tidak menggurui, dan mudah dipahami. |
-| **Privacy & authority** | Konten tidak menggunakan data pribadi dan tidak mengatasnamakan lembaga atau organisasi tertentu. |
-| **Response & adaptation** | Poster telah selesai dibuat, tetapi belum dipublikasikan sehingga belum terdapat respons publik. Evaluasi terhadap pemahaman audiens dan masukan pembaca menjadi bagian dari tindak lanjut. |
-| **Agreement, action & relationship** | AI dibatasi sebagai alat bantu. Keputusan mengenai informasi, pesan, dan publikasi tetap berada pada saya agar komunikasi dengan audiens tidak sepenuhnya bergantung pada AI. |
+| **Person & character** | Peran saya sebagai pembuat konten, AI sebagai copilot, audiens, dan teman pemberi tanggapan dibedakan; tanggung jawab akhir tetap pada saya. |
+| **Objective & state** | Objective poster yang sederhana dan tidak menghakimi dijaga dari draf AI, revisi, publikasi 16 Oktober 2026, sampai revisi setelah tanggapan pembaca. |
+| **Repertoire & language** | Prompt, output, lima revisi sebelum publikasi beserta alasannya, dan revisi setelah publikasi terdokumentasi; draf AI dipakai sebagai bahan, bukan hasil akhir. |
+| **Response & adaptation** | Tanggapan pembaca setelah publikasi ("kurangin penggunaan kata kata yg terlalu banyak") diterima sebagai masukan sah dan ditindaklanjuti dengan memangkas teks serta memperbaiki tampilan. |
+| **Agreement/action** | Poster terbit dengan batas wewenang yang jelas; permintaan tanggapan, penilaian masukan, dan revisi dilakukan sendiri tanpa didelegasikan ke AI. |
+| **Relationship outcome** | Pembaca dimintai pendapat secara langsung dan masukannya benar-benar dipakai, sehingga ia ikut membentuk versi akhir poster. |
 
 ## Penggunaan AI
 
-AI digunakan sebagai copilot untuk mengembangkan ide, memberikan alternatif judul, menyusun poin informasi, dan menyederhanakan bahasa poster. Saya tetap menentukan topik, memilih informasi yang relevan, memeriksa kembali isi, dan bertanggung jawab terhadap pesan akhir.
-
-AI tidak digunakan untuk menciptakan klaim faktual tanpa pemeriksaan atau mewakili pendapat lembaga tertentu. Hasil AI diperlakukan sebagai bahan yang perlu dievaluasi sebelum digunakan.
+AI digunakan sebagai copilot untuk mengembangkan ide, memberi alternatif judul, menyusun poin informasi, dan menyederhanakan bahasa poster, serta untuk merapikan portofolio ini. Topik, pemilihan informasi, revisi, publikasi, permintaan tanggapan, dan keputusan revisi setelah tanggapan berasal dari saya. Tanggapan teman dikutip apa adanya dari WhatsApp.
 
 ## Feedback dan tindak lanjut
 
-* **Status artefak:** Poster edukasi digital telah selesai dibuat.
-* **Feedback yang tersedia:** Belum ada feedback dari audiens karena poster belum dipublikasikan.
-* **Evaluasi selanjutnya:** Meminta beberapa orang dari target audiens membaca poster untuk mengetahui apakah judul, informasi, dan ajakan mudah dipahami.
-* **Adaptation/replay:** Jika terdapat informasi yang membingungkan atau kalimat yang berpotensi disalahartikan, saya akan memperbaikinya.
-* **Next practice:** Menggunakan AI untuk membantu menyusun pesan, tetapi tetap melakukan pemeriksaan fakta dan meminta masukan manusia agar konten yang dihasilkan lebih akurat dan sesuai dengan kebutuhan audiens.
+* **Feedback yang diterima:** teman dari fakultas lain menilai poster sudah bagus, tetapi perlu dibuat lebih menarik dan kata-katanya dikurangi.
+* **Adaptation/replay:** poster direvisi sesuai komentar: teks dipangkas dan tampilan diperbaiki agar lebih menarik untuk dibaca sekilas.
+* **Next practice:** untuk konten yang dibaca sekilas seperti Story, batasi teks sejak awal dan minta satu orang dari target audiens membaca draf sebelum terbit, karena revisi saya sebelumnya fokus pada nada kalimat, tetapi belum menangkap bahwa jumlah katanya terlalu banyak.
 
 ## Self-assessment
 
 | Dimensi | Skor 1-4 | Evidence singkat |
 | :--- | :---: | :--- |
-| **Person & Character** | 4 | Peran saya sebagai pembuat konten dan AI sebagai copilot dibedakan dengan jelas. Tanggung jawab akhir tetap berada pada saya. |
-| **Objective & State** | 4 | Tujuan, target audiens, dan pesan utama ditentukan dengan jelas serta diwujudkan dalam poster edukasi digital. |
-| **Repertoire, Language & AI** | 4 | Pembagian peran, prompt, output, dan lima revisi manusia beserta alasannya telah dijelaskan. |
-| **Response & Adaptation** | 2 | Poster telah selesai dibuat, tetapi belum ada feedback nyata dari audiens karena belum dipublikasikan. |
-| **Agreement, Action & Relationship** | 2 | Batas penggunaan AI, privasi, dan wewenang diperhatikan, tetapi belum ada bukti interaksi dengan audiens setelah publikasi. |
+| **Person & Character** | 4 | Peran saya, AI, audiens, dan pembaca pemberi tanggapan dibedakan; tanggung jawab tetap pada saya. |
+| **Objective & State** | 4 | Objective dijaga dari draf, revisi, publikasi, sampai revisi setelah tanggapan. |
+| **Repertoire, Language & AI** | 4 | Prompt, output, lima revisi beserta alasan, privasi, dan alasan tidak memakai AI lebih jauh terdokumentasi. |
+| **Response & Adaptation** | 4 | Tanggapan pembaca setelah publikasi diterima dan ditindaklanjuti dengan revisi atas keputusan saya sendiri. |
+| **Agreement, Action & Relationship** | 4 | Batas wewenang dan privasi dijaga; permintaan tanggapan dan revisi tidak didelegasikan ke AI. |
 
-**Total: 16/20 - Siap dinilai.**
+**Total: 20/20 - Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen
 
 **Skor:** — / 20
-
 **Evidence yang mendukung:** —
-
 **Prioritas perbaikan:** —
-
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
