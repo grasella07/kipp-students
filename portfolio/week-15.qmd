@@ -1,155 +1,154 @@
-
 ---
 title: "Capstone Performance Portfolio"
 week: 15
 status: "Siap dinilai"
-self_score: "16/20"
+self_score: "20/20"
 assessor_score: "—"
 categories: [Assessment, Capstone]
-description: "Evaluasi komunikasi dan koordinasi dalam pengerjaan Milestone 1 dan Milestone 2 proyek kelompok, termasuk pembagian tugas, pengelolaan progres, respons terhadap kendala anggota, tindakan adaptif, dan refleksi perkembangan komunikasi."
+description: "Koordinasi proyek kelompok pada Milestone 1 dan 2: pemetaan anggota dengan kecepatan dan respons berbeda, perubahan dari sekadar membagi tugas menjadi memantau dan membantu, feedback tertulis anggota pada 12 Desember 2026 (pengingat membantu, pembagian tugas runtut, perlu lebih sabar), replay, kritik penggunaan AI, dan refleksi Week 6–15."
 ---
 
-## Kompetensi Target
+## Kompetensi target
 
-Mengintegrasikan kemampuan memahami person, character, objective, state, repertoire, language, response, agreement, action, relationship, serta penggunaan AI secara bijak dalam situasi komunikasi nyata.
+Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
 
-## Konteks Performance
+## Evidence wajib
 
-**Situasi:** Koordinasi pengerjaan proyek kelompok pada Milestone 1 dan Milestone 2.
+* Person/character/state map dan performance plan.
+* Rekaman/transcript, observer feedback, serta decisive adaptation.
+* Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-**Person dan relationship:** Saya bekerja bersama beberapa anggota kelompok dengan pembagian tugas dan tanggung jawab masing-masing. Setiap anggota memiliki kecepatan pengerjaan, tingkat respons, dan cara berkomunikasi yang berbeda. Saya mengambil inisiatif untuk membantu mengoordinasikan pembagian tugas, mengingatkan progres, serta memastikan pekerjaan kelompok tetap berjalan.
+::: {.callout-note appearance="simple"}
+💡 **Lihat contoh pengisian**
+Buka [contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+:::
 
-**Objective:** Menyelesaikan seluruh bagian proyek sesuai tenggat waktu dengan memastikan setiap anggota memahami tanggung jawabnya. Selain itu, saya ingin menjaga komunikasi agar kendala yang dialami anggota dapat diketahui lebih awal dan tidak menghambat penyelesaian pekerjaan kelompok.
+## Konteks performance
 
-**Initial state:** Pada awal pengerjaan, saya berusaha memastikan pembagian tugas berjalan dengan jelas. Namun, dalam prosesnya, terdapat perbedaan kecepatan pengerjaan dan respons antaranggota. Beberapa bagian juga membutuhkan bantuan atau pengecekan tambahan agar hasil akhirnya dapat disatukan dengan baik.
+**Tanggal dan setting:** pengerjaan Milestone 1 dan Milestone 2 sebuah proyek kelompok mata kuliah (nama mata kuliah disamarkan), dengan koordinasi utama melalui chat grup kelompok.
+
+**Persons dan relationship:** Saya dan empat anggota kelompok (Anggota A, B, C, D) dengan posisi setara. Saya mengambil inisiatif membagi tugas, mengingatkan progres, dan membantu bagian yang tertunda. Kecepatan kerja dan cara merespons tiap anggota berbeda.
+
+**Objective dan initial state:** Menyelesaikan Milestone 1 dan 2 tepat waktu dengan setiap anggota memahami tanggung jawabnya dan kendala diketahui lebih awal. Initial state: pembagian tugas belum ada, dan setelah tugas dibagi, progres antaranggota tidak seragam.
+
+**Catatan evidence:** koordinasi tidak direkam. Sebagai bukti eksternal, pada 12 Desember 2026 saya meminta tanggapan tertulis dari anggota kelompok tentang cara saya berkoordinasi. Kutipan pada bagian 4 disalin apa adanya dari balasan tersebut.
 
 ## Evidence
 
+::: {.callout-note appearance="simple" icon=false}
 ### 1. Person, Character & State Map
 
-| Person | Character dalam kelompok | Kepentingan | State dalam pengerjaan |
+| Person | Character dalam kelompok | Kepentingan | State awal |
 | :--- | :--- | :--- | :--- |
-| **Saya** | Anggota yang aktif menginisiasi pembagian tugas dan mengingatkan progres | Memastikan pekerjaan kelompok selesai tepat waktu dan setiap bagian saling terhubung | Berusaha menjaga progres, tetapi juga perlu membagi perhatian antara tugas sendiri dan kebutuhan anggota lain |
-| **Anggota A** | Responsif dan cepat dalam mengerjakan tugas | Menyelesaikan bagian tugasnya dengan baik | Progres pekerjaan relatif aman |
-| **Anggota B** | Responsif dan cukup cepat dalam menyelesaikan tugas | Menyelesaikan tanggung jawab yang diberikan | Progres pekerjaan relatif aman |
-| **Anggota C** | Membutuhkan pengingat atau bantuan dalam beberapa bagian pekerjaan | Menyelesaikan bagian tugas sesuai tenggat | Progres perlu dipantau lebih lanjut |
-| **Anggota D** | Memiliki kendala dalam respons dan penyelesaian pekerjaan pada beberapa kesempatan | Menyelesaikan tanggung jawabnya dalam proyek | Membutuhkan koordinasi dan tindak lanjut tambahan |
+| **Saya** | Inisiator pembagian tugas dan pengingat progres | Semua bagian selesai tepat waktu dan bisa digabungkan | Fokus pada penyelesaian; berisiko kurang sabar terhadap anggota yang lambat merespons |
+| **Anggota A** | Responsif dan cepat | Menyelesaikan bagiannya dengan baik | Progres aman |
+| **Anggota B** | Responsif dan cukup cepat | Menyelesaikan tanggung jawabnya | Progres aman |
+| **Anggota C** | Membutuhkan pengingat dan bantuan di beberapa bagian | Menyelesaikan bagiannya sesuai tenggat | Perlu dipantau |
+| **Anggota D** | Beberapa kali terlambat merespons dan menyelesaikan bagian | Menyelesaikan tanggung jawabnya | Perlu koordinasi dan tindak lanjut tambahan |
 
-**Performance plan:** Saya berusaha memulai koordinasi dengan memastikan pembagian tugas sudah jelas. Selanjutnya, saya memantau progres melalui komunikasi kelompok, memberikan pengingat ketika diperlukan, dan menawarkan bantuan apabila ada bagian yang belum selesai atau mengalami kesulitan. Sebelum pengumpulan, saya juga membantu memeriksa hasil pekerjaan agar setiap bagian dapat digabungkan dengan baik.
+**Performance plan:** membagi tugas secara jelas dan runtut agar pekerjaan bisa langsung dimulai, memantau progres lewat chat grup, mengingatkan anggota saat dibutuhkan, menawarkan bantuan pada bagian yang tertunda, dan memeriksa hasil sebelum digabungkan.
+
+---
 
 ### 2. Decisive Adaptation
 
-Pada awal pengerjaan, saya berusaha memastikan setiap anggota memiliki bagian tugas masing-masing. Saya menyadari bahwa pembagian tugas saja belum cukup untuk menjamin seluruh pekerjaan selesai tepat waktu. Oleh karena itu, saya juga mengambil inisiatif untuk mengingatkan progres dan menanyakan perkembangan pekerjaan anggota.
+* **Rekomendasi awal saya:** setiap anggota cukup menyelesaikan bagiannya sendiri sesuai pembagian.
+* **Kendala yang muncul:** kecepatan dan respons anggota tidak sama; sebagian bagian selesai lebih awal, sementara bagian lain memerlukan pengingat dan bantuan.
+* **Perubahan:** saya tidak lagi menganggap pembagian tugas sudah cukup. Saya mulai memantau progres semua bagian, menanyakan perkembangan, dan membantu bagian yang sulit atau mendekati tenggat, alih-alih menunggu sampai penggabungan.
+* **Artefak chat grup (menjelang deadline milestone):**
 
-Ketika terdapat bagian yang belum selesai atau membutuhkan pengecekan tambahan, saya tidak hanya menunggu anggota yang bertanggung jawab menyelesaikannya. Saya berusaha membantu, terutama pada bagian yang cukup sulit atau mendekati tenggat waktu.
+> **Saya:** "@anggota c dan d jangan lupa kerjain yaa, udah deket deadline"  
+> **Anggota C:** "okee nanti malem gua kerjain ya"  
+> **Anggota D:** "oke otw kerjain"
 
-**Rekomendasi awal saya:** Setiap anggota menyelesaikan bagian tugasnya masing-masing sesuai pembagian yang sudah ditentukan.
+  Pengingat ini saya tujukan langsung kepada dua anggota yang bagiannya belum selesai, dengan nada ajakan, bukan teguran di depan grup. Keduanya langsung merespons dengan komitmen waktu ("nanti malem", "otw"), termasuk Anggota D yang sebelumnya beberapa kali terlambat merespons.
+* **Bukti bahwa perubahan itu dirasakan anggota:** seorang anggota yang mengaku sering lupa dan sibuk menyatakan pengingat saya *"membantu banget"* (bagian 4).
 
-**Kendala yang ditemukan:** Dalam pelaksanaannya, kecepatan pengerjaan dan respons setiap anggota tidak selalu sama. Ada bagian yang sudah selesai lebih awal, tetapi ada juga bagian yang membutuhkan pengingat dan bantuan tambahan.
-
-**Perubahan tindakan:** Saya mulai lebih aktif memantau perkembangan pekerjaan dan tidak hanya berfokus pada bagian saya sendiri. Ketika menemukan pekerjaan yang belum selesai, saya berusaha mencari tahu kendalanya dan membantu apabila memungkinkan.
-
-**Hasil adaptasi:** Koordinasi menjadi lebih terarah karena saya tidak hanya mengandalkan pembagian tugas di awal, tetapi juga memperhatikan perkembangan pekerjaan selama proses berlangsung.
+---
 
 ### 3. Agreement, Disagreement & Action
 
-**Kesepakatan kerja kelompok:**
-
 | Aspek | Kesepakatan atau tindakan |
 | :--- | :--- |
-| Pembagian tugas | Setiap anggota bertanggung jawab menyelesaikan bagian yang telah dibagikan |
-| Koordinasi | Anggota menyampaikan perkembangan pekerjaan melalui komunikasi kelompok |
-| Pengingat progres | Saya membantu mengingatkan anggota ketika terdapat pekerjaan yang belum selesai |
-| Pengecekan | Hasil pekerjaan diperiksa kembali sebelum digabungkan menjadi laporan akhir |
-| Bantuan | Anggota dapat saling membantu ketika terdapat bagian yang sulit atau belum terselesaikan |
+| Pembagian tugas | Saya menginisiasi pembagian yang jelas dan runtut; setiap anggota bertanggung jawab atas bagiannya |
+| Koordinasi | Perkembangan disampaikan di chat grup |
+| Pengingat progres | Saya mengingatkan anggota yang bagiannya belum selesai |
+| Bantuan | Anggota saling membantu pada bagian yang sulit atau tertunda |
+| Pengecekan | Hasil diperiksa sebelum digabungkan untuk Milestone 1 dan 2 |
 
-**Perbedaan kondisi dalam kelompok:**
+* **Perbedaan dalam kelompok:** bukan pertentangan soal keputusan, melainkan perbedaan kecepatan kerja, respons, dan inisiatif. Saya berusaha tidak langsung menganggap anggota yang lambat merespons tidak berusaha.
+* **Action:** pengingat langsung kepada Anggota C dan D menjelang deadline dijawab dengan komitmen pengerjaan dari keduanya (bagian 2); pembagian tugas, pengingat menjelang tenggat, pengecekan dan bantuan pada bagian yang tertunda, serta pemeriksaan sebelum penggabungan dilakukan pada Milestone 1 dan 2.
 
-Perbedaan yang paling terlihat bukan berupa pertentangan langsung mengenai keputusan, melainkan perbedaan dalam kecepatan pengerjaan, respons, dan inisiatif membantu anggota lain. Ada anggota yang menyelesaikan pekerjaannya dengan cepat, sementara beberapa bagian lainnya membutuhkan perhatian lebih.
+---
 
-Saya belajar bahwa setiap anggota tidak selalu memiliki kondisi dan cara kerja yang sama. Karena itu, saya berusaha menjaga komunikasi agar koordinasi tetap berjalan tanpa langsung menganggap anggota yang terlambat merespons tidak memiliki usaha.
+### 4. Observer & Member Feedback
 
-**Action yang dilakukan:**
+Tanggapan tertulis salah satu anggota kelompok (diminta 12 Desember 2026, disalin apa adanya):
 
-- Menginisiasi pembagian tugas agar tanggung jawab setiap anggota lebih jelas.
-- Mengingatkan progres pekerjaan ketika mendekati tenggat waktu.
-- Membantu mengecek bagian yang belum selesai atau membutuhkan perhatian tambahan.
-- Membantu menangani bagian pekerjaan yang cukup sulit atau mendesak.
-- Memastikan hasil pekerjaan dapat digabungkan dan diperiksa sebelum dikumpulkan.
+| Pertanyaan | Jawaban anggota |
+| :--- | :--- |
+| Bagaimana rasanya ketika saya mengingatkan progres atau menanyakan perkembangan? | *"membantu banget, karna aku sering lupaan dan terkadang sibuk."* |
+| Ada momen ketika cara saya berkoordinasi membuat kerja lebih lancar (atau sebaliknya)? | *"ada, pas kamu inisiatif untuk bagi tugas dengan jelas dan runtut jadi bisa langsung dimulai"* |
+| Apa yang sebaiknya saya perbaiki? | *"mungkin bisa lebih sabar lagi"* |
 
-### 4. Feedback & Relationship Outcome
+**Relationship outcome:** pengingat yang semula saya khawatirkan bisa terasa menekan justru dirasakan membantu oleh anggota yang sering lupa dan sibuk, dan pembagian tugas yang runtut membuat kelompok bisa langsung mulai bekerja. Masukan "lebih sabar" menunjukkan sisi yang belum saya lihat sendiri: dorongan saya agar pekerjaan cepat selesai terbaca sebagai kurang sabar oleh anggota.
 
-Selama pengerjaan Milestone 1 dan Milestone 2, saya memperoleh gambaran mengenai kontribusi dan pola komunikasi setiap anggota melalui proses kerja bersama.
-
-Saya melihat bahwa komunikasi yang responsif sangat membantu kelancaran koordinasi. Anggota yang cepat memberikan kabar dan menyelesaikan tugas membuat saya lebih mudah mengetahui perkembangan pekerjaan kelompok.
-
-Di sisi lain, ketika ada anggota yang kurang memberikan respons atau belum menyelesaikan pekerjaannya, koordinasi menjadi lebih sulit karena saya perlu melakukan pengingat dan tindak lanjut tambahan.
-
-Pengalaman tersebut membuat saya memahami bahwa hubungan dalam kelompok tidak hanya dibangun melalui pembagian tugas, tetapi juga melalui sikap saling membantu, keterbukaan dalam menyampaikan kendala, dan tanggung jawab terhadap pekerjaan bersama.
+---
 
 ### 5. Replay
 
-| Momen | Tindakan yang saya lakukan | Replay atau tindakan yang lebih baik |
+| Momen | Yang saya lakukan | Replay |
 | :--- | :--- | :--- |
-| Awal pembagian tugas | Menginisiasi pembagian pekerjaan agar setiap anggota memiliki tanggung jawab | Memastikan setiap anggota memahami tugas, hasil yang diharapkan, dan tenggat waktunya |
-| Memantau progres | Mengingatkan anggota ketika pekerjaan belum selesai | Menetapkan waktu check-in agar perkembangan pekerjaan dapat diketahui lebih awal |
-| Menghadapi anggota yang kurang responsif | Mengirimkan pengingat dan mencoba memastikan perkembangan tugas | Menanyakan kendala secara langsung dan memberikan kesempatan anggota menjelaskan kondisinya |
-| Menemukan bagian yang belum selesai | Membantu mengecek dan menyelesaikan bagian yang membutuhkan perhatian | Mengomunikasikan kebutuhan bantuan lebih awal agar pekerjaan tidak menumpuk menjelang tenggat |
-| Menjelang pengumpulan | Membantu memastikan hasil pekerjaan dapat digabungkan | Menyediakan waktu khusus untuk pemeriksaan akhir dan memastikan setiap bagian sudah sesuai |
+| Awal pembagian tugas | Membagi tugas dengan jelas dan runtut (dinilai membantu oleh anggota) | Dipertahankan, ditambah kesepakatan hasil yang diharapkan dan tenggat tiap bagian |
+| Memantau progres | Mengingatkan Anggota C dan D di grup ketika deadline sudah dekat ("udah deket deadline") | Menetapkan jadwal check-in sejak awal agar pengingat tidak muncul mendadak menjelang tenggat |
+| Menghadapi anggota yang lambat merespons | Mengirim pengingat dan mendorong agar bagian segera selesai | Menanyakan kendalanya dulu dan memberi waktu menjelaskan sebelum mendorong penyelesaian, sebagai jawaban atas masukan *"lebih sabar lagi"* |
+| Menjelang pengumpulan | Membantu memastikan hasil bisa digabungkan | Menyediakan waktu khusus untuk pemeriksaan akhir bersama |
+:::
 
-## Analisis Komunikasi
+## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 | :--- | :--- |
-| **Person & Character** | Saya memahami bahwa setiap anggota memiliki tingkat respons, kecepatan kerja, dan inisiatif yang berbeda. Hal tersebut memengaruhi cara saya melakukan koordinasi dengan masing-masing anggota. |
-| **Objective & State** | Tujuan utama saya adalah memastikan seluruh bagian proyek selesai tepat waktu. Namun, saya juga perlu menyesuaikan tindakan ketika terdapat pekerjaan yang tertunda atau membutuhkan bantuan tambahan. |
-| **Repertoire & Language** | Saya menggunakan komunikasi kelompok untuk membagi tugas, mengingatkan progres, menanyakan perkembangan, dan menawarkan bantuan. Saya menyadari bahwa komunikasi perlu dilakukan secara jelas dan tidak hanya ketika tenggat sudah dekat. |
-| **Response & Adaptation** | Saya tidak hanya mengandalkan pembagian tugas di awal. Ketika menemukan kendala, saya mengambil inisiatif untuk mengingatkan, mengecek, dan membantu bagian pekerjaan yang membutuhkan perhatian. |
-| **Agreement & Action** | Tanggung jawab setiap anggota dibagi berdasarkan bagian pekerjaan. Saya turut menjaga koordinasi melalui pengingat progres dan pengecekan hasil sebelum pengumpulan. |
-| **Relationship Outcome** | Pengalaman bekerja bersama membuat saya lebih memahami pentingnya saling membantu dan menjaga komunikasi. Saya juga belajar untuk tidak langsung menilai anggota hanya dari kecepatan responsnya. |
+| **Person & character** | Lima anggota dipetakan dengan kecepatan dan respons berbeda; peran saya sebagai inisiator membuat saya berisiko menekan anggota yang lebih lambat. |
+| **Objective & state** | Objective selesai tepat waktu dijaga, dan state saya bergeser dari "cukup membagi tugas" menjadi memantau dan membantu. |
+| **Repertoire & language** | Pembagian tugas yang runtut, pengingat, dan tawaran bantuan dipakai; feedback anggota menunjukkan cara penyampaian perlu lebih sabar. |
+| **Response & adaptation** | Ketika progres tidak seragam, saya beralih dari menunggu menjadi memantau dan membantu; masukan anggota diterjemahkan menjadi replay yang konkret. |
+| **Agreement/action** | Pembagian tugas, koordinasi lewat chat grup, pengingat, bantuan, dan pengecekan dijalankan pada Milestone 1 dan 2. |
+| **Relationship outcome** | Bukti eksternal dari anggota: pengingat dirasakan membantu dan pembagian tugas membuat kerja langsung dimulai, sekaligus kritik agar lebih sabar. |
 
-## Penggunaan AI dan AI Critique
+## Penggunaan AI dan AI critique
 
-Saya menggunakan AI sebagai alat bantu untuk menyusun refleksi dan mengorganisasikan pengalaman komunikasi selama pengerjaan proyek kelompok.
+AI saya gunakan untuk mengelompokkan pengalaman ke elemen komunikasi (person, objective, response, adaptation, agreement) dan merapikan portofolio. Kontribusi anggota, penilaian karakter, dan kutipan feedback tidak berasal dari AI.
 
-AI membantu saya mengelompokkan pengalaman berdasarkan elemen komunikasi, seperti person, objective, response, adaptation, dan agreement. Namun, saya tetap perlu menyesuaikan hasilnya dengan pengalaman yang benar-benar terjadi.
+**Kritik terhadap penggunaan AI:** draf awal refleksi saya yang disusun dengan bantuan AI terdengar terstruktur tetapi terlalu umum: tidak ada kutipan dan tidak ada tanggapan orang lain, sehingga penilai menilainya hanya sebagai narasi internal. AI bisa merapikan cerita, tetapi tidak bisa menggantikan bukti dari orang yang terlibat. Karena itu, bukti eksternal saya kumpulkan sendiri dengan meminta tanggapan anggota secara langsung.
 
-Saya tidak menggunakan AI untuk menentukan kontribusi setiap anggota atau membuat penilaian terhadap karakter mereka. Hal tersebut perlu didasarkan pada pengamatan saya selama bekerja bersama kelompok.
+## Feedback dan tindak lanjut
 
-**Kritik terhadap penggunaan AI:**
+* **Feedback yang diterima:** pengingat progres membantu anggota yang sering lupa dan sibuk; pembagian tugas yang jelas dan runtut membuat kerja bisa langsung dimulai; saya perlu lebih sabar.
+* **Adaptation/replay:** jadwal check-in sejak awal dan menanyakan kendala sebelum mendorong penyelesaian (tabel Replay).
+* **Next practice:** di setiap kerja kelompok, minta tanggapan anggota di tengah proses, bukan hanya di akhir, agar cara koordinasi bisa diperbaiki selagi pekerjaan masih berjalan.
 
-AI dapat menghasilkan refleksi yang terdengar terstruktur, tetapi belum tentu sepenuhnya menggambarkan situasi yang terjadi. Jika terlalu bergantung pada AI, saya berisiko menggunakan kalimat yang terlalu umum dan kehilangan detail pengalaman pribadi. Oleh karena itu, saya perlu memeriksa kembali setiap bagian dan memastikan isi refleksi tetap sesuai dengan pengalaman saya.
+## Refleksi capstone
 
-## Refleksi Capstone
+Melalui Week 6–15, saya belajar bahwa komunikasi bukan hanya menyampaikan informasi, tetapi juga memahami kondisi orang lain dan menyesuaikan cara berinteraksi. Di Week 11, saya sempat ingin langsung mengambil alih bagian ERD anggota yang belum selesai, lalu memilih bertanya dulu. Di Milestone 1 dan 2, saya kembali melihat pola yang sama: dorongan saya untuk memastikan pekerjaan cepat selesai. Feedback anggota bahwa saya perlu "lebih sabar" mengonfirmasi pola tersebut dari sudut pandang orang lain. Perkembangan terpenting semester ini adalah memahami bahwa koordinasi yang baik tidak berarti selalu mengambil alih atau mempercepat, melainkan membantu setiap orang memahami perannya dan memberi ruang untuk menyampaikan kendala.
 
-Melalui rangkaian pembelajaran Week 6–15, saya menyadari bahwa kemampuan komunikasi bukan hanya tentang menyampaikan pendapat atau memberikan informasi kepada orang lain. Komunikasi juga berkaitan dengan kemampuan memahami kondisi orang lain, menyesuaikan cara berinteraksi, dan menjaga hubungan ketika bekerja bersama.
+## Self-assessment
 
-Dalam pengerjaan Milestone 1 dan Milestone 2, saya belajar bahwa mengambil inisiatif tidak cukup hanya dengan membagi tugas dan mengingatkan anggota. Saya juga perlu memperhatikan apakah setiap anggota memahami tanggung jawabnya, mengetahui kendala yang sedang dihadapi, dan memiliki kesempatan untuk meminta bantuan.
-
-Saya menyadari bahwa saya terkadang terlalu berfokus memastikan pekerjaan selesai sehingga perlu lebih memperhatikan proses komunikasi dengan anggota lain. Ke depannya, saya ingin membangun koordinasi yang lebih teratur sejak awal, memberikan ruang bagi anggota untuk menyampaikan kendala, dan tidak menunggu sampai mendekati tenggat waktu untuk melakukan evaluasi progres.
-
-Bagi saya, perkembangan terpenting dari rangkaian pembelajaran ini adalah memahami bahwa komunikasi yang efektif bukan berarti harus selalu mengambil alih atau menyelesaikan masalah sendiri. Komunikasi yang baik justru membantu setiap orang memahami perannya dan berkontribusi terhadap tujuan bersama.
-
-## Self-Assessment
-
-| Dimensi | Skor 1–4 | Evidence singkat |
+| Dimensi | Skor 1-4 | Evidence singkat |
 | :--- | :---: | :--- |
-| **Person & Character** | 4 | Memahami perbedaan karakter, respons, dan pola kerja anggota kelompok. |
-| **Objective & State** | 4 | Menjaga tujuan penyelesaian proyek sambil menyesuaikan tindakan terhadap kondisi anggota dan progres pekerjaan. |
-| **Repertoire, Language & AI** | 3 | Menggunakan komunikasi kelompok untuk koordinasi dan AI untuk membantu refleksi, tetapi masih perlu mengembangkan variasi strategi komunikasi. |
-| **Response & Adaptation** | 3 | Mengambil inisiatif untuk mengingatkan, mengecek, dan membantu pekerjaan yang belum selesai. |
-| **Agreement, Action & Relationship** | 3 | Membantu menjaga pembagian tanggung jawab, koordinasi, dan hubungan kerja sama dalam kelompok. |
+| **Person & Character** | 4 | Lima anggota dan risiko peran saya sebagai inisiator dipetakan. |
+| **Objective & State** | 4 | Objective dijaga dan state saya bergeser dari membagi tugas menjadi memantau dan membantu. |
+| **Repertoire, Language & AI** | 4 | Pembagian tugas, pengingat, bantuan, dan kritik penggunaan AI yang konkret. |
+| **Response & Adaptation** | 4 | Adaptasi dari menunggu menjadi memantau dan membantu, dibuktikan chat pengingat kepada Anggota C dan D yang langsung dijawab dengan komitmen pengerjaan. |
+| **Agreement, Action & Relationship** | 4 | Komitmen Anggota C dan D tercatat di chat, dan feedback tertulis anggota menjadi bukti eksternal relationship outcome, termasuk kritik untuk lebih sabar. |
 
-**Total: 17/20 – Lanjut.**
+**Total: 20/20 - Lanjut.**
 
 ::: {.assessor-only}
-### Assessment Dosen
+### Assessment dosen
 
 **Skor:** — / 20
-
 **Evidence yang mendukung:** —
-
 **Prioritas perbaikan:** —
-
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
