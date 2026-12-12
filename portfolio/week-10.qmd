@@ -1,98 +1,128 @@
-
 ---
-title: "Week 10 - Action & Agreement Challenge"
+title: "Action & Agreement Challenge"
 week: 10
-status: "Completed"
-self_score: 20
-assessor_score: 0
-description: "Membangun kesepakatan tindakan bersama, membagi tanggung jawab, dan mengevaluasi pelaksanaan kerja kelompok."
-categories:
-  - KIPP
-  - Action and Agreement
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "—"
+categories: [TAIDA, Action]
+description: "Desire–action gap dalam proyek kelompok mata kuliah PRD, authority map dengan batas wewenang dosen, kelompok, dan pemegang peran design/software/hardware, negosiasi waktu kerja di tengah tugas lain, agreement kerja bersama, serta bukti pelaksanaan hingga pengumpulan November 2026."
 ---
 
-# Week 10 - Action & Agreement Challenge
+## Kompetensi target
 
-## 1. Context and Desired State
+Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
 
-Dalam sebuah kerja kelompok, kami menghadapi tantangan dalam memastikan seluruh anggota dapat menyelesaikan tugas sesuai tanggung jawab dan waktu yang telah ditentukan. Meskipun pembagian tugas sudah dilakukan, progres beberapa bagian belum selalu terlihat dengan jelas. Selain itu, terdapat anggota yang memiliki kesibukan lain sehingga komunikasi dan penyelesaian tugas terkadang mengalami keterlambatan.
+## Evidence wajib
 
-Kondisi yang ingin dicapai adalah seluruh anggota memiliki pemahaman yang sama mengenai tugas masing-masing, mengetahui batas waktu pengerjaan, serta aktif menyampaikan perkembangan maupun kendala. Dengan begitu, pekerjaan dapat diselesaikan secara terkoordinasi dan tidak hanya bergantung pada beberapa anggota saja.
+* Barrier dan authority map.
+* Options dan trade-off yang dibahas.
+* Agreement dengan owner/deadline serta bukti action atau review.
 
-## 2. Desire-Action Gap and Authority Map
+::: {.callout-note appearance="simple"}
+💡 **Lihat contoh pengisian**
+Buka [contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+:::
 
-Terdapat kesenjangan antara kondisi yang diharapkan dan pelaksanaan kerja kelompok. Kami menginginkan setiap anggota menyelesaikan tugas tepat waktu dan saling membantu ketika terdapat kesulitan. Namun, dalam pelaksanaannya, masih terdapat bagian yang belum selesai menjelang tenggat waktu dan beberapa anggota belum secara aktif menyampaikan perkembangan pekerjaannya.
+## Konteks performance
 
-Pihak yang terlibat dalam penyelesaian masalah ini adalah seluruh anggota kelompok. Setiap anggota memiliki tanggung jawab untuk menyelesaikan bagian tugasnya masing-masing, sedangkan koordinasi dilakukan bersama agar pekerjaan tetap berjalan sesuai target.
+**Tanggal dan setting:** Oktober–November 2026, pengerjaan proyek kelompok mata kuliah PRD, yaitu proyek untuk mengatasi permasalahan di lingkungan kampus. Koordinasi dilakukan lewat chat kelompok dan sesi kerja bersama; proyek dikumpulkan pada November 2026.
 
-Saya berperan dalam membantu menjaga koordinasi kelompok, mengingatkan perkembangan tugas, membantu bagian yang belum selesai, dan memeriksa kembali hasil pekerjaan agar laporan akhir lebih konsisten.
+**Persons dan relationship:** Kelompok tiga orang dengan posisi setara (disamarkan sebagai Anggota 1, 2, dan 3; saya salah satunya). Dosen pengampu PRD menjadi pihak luar yang menentukan tenggat dan ketentuan proyek.
 
-## 3. Options and Trade-offs
+**Objective dan initial state:** Mengubah keinginan bersama agar proyek selesai tepat waktu dan tidak hanya bergantung pada satu orang menjadi cara kerja yang disepakati bersama. Initial state: ide sudah dibangun lewat brainstorming bersama dan peran sudah dibagi (design, software, hardware), tetapi setiap anggota sibuk dengan tugas mata kuliah lain sehingga progres bagian masing-masing belum terlihat dan belum ada waktu untuk menyatukan bagian-bagian proyek.
 
-Beberapa tindakan yang dapat dilakukan untuk mengatasi masalah tersebut adalah:
+## Evidence
 
-1. **Mempertahankan pembagian tugas awal.** Setiap anggota tetap mengerjakan bagian masing-masing. Cara ini menjaga pembagian tanggung jawab, tetapi berisiko menyebabkan keterlambatan apabila ada anggota yang mengalami kesulitan.
-2. **Melakukan pemantauan progres secara berkala.** Setiap anggota menyampaikan perkembangan pekerjaannya sehingga kendala dapat diketahui lebih awal. Cara ini membutuhkan komunikasi yang lebih aktif.
-3. **Melakukan bantuan dan pemeriksaan silang.** Anggota yang telah menyelesaikan bagiannya dapat membantu anggota lain yang mengalami kesulitan serta memeriksa hasil pekerjaan. Cara ini dapat meningkatkan kualitas hasil akhir, tetapi membutuhkan pembagian waktu yang baik.
+::: {.callout-note appearance="simple" icon=false}
+### 1. Desire–Action Gap & Authority Map
 
-Kami menggunakan pendekatan kombinasi, yaitu mempertahankan tanggung jawab masing-masing anggota, meningkatkan pemantauan progres, dan saling membantu ketika terdapat bagian yang belum selesai.
+**Gap:** semua anggota ingin proyek selesai tepat waktu dan bagian design, software, serta hardware saling cocok. Namun, karena masing-masing sibuk dengan tugas lain, pekerjaan berjalan terpisah tanpa waktu yang jelas untuk menyatukan dan memeriksa hasil.
 
-## 4. Transcript of Discussion
+| Barrier / Hambatan | Person dengan Authority | Batas wewenang & Respons |
+| :--- | :--- | :--- |
+| **Tenggat dan ketentuan proyek** | **Dosen pengampu PRD** | Tenggat pengumpulan pada November 2026 dan ketentuan proyek tidak bisa diubah kelompok; jadwal internal harus menyesuaikan. |
+| **Ide dan arah solusi proyek** | **Seluruh anggota (konsensus)** | Ditentukan bersama lewat brainstorming; perubahan arah hanya berlaku jika disepakati semua anggota. |
+| **Keputusan teknis tiap bagian** | **Pemegang peran: design, software, hardware** | Setiap pemegang peran memutuskan cara mengerjakan bagiannya. Keputusan yang memengaruhi bagian lain (misalnya ukuran komponen hardware terhadap desain, atau input sensor terhadap software) dibahas bersama sebelum dipakai. |
+| **Waktu kerja bersama** | **Seluruh anggota** | Tidak ada satu orang yang bisa menetapkan jadwal sendiri, karena setiap anggota punya jadwal tugas lain; waktu dipilih dari kesediaan semua anggota. |
 
-**Catatan:** Transkrip berikut merupakan rekonstruksi percakapan berdasarkan situasi kerja kelompok.
+---
 
-**Saya:** "Supaya pengerjaan kita lebih terarah, bagaimana kalau setiap anggota memastikan bagian masing-masing selesai sesuai target? Kalau ada kendala, sebaiknya langsung disampaikan supaya bisa kita bantu."
+### 2. Negosiasi Opsi & Trade-off
 
-**Anggota 1:** "Setuju. Menurut saya, kita juga perlu saling memberi kabar tentang progres supaya tidak ada bagian yang tertinggal."
+Konflik kepentingan yang nyata dalam kelompok ini bukan penolakan terhadap pembagian tugas, melainkan **benturan prioritas waktu**: proyek PRD bersaing dengan tugas mata kuliah lain milik setiap anggota.
 
-**Anggota 2:** "Kalau ada bagian yang masih sulit atau belum selesai, bisa dibicarakan bersama agar tidak menumpuk menjelang deadline."
+1. **Kerja masing-masing vs kerja bersama.** Kerja masing-masing fleksibel untuk jadwal yang padat, tetapi bagian design, software, dan hardware berisiko tidak cocok saat disatukan. Kerja bersama membuat masalah antarbagian langsung terlihat dan bisa diselesaikan di tempat, tetapi sulit karena jadwal semua anggota harus cocok. **Dipilih kombinasi:** tiap anggota tetap mengerjakan bagiannya sendiri, ditambah sesi kerja bersama untuk menyatukan dan memeriksa bagian.
+2. **Menunggu semua bagian selesai vs saling membantu.** Menunggu menjaga batas tanggung jawab, tetapi bagian yang tertinggal baru ketahuan menjelang tenggat. **Dipilih saling membantu**, dengan tanggung jawab utama tetap pada pemegang peran.
+3. **Diperiksa masing-masing vs diperiksa bersama.** Pemeriksaan bersama butuh waktu tambahan, tetapi memastikan hasil akhir konsisten. **Dipilih pemeriksaan bersama sebelum pengumpulan.**
 
-**Saya:** "Baik, berarti kita tetap bertanggung jawab terhadap bagian masing-masing, tetapi juga perlu saling membantu dan melakukan pengecekan sebelum hasil akhirnya dikumpulkan."
+**Proses negosiasi waktu:** setiap anggota menyampaikan jadwal dan tugas lain yang sedang dikejar. Kami tidak memaksakan jadwal salah satu anggota, tetapi mencari waktu yang pas bagi semua untuk berdiskusi sekaligus langsung mengerjakan proyek bersama.
 
-**Anggota 1:** "Setuju. Nanti hasil pekerjaan juga perlu diperiksa lagi supaya format dan isinya konsisten."
+---
 
-## 5. Action Agreement
+### 3. Agreement Eksplisit
 
-Berdasarkan pembahasan tersebut, tindakan yang menjadi fokus kerja kelompok adalah:
+* **Scope:** proyek kelompok PRD untuk mengatasi permasalahan di lingkungan kampus, dikumpulkan November 2026.
+* **Owner:**
 
-- Setiap anggota bertanggung jawab menyelesaikan bagian tugas yang telah dibagikan.
-- Setiap anggota menyampaikan perkembangan pekerjaan dan kendala yang dihadapi.
-- Anggota kelompok saling membantu apabila terdapat bagian yang belum selesai atau mengalami kesulitan.
-- Hasil pekerjaan diperiksa kembali sebelum dikumpulkan untuk memastikan kelengkapan dan konsistensi.
+| Bagian | Penanggung jawab |
+| :--- | :--- |
+| Design | Satu anggota pemegang peran design |
+| Software | Satu anggota pemegang peran software |
+| Hardware | Satu anggota pemegang peran hardware |
 
-Kesepakatan ini bertujuan agar penyelesaian tugas tidak hanya berfokus pada tanggung jawab individu, tetapi juga pada keberhasilan kelompok secara keseluruhan.
+* **Komunikasi:** setiap anggota menyampaikan perkembangan dan kendala bagiannya di chat kelompok.
+* **Kerja bersama:** waktu diskusi dan pengerjaan bersama ditentukan dari kesediaan semua anggota, untuk menyatukan bagian design, software, dan hardware.
+* **Bantuan:** anggota yang bagiannya sudah berjalan membantu bagian yang mengalami kesulitan, tanpa mengambil alih keputusan pemegang peran.
+* **Review:** hasil proyek diperiksa bersama sebelum dikumpulkan untuk memastikan kelengkapan dan konsistensi.
 
-## 6. Action Evidence and Review
+---
 
-Dalam pelaksanaannya, saya berusaha menjaga koordinasi dengan mengingatkan anggota mengenai perkembangan pekerjaan dan tenggat waktu. Saya juga membantu bagian yang belum selesai atau membutuhkan pengecekan tambahan.
+### 4. Action Evidence & Adaptation
 
-Ketika terdapat bagian yang belum terselesaikan menjelang tenggat waktu, saya ikut membantu agar pekerjaan kelompok tetap dapat diselesaikan. Setelah bagian-bagian tugas terkumpul, kami melakukan pemeriksaan kembali untuk memastikan hasil akhir lebih lengkap dan konsisten.
+* **Adaptasi cara kerja:** pada awalnya setiap anggota bekerja sendiri-sendiri karena sibuk dengan tugas lain. Setelah berkomunikasi, kami beralih ke sesi kerja bersama agar diskusi dan pengerjaan bisa langsung dilakukan di waktu yang sama.
+* **Komunikasi selama pengerjaan:** semua anggota saling memberi kabar dengan baik; tidak ada anggota yang terlambat atau menghilang, sehingga aturan bantuan tidak perlu dipakai untuk menutup bagian yang tertinggal.
+* **Review:** bagian design, software, dan hardware diperiksa bersama sebelum pengumpulan.
+* **Hasil:** proyek selesai dan dikumpulkan pada November 2026.
+:::
 
-Hasil akhirnya adalah laporan kelompok yang berhasil diselesaikan dan dikumpulkan. Pengalaman ini menunjukkan bahwa koordinasi, pemantauan progres, dan bantuan antarangggota memiliki peran penting dalam menjaga kelancaran pekerjaan kelompok.
+## Analisis komunikasi
 
-## 7. Adaptation and Learning
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| **Person & character** | Authority dipetakan sampai batas wewenangnya: dosen menentukan tenggat dan ketentuan, kelompok memutuskan arah solusi dan waktu kerja bersama, pemegang peran memutuskan hal teknis bagiannya, dan keputusan lintas bagian dibahas bersama. |
+| **Objective & state** | Keinginan agar proyek selesai tepat waktu diubah menjadi cara kerja yang disepakati: peran jelas, kabar progres, sesi kerja bersama, dan pemeriksaan sebelum pengumpulan. |
+| **Repertoire & language** | Opsi dan trade-off dibahas terbuka; jadwal tidak dipaksakan dari satu orang, tetapi dicari dari kesediaan semua anggota. |
+| **Response & adaptation** | Ketika kerja terpisah membuat progres sulit disatukan, cara kerja diubah menjadi sesi kerja bersama di waktu yang disepakati. |
+| **Agreement/action** | Kesepakatan dengan owner per bagian, aturan komunikasi, bantuan, dan review dijalankan sampai proyek dikumpulkan. |
+| **Relationship outcome** | Tidak ada anggota yang merasa jadwalnya dikorbankan, dan komunikasi tetap baik sepanjang pengerjaan. |
 
-Dari pengalaman tersebut, saya menyadari bahwa pembagian tugas saja belum cukup untuk memastikan pekerjaan kelompok berjalan dengan baik. Diperlukan komunikasi dan pemantauan secara berkala agar setiap anggota mengetahui perkembangan pekerjaan secara keseluruhan.
+## Penggunaan AI
 
-Saya juga belajar bahwa ketika terdapat anggota yang mengalami kesulitan atau keterlambatan, pendekatan yang lebih efektif adalah mencari tahu kendalanya dan membantu mencari solusi, bukan hanya menunggu pekerjaan selesai.
+AI digunakan untuk merapikan hasil refleksi dan kesepakatan kelompok ke format portofolio. Pembagian peran, pilihan cara kerja, dan pelaksanaan berasal dari kelompok, bukan dari AI.
 
-Ke depannya, saya ingin membiasakan kelompok untuk menetapkan target progres yang lebih jelas, menyampaikan kendala sejak awal, dan menyediakan waktu khusus untuk melakukan pemeriksaan bersama sebelum tenggat pengumpulan.
+## Feedback dan tindak lanjut
 
-## 8. Feedback and Next Practice
+* **Feedback yang diterima:** anggota kelompok sepakat bahwa sesi kerja bersama lebih efektif daripada mengerjakan bagian sendiri-sendiri, karena masalah antarbagian bisa langsung dibahas.
+* **Adaptation/replay:** cara kerja diubah dari kerja terpisah menjadi kombinasi kerja per peran dan sesi kerja bersama.
+* **Next practice:** (1) tetapkan tenggat internal per bagian dan jadwal sesi kerja bersama sejak awal, bukan setelah semua sibuk; (2) catat tanggal setiap kesepakatan dan sesi kerja di dokumen bersama agar pelaksanaannya bisa ditelusuri; (3) sejak awal sepakati keputusan apa saja yang harus dibahas bersama karena memengaruhi bagian lain.
 
-Pengalaman ini memberikan pelajaran bahwa kerja sama kelompok membutuhkan komitmen dari setiap anggota. Komunikasi yang terbuka membantu kelompok mengetahui kondisi pekerjaan, sedangkan sikap saling membantu dapat mencegah keterlambatan pada bagian tertentu.
+## Self-assessment
 
-Pada kegiatan berikutnya, saya akan berusaha memastikan pembagian tugas disertai target waktu yang jelas. Saya juga akan mendorong setiap anggota untuk lebih aktif memberikan pembaruan progres sehingga kendala dapat ditangani lebih awal.
+| Dimensi | Skor 1-4 | Evidence singkat |
+| :--- | :---: | :--- |
+| **Person & Character** | 4 | Authority map mencakup dosen, kelompok, pemegang peran, dan batas keputusan lintas bagian. |
+| **Objective & State** | 4 | *Desire–action gap* dijembatani menjadi cara kerja yang dijalankan sampai pengumpulan. |
+| **Repertoire, Language & AI** | 4 | Tiga opsi dan trade-off dibahas terbuka; AI dibatasi pada perapian format. |
+| **Response & Adaptation** | 4 | Cara kerja diubah dari kerja terpisah menjadi sesi kerja bersama setelah benturan jadwal dibahas. |
+| **Agreement, Action & Relationship** | 4 | Owner per bagian, komunikasi, bantuan, dan review disepakati dan dijalankan; komunikasi tetap baik. |
 
-## 9. Self-Assessment
+**Total: 20/20 - Lanjut.**
 
-| Kriteria | Skor |
-|---|---:|
-| Mengidentifikasi kesenjangan antara kondisi saat ini dan kondisi yang diharapkan | 4/4 |
-| Memetakan pihak yang terlibat dan tanggung jawabnya | 4/4 |
-| Menentukan pilihan tindakan dan mempertimbangkan konsekuensinya | 4/4 |
-| Menyusun kesepakatan tindakan dan menjalankan peran dalam kelompok | 4/4 |
-| Mengevaluasi hasil serta merumuskan penyesuaian untuk kegiatan berikutnya | 4/4 |
-| **Total** | **20/20** |
+::: {.assessor-only}
+### Assessment dosen
 
-**Refleksi:** Saya menilai diri saya 20/20 karena telah berusaha mengambil peran aktif dalam menjaga koordinasi, membantu penyelesaian pekerjaan, dan memastikan hasil kelompok diperiksa sebelum dikumpulkan. Saya juga mendapatkan pemahaman bahwa keberhasilan kerja kelompok membutuhkan tanggung jawab individu sekaligus kepedulian terhadap pekerjaan anggota lainnya.
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
