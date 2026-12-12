@@ -1,174 +1,162 @@
-
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Siap direvisi"
+status: "Siap dinilai"
 self_score: "20/20"
 assessor_score: "—"
 categories: [Community, Deliberation]
-description: "Fasilitasi komunikasi dalam kegiatan sosial berbagi makanan melalui pemetaan kepentingan, deliberasi pilihan, penyelesaian perbedaan pendapat, pembagian tanggung jawab, dan collective action."
+description: "Fasilitasi deliberasi sekitar 20 anggota komunitas dalam kegiatan berbagi makanan Maret 2026: pemetaan fact/story/value/position, perdebatan sembako vs makanan siap saji, tiga frame, opsi yang muncul, keputusan dengan pembagian penyiapan per bagian, collective action 20 porsi, dan review."
 ---
 
 ## Kompetensi target
 
-Memfasilitasi community communication dengan memperhatikan perbedaan kepentingan, kebutuhan, dan sudut pandang setiap anggota untuk mencapai kesepakatan serta melakukan tindakan bersama yang bermanfaat bagi komunitas.
+Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+
+## Evidence wajib
+
+* Community person map dan fact/story/value/position.
+* Sedikitnya tiga frames dan lima options.
+* Deliberation evidence, safeguard, action, dan review plan.
+
+::: {.callout-note appearance="simple"}
+💡 **Lihat contoh pengisian**
+Buka [contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+:::
 
 ## Konteks performance
 
-**Kegiatan:** Kegiatan sosial berbagi makanan kepada masyarakat yang membutuhkan.
+**Tanggal dan setting:** Maret 2026, diskusi persiapan dan pelaksanaan kegiatan berbagi makanan sebuah komunitas. Makanan dibagikan kepada saudara-saudari yang membutuhkan di jalan, sekitar 20 porsi.
 
-**Setting:** Persiapan kegiatan dilakukan bersama anggota kelompok melalui diskusi dan komunikasi grup WhatsApp. Diskusi berfokus pada penentuan bentuk bantuan, jumlah makanan, anggaran, pembagian tugas, dan teknis pelaksanaan.
+**Persons dan relationship:** Sekitar 20 anggota komunitas dengan posisi setara sebagai relawan; saya sebagai koordinator. Dana kegiatan dikumpulkan bersama melalui ajakan donasi yang dibagikan di media sosial. Sebagai koordinator, saya memegang kuasa informal lebih besar (mengarahkan diskusi dan membagi tugas), sehingga ada risiko keputusan mengikuti preferensi saya, bukan hasil diskusi bersama.
 
-**Persons dan relationship:** Kegiatan melibatkan saya dan beberapa anggota kelompok. Saya ikut membantu mengoordinasikan persiapan dan memastikan setiap anggota dapat menyampaikan pendapat. Setiap anggota memiliki pertimbangan yang berbeda berdasarkan kemampuan, waktu, dan tanggung jawab masing-masing.
-
-**Objective dan initial state:** Tujuan utama adalah melaksanakan kegiatan sosial yang dapat memberikan manfaat secara langsung kepada penerima bantuan. Pada awalnya, kelompok memiliki tujuan yang sama, tetapi belum sepenuhnya menyepakati jenis bantuan, jumlah makanan, anggaran, dan pembagian tanggung jawab. Karena itu, diperlukan diskusi agar keputusan yang diambil dapat diterima dan dilaksanakan bersama.
+**Objective dan initial state:** Menyepakati bentuk bantuan yang paling layak dengan dana yang terkumpul, lalu membagi persiapan sehingga kegiatan bisa dijalankan bersama. Initial state: semua anggota sepakat ingin berbagi, tetapi belum sepakat apakah bantuan berupa **sembako** atau **makanan siap saji**, dan masing-masing pilihan punya hambatan yang belum terjawab.
 
 ## Evidence
 
+::: {.callout-note appearance="simple" icon=false}
 ### 1. Community Person Map: Fact / Story / Value / Position
 
-| Person | Fact yang dibawa | Story / Value | Position awal |
+| Person | Fact yang dibawa | Story / value | Position awal |
 | :--- | :--- | :--- | :--- |
-| **Saya** | Kegiatan membutuhkan persiapan, koordinasi, dan pembagian tugas | Kepedulian, tanggung jawab, dan kebermanfaatan | Mengusulkan agar persiapan dibagi secara jelas dan disepakati bersama |
-| **Anggota A** | Dana yang tersedia perlu disesuaikan dengan kebutuhan kegiatan | Efisiensi dan penggunaan dana secara bijak | Mengusulkan menu sederhana agar biaya tidak terlalu besar |
-| **Anggota B** | Makanan yang dibagikan perlu praktis dan mudah disiapkan | Kepedulian terhadap kenyamanan penerima bantuan | Mengutamakan makanan yang mudah dikemas dan dibagikan |
-| **Anggota C** | Persiapan membutuhkan tenaga dan waktu dari seluruh anggota | Kerja sama dan pemerataan tanggung jawab | Mengusulkan pembagian tugas sesuai kemampuan masing-masing |
-| **Anggota D** | Pelaksanaan membutuhkan koordinasi agar tidak terjadi pekerjaan yang tumpang tindih | Keteraturan dan kelancaran kegiatan | Mengusulkan pembagian tugas dan jadwal yang jelas |
+| **Saya (koordinator)** | Dana terbatas dari donasi; kegiatan perlu bisa dijalankan sekitar 20 orang | Bantuan tepat guna dan semua anggota terlibat | Keputusan diambil dari diskusi bersama, bukan dari usulan saya |
+| **Anggota 1** | Sembako berisi beras, minyak, dan kebutuhan pokok lain | Bantuan yang lebih bermanfaat bagi penerima | Berbagi sembako |
+| **Anggota 2** | Sembako butuh kantong atau wadah; dengan dana terbatas, jumlah paket akan sedikit | Bantuan menjangkau lebih banyak orang | Mempertanyakan sembako |
+| **Anggota 3** | Makanan perlu dipikirkan siapa yang memasak dan menyiapkan lauk, tetapi lebih praktis dibagikan langsung | Kepraktisan dan kerja bersama | Berbagi makanan, dengan tugas dibagi: nasi, lauk, plastik |
+| **Anggota lain** | Ikut berdiskusi dan siap mengambil bagian penyiapan | Kegiatan berjalan bersama | Mengikuti hasil diskusi |
+| **Donatur (lewat media sosial)** | Menyumbang lewat ajakan yang dibagikan | Percaya dana dipakai sesuai tujuan | Tidak ikut diskusi; kepentingannya dijaga lewat penggunaan dana yang jelas |
+| **Penerima (saudara-saudari di jalan)** | Membutuhkan bantuan yang bisa langsung dipakai | — | Tidak hadir dalam diskusi; kebutuhannya dijadikan salah satu frame |
 
-**Common ground:** Seluruh anggota ingin kegiatan berjalan lancar dan memberikan manfaat kepada penerima bantuan. Perbedaan pendapat muncul dalam menentukan cara terbaik untuk mencapai tujuan tersebut, terutama terkait anggaran, jenis makanan, dan pembagian pekerjaan.
+**Common ground:** semua anggota ingin dana donasi sampai ke sebanyak mungkin orang yang membutuhkan, dengan persiapan yang bisa dikerjakan bersama tanpa membebani satu orang.
 
 ---
 
-### 2. Tiga Frames & Enam Options
+### 2. Tiga Frames & Opsi
 
 **Frames yang diuji:**
 
-1. **Manfaat bagi penerima bantuan:** Kegiatan perlu berfokus pada kebutuhan penerima, bukan hanya pada keinginan penyelenggara.
-2. **Efisiensi sumber daya:** Jenis dan jumlah makanan perlu disesuaikan dengan anggaran, waktu, dan tenaga yang tersedia.
-3. **Kerja sama dan tanggung jawab:** Persiapan perlu melibatkan seluruh anggota dengan pembagian pekerjaan yang jelas.
+1. **Jangkauan dana:** dengan dana yang sama, bentuk bantuan mana yang menjangkau lebih banyak penerima?
+2. **Kepraktisan pelaksanaan:** apa yang dibutuhkan agar bantuan benar-benar bisa disiapkan dan dibagikan (wadah, siapa memasak)?
+3. **Gotong royong:** bagaimana sekitar 20 anggota bisa ikut menanggung persiapan tanpa beban menumpuk pada satu orang?
 
-Frame **manfaat bagi penerima bantuan** digunakan sebagai dasar untuk mengarahkan diskusi. Dengan frame ini, kelompok dapat mempertimbangkan apakah pilihan yang dibuat benar-benar sesuai dengan tujuan kegiatan sosial.
+Frame **gotong royong** paling membuka jalan keluar: Anggota 3 mengakui hambatan makanan ("siapa yang masak") sekaligus menjawabnya dengan usulan pembagian tugas, sehingga hambatan itu berubah dari alasan menolak menjadi pertanyaan siapa menyiapkan apa.
 
-**Options yang dipertimbangkan:**
+**Opsi yang muncul selama deliberasi:**
 
-| No | Opsi | Pertimbangan | Hasil |
+| No | Opsi | Asal | Hasil |
 | :--- | :--- | :--- | :--- |
-| 1 | Menyediakan makanan dengan menu yang beragam | Memberikan variasi kepada penerima bantuan | Tidak dipilih |
-| 2 | Menyediakan menu sederhana dengan jumlah porsi yang disesuaikan | Menjaga biaya tetap terkendali | Dipilih |
-| 3 | Mengurangi jumlah makanan agar persiapan lebih mudah | Mengurangi beban persiapan | Tidak dipilih |
-| 4 | Membagi tugas berdasarkan kemampuan anggota | Membuat pekerjaan lebih terarah | Dipilih |
-| 5 | Mengerjakan seluruh persiapan secara bersama-sama | Meningkatkan kebersamaan | Tidak dipilih sepenuhnya |
-| 6 | Membagi tugas utama tetapi tetap membuka kesempatan untuk saling membantu | Menjaga tanggung jawab dan kerja sama | Dipilih |
+| 1 | Berbagi sembako | Usulan Anggota 1 | Tidak dipilih: wadah belum jelas dan dana hanya cukup untuk sedikit kantong |
+| 2 | Berbagi makanan siap saji | Usulan Anggota 3 | Dipilih, dengan syarat opsi 4 |
+| 3 | Makanan dimasak oleh satu atau beberapa orang saja | Turunan dari pertanyaan "siapa yang masak" | Tidak dipilih: beban menumpuk |
+| 4 | Penyiapan makanan dibagi per bagian: nasi, lauk, plastik/wadah, dan kebutuhan lain dipegang orang berbeda | Usulan Anggota 3, disepakati bersama | **Dipilih** |
+| 5 | Dana dikumpulkan bersama lewat donasi yang dibagikan di media sosial | Kesepakatan komunitas | **Dipilih** |
 
 ---
 
 ### 3. Deliberation Evidence
 
-**Perbedaan pendapat mengenai jenis makanan dan anggaran.**
+**Kutipan diskusi:**
 
-Dalam diskusi, terdapat perbedaan pertimbangan mengenai jenis makanan yang akan disiapkan. Salah satu anggota menginginkan makanan yang lebih bervariasi, sedangkan anggota lainnya mempertimbangkan keterbatasan anggaran dan kemudahan persiapan.
+* **Anggota 1:** *"Menurutku mending sembako aja deh, soalnya bisa lebih bermanfaat buat saudara-saudara yang menerima. Isinya bisa beras, minyak, atau kebutuhan pokok lainnya."*
+* **Anggota 2:** *"Kalau sembako, nanti kita mau masukinnya ke apa ya? Harus nyiapin kantong atau wadah juga. Terus kalau dananya terbatas, kayaknya jumlah paket yang bisa kita kasih juga bakal sedikit."*
+* **Anggota 3:** *"Kalau makanan gimana? Memang harus dipikirin siapa yang masak dan nyiapin lauknya, tapi menurutku lebih praktis buat dibagikan langsung. Kita bisa bagi tugas aja, ada yang nyiapin nasi, lauk, sama plastiknya."*
 
-Saya mencoba mengarahkan pembahasan kembali pada tujuan utama kegiatan, yaitu memberikan bantuan yang bermanfaat. Dari pertimbangan tersebut, kelompok dapat membandingkan beberapa pilihan, seperti menyediakan menu yang lebih beragam atau memilih menu sederhana dengan jumlah porsi yang disesuaikan. Pilihan kedua dinilai lebih realistis karena tetap memperhatikan kebutuhan penerima bantuan tanpa membebani persiapan secara berlebihan.
+**Dinamika yang terjadi:**
 
-**Perbedaan pendapat mengenai pembagian tugas.**
+* **Usulan sembako diuji.** Anggota 1 mengusulkan sembako karena dinilai lebih bermanfaat. Anggota 2 tidak menolak tujuannya, tetapi menguji kelayakannya: wadah harus disiapkan, dan dana terbatas berarti paket yang bisa diberikan sedikit.
+* **Hambatan makanan diakui, lalu dijawab.** Anggota 3 mengusulkan makanan sambil mengakui hambatannya sendiri ("harus dipikirin siapa yang masak"), lalu langsung menawarkan jalan keluar: tugas dibagi per bagian.
+* **Fasilitasi saya.** Sebagai koordinator, saya tidak memaksakan salah satu posisi. Setelah diskusi panjang, usulan pembagian dari Anggota 3 saya tindak lanjuti dengan membagi siapa menyiapkan dan membawa nasi, lauk, plastik/wadah, dan kebutuhan lain.
 
-Selain menentukan jenis makanan, kelompok juga membahas pembagian tanggung jawab. Ada pertimbangan agar seluruh anggota mengerjakan persiapan bersama-sama, tetapi cara tersebut berpotensi membuat tanggung jawab setiap orang menjadi kurang jelas.
-
-Sebagai alternatif, kelompok mempertimbangkan pembagian tugas berdasarkan kemampuan masing-masing anggota. Akhirnya, pendekatan yang digunakan adalah setiap anggota memiliki tanggung jawab utama, tetapi tetap dapat membantu anggota lain apabila terdapat kesulitan.
-
-**Penyesuaian keputusan.**
-
-Dari proses diskusi, keputusan tidak hanya berfokus pada pendapat awal, tetapi juga mempertimbangkan masukan anggota lainnya. Rencana yang semula dapat dibuat terlalu beragam disesuaikan menjadi lebih sederhana. Pembagian pekerjaan juga diarahkan agar setiap anggota memiliki tanggung jawab yang jelas tanpa menghilangkan semangat kerja sama.
+**Titik perubahan:** keputusan bergeser dari dua posisi yang saling bertahan (sembako vs makanan) menjadi satu rencana yang menjawab keberatan kedua pihak: masalah wadah dan jumlah paket dari Anggota 2 tidak berlaku untuk makanan, dan masalah "siapa yang masak" terjawab lewat pembagian tugas usulan Anggota 3.
 
 ---
 
 ### 4. Sufficient Agreement, Dissent & Safeguard
 
-**Rancangan kesepakatan akhir:**
+**Kesepakatan akhir:**
 
 | Aspek | Kesepakatan |
 | :--- | :--- |
-| Jenis bantuan | Menyediakan makanan yang layak, praktis, dan sesuai anggaran |
-| Jumlah makanan | Menyesuaikan jumlah porsi dengan kebutuhan dan kemampuan kelompok |
-| Persiapan | Membagi pekerjaan berdasarkan tanggung jawab masing-masing |
-| Koordinasi | Menyampaikan perkembangan persiapan melalui grup komunikasi |
-| Pelaksanaan | Anggota saling membantu apabila terdapat kendala |
+| Bentuk bantuan | Makanan siap saji, sekitar 20 porsi |
+| Penerima | Saudara-saudari yang membutuhkan di jalan |
+| Dana | Donasi yang dikumpulkan bersama lewat media sosial |
+| Penyiapan | Nasi, lauk, plastik/wadah, dan kebutuhan lain dibagi ke anggota berbeda untuk disiapkan dan dibawa |
+| Koordinasi | Saya sebagai koordinator memantau kesiapan tiap bagian |
 
-**Perbedaan pendapat yang tetap diperhatikan:**
-
-Tidak semua usulan dapat diterapkan secara bersamaan. Keinginan untuk menyediakan menu yang lebih beragam perlu disesuaikan dengan keterbatasan anggaran. Begitu juga dengan usulan untuk mengerjakan seluruh persiapan bersama-sama yang perlu disesuaikan agar setiap anggota tetap memiliki tanggung jawab utama.
-
-Perbedaan tersebut tidak perlu dianggap sebagai hambatan, tetapi menjadi bahan pertimbangan dalam menentukan keputusan yang lebih realistis.
+**Dissent:** setelah diskusi panjang, seluruh anggota menyatakan sepakat. Anggota 1 tidak dipaksa mengalah; usulan sembakonya ditimbang terbuka dan diterima tidak dipilih karena masalah wadah dan jumlah paket yang diangkat Anggota 2, bukan karena kalah suara.
 
 **Safeguards:**
 
-1. Setiap anggota dapat menyampaikan kendala dan pendapat selama persiapan.
-2. Pembagian tugas perlu mempertimbangkan kemampuan dan ketersediaan waktu anggota.
-3. Anggota lain dapat membantu apabila terdapat pekerjaan yang belum terselesaikan.
-4. Perubahan rencana harus dikomunikasikan kepada seluruh anggota.
-5. Penggunaan dana dan kebutuhan kegiatan perlu tetap mengikuti kesepakatan bersama.
+1. Setiap bagian penyiapan punya penanggung jawab, sehingga tidak ada bagian yang tertinggal dan tidak ada satu orang yang memasak semuanya.
+2. Dana dipakai untuk bentuk bantuan yang menjangkau penerima paling banyak, sesuai tujuan donasi.
+3. Anggota yang bagiannya sudah siap membantu bagian lain saat pelaksanaan.
 
 ---
 
 ### 5. Collective Action & Review
 
-Setelah rencana kegiatan disepakati, setiap anggota menjalankan tanggung jawab sesuai pembagian yang telah dibuat. Koordinasi tetap dilakukan agar perkembangan persiapan dapat diketahui bersama dan kendala dapat segera dibahas.
-
-**Collective action:**
-
-- Menentukan kebutuhan makanan dan menyesuaikannya dengan anggaran.
-- Membagi tanggung jawab persiapan kepada setiap anggota.
-- Melakukan koordinasi mengenai perkembangan pekerjaan.
-- Saling membantu apabila terdapat anggota yang mengalami kesulitan.
-- Melaksanakan kegiatan berbagi makanan sesuai rencana.
-- Melakukan evaluasi setelah kegiatan selesai.
-
-**Review:**
-
-Evaluasi dilakukan dengan memperhatikan kesesuaian persiapan dengan rencana, pembagian tanggung jawab, dan komunikasi selama kegiatan. Dari proses ini, saya memahami bahwa keberhasilan kegiatan sosial tidak hanya ditentukan oleh bantuan yang diberikan, tetapi juga oleh proses kerja sama dan komunikasi di antara orang-orang yang terlibat.
-
----
+* **Pelaksanaan (Maret 2026):** kegiatan berjalan sesuai rencana; sekitar 20 porsi makanan dibagikan kepada saudara-saudari di jalan.
+* **Kendala:** beberapa anggota datang terlambat sehingga pembagian dimulai cukup lama dari rencana. Anggota yang sudah hadir saling membantu menyiapkan makanan sambil menunggu.
+* **Review setelah kegiatan:** masukan dari anggota adalah komunikasi perlu lebih baik dan semua perlu lebih cepat bergerak agar kegiatan berikutnya berjalan lebih lancar.
+:::
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 | :--- | :--- |
-| **Person & Character** | Pihak yang terlibat memiliki pertimbangan berbeda mengenai anggaran, jenis bantuan, dan pembagian pekerjaan. Setiap sudut pandang perlu dipahami agar keputusan tidak hanya mengikuti satu pendapat. |
-| **Objective & State** | Tujuan bersama adalah melaksanakan kegiatan sosial yang bermanfaat dengan mempertimbangkan keterbatasan biaya, waktu, dan tenaga. |
-| **Repertoire & Language** | Tiga frame digunakan untuk melihat kegiatan dari sisi manfaat penerima, efisiensi sumber daya, serta kerja sama. Enam alternatif dipertimbangkan sebelum menentukan pendekatan yang paling realistis. |
-| **Response & Adaptation** | Rencana disesuaikan dengan pertimbangan mengenai anggaran dan pembagian pekerjaan. Pendekatan yang digunakan tidak hanya berfokus pada pembagian tugas, tetapi juga pada bantuan antarangggota. |
-| **Agreement & Action** | Kesepakatan diterjemahkan menjadi rencana persiapan, pembagian tanggung jawab, koordinasi, dan pelaksanaan kegiatan. |
-| **Relationship Outcome** | Diskusi memberikan ruang bagi anggota untuk menyampaikan pertimbangan masing-masing. Hal ini penting untuk menjaga kerja sama dan rasa tanggung jawab bersama. |
+| **Person & character** | Sekitar 20 anggota dipetakan menurut posisi dan keberatannya, ditambah donatur dan penerima yang tidak hadir; saya menyadari posisi koordinator memberi kuasa informal sehingga keputusan perlu lahir dari diskusi. |
+| **Objective & state** | Dua objective dijaga bersamaan: jangkauan dana yang maksimal dan persiapan yang bisa dikerjakan bersama. |
+| **Repertoire & language** | Tiga frame diuji; kutipan menunjukkan bagaimana usulan diuji dengan pertanyaan kelayakan (Anggota 2) dan hambatan diubah menjadi pembagian tugas (Anggota 3). |
+| **Response & adaptation** | Pertanyaan Anggota 2 tentang wadah dan jumlah paket menggeser diskusi dari sembako; usulan Anggota 3 menjawab hambatan makanan. Sebagai koordinator, saya mengikuti arah diskusi itu dan menerjemahkannya menjadi pembagian tugas, bukan mempertahankan preferensi sendiri. |
+| **Agreement/action** | Bentuk bantuan, porsi, sumber dana, pembagian penyiapan, dan pelaksanaan Maret 2026 terdokumentasi, termasuk kendala keterlambatan. |
+| **Relationship outcome** | Anggota 1 menerima keputusan karena usulannya ditimbang terbuka, dan saat pelaksanaan anggota yang hadir lebih dulu membantu tanpa menyalahkan yang terlambat. |
 
 ## Penggunaan AI
 
-AI digunakan untuk membantu menyusun catatan kegiatan ke dalam struktur portofolio Week 12, mengelompokkan informasi berdasarkan community person map, frames, options, deliberation, dan collective action, serta memeriksa kelengkapan elemen rubrik. AI berperan sebagai alat bantu penulisan dan penyusunan, bukan sebagai pengganti pengalaman maupun bukti kegiatan.
+AI digunakan setelah kegiatan untuk menyusun cerita saya ke format portofolio dan mengelompokkan posisi anggota. Opsi, keberatan, keputusan, dan kendala berasal dari kegiatan komunitas; AI tidak menambahkan keberatan atau penolakan yang tidak terjadi.
 
 ## Feedback dan tindak lanjut
 
-**Pembelajaran:** Saya memahami bahwa kegiatan sosial membutuhkan komunikasi yang baik karena setiap anggota dapat memiliki pertimbangan yang berbeda. Kesamaan tujuan tidak selalu berarti semua orang memiliki cara pandang yang sama mengenai pelaksanaannya.
-
-**Adaptation:** Dalam kegiatan berikutnya, saya perlu memberikan ruang diskusi sejak awal, mempertimbangkan kemampuan setiap anggota, dan memastikan pembagian tanggung jawab dipahami bersama.
-
-**Next practice:** Saya akan berusaha memetakan kebutuhan, sumber daya, kemungkinan kendala, dan tanggung jawab setiap anggota sebelum kegiatan dimulai agar keputusan yang diambil lebih realistis dan dapat dilaksanakan bersama.
+* **Feedback yang diterima:** anggota berharap komunikasi lebih baik dan semua lebih cepat bergerak agar kegiatan berjalan lebih lancar.
+* **Adaptation/replay:** keterlambatan beberapa anggota membuat pembagian dimulai lebih lama; anggota yang hadir menutupnya dengan membantu penyiapan.
+* **Next practice:** (1) tetapkan jam kumpul yang jelas dan minta konfirmasi kehadiran sehari sebelumnya; (2) catat penanggung jawab tiap bagian beserta jam penyerahannya; (3) catat poin keberatan dan keputusan di grup saat diskusi berlangsung agar proses deliberasi terdokumentasi.
 
 ## Self-assessment
 
 | Dimensi | Skor 1-4 | Evidence singkat |
 | :--- | :---: | :--- |
-| **Person & Character** | 4 | Mempertimbangkan perbedaan kepentingan dan sudut pandang pihak yang terlibat dalam kegiatan sosial. |
-| **Objective & State** | 4 | Mengidentifikasi tujuan kegiatan serta keterbatasan anggaran, waktu, dan tenaga. |
-| **Repertoire, Language & AI** | 4 | Menggunakan tiga frame dan enam opsi untuk membandingkan alternatif keputusan. |
-| **Response & Adaptation** | 4 | Menyesuaikan rencana berdasarkan pertimbangan sumber daya dan pembagian tanggung jawab. |
-| **Agreement, Action & Relationship** | 4 | Menyusun kesepakatan, safeguards, pembagian tugas, dan collective action. |
+| **Person & Character** | 4 | Anggota 1, 2, dan 3 dipetakan dengan kutipan posisinya, termasuk donatur, penerima, dan kuasa informal saya sebagai koordinator. |
+| **Objective & State** | 4 | Fact, story/value, dan position dipisahkan; jangkauan dana dan kepraktisan dikelola bersamaan. |
+| **Repertoire, Language & AI** | 4 | Tiga frame, lima opsi, dan reframing keberatan menjadi pertanyaan pembagian tugas; AI dibatasi pada penyusunan. |
+| **Response & Adaptation** | 4 | Kutipan Anggota 2 dan 3 menunjukkan keberatan yang mengubah rencana menjadi makanan dengan penyiapan per bagian. |
+| **Agreement, Action & Relationship** | 4 | Kesepakatan, safeguard, pelaksanaan 20 porsi, kendala keterlambatan, dan review tercatat. |
 
-**Total: 20/20 - Target penilaian mandiri.**
+**Total: 20/20 - Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
