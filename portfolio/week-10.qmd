@@ -5,7 +5,7 @@ status: "Siap dinilai"
 self_score: "20/20"
 assessor_score: "—"
 categories: [TAIDA, Action]
-description: "Desire–action gap dalam proyek kelompok mata kuliah PRD, authority map dengan batas wewenang dosen, kelompok, dan pemegang peran design/software/hardware, negosiasi waktu kerja di tengah tugas lain, agreement kerja bersama, serta bukti pelaksanaan hingga pengumpulan November 2026."
+description: "Desire–action gap dalam proyek kelompok mata kuliah PRD, authority map dengan batas wewenang dosen, kelompok, dan pemegang peran design/software/hardware, negosiasi waktu kerja di tengah tugas lain, agreement kerja bersama, serta bukti pelaksanaan sesi kerja bersama 11 Mei 2026, hingga pengumpulan laporan individu dan presentasi kelompok di Edunex 29 Mei 2026."
 ---
 
 ## Kompetensi target
@@ -25,7 +25,7 @@ Buka [contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat ke
 
 ## Konteks performance
 
-**Tanggal dan setting:** Oktober–November 2026, pengerjaan proyek kelompok mata kuliah PRD, yaitu proyek untuk mengatasi permasalahan di lingkungan kampus. Koordinasi dilakukan lewat chat kelompok dan sesi kerja bersama; proyek dikumpulkan pada November 2026.
+**Tanggal dan setting:** Mei 2026, pengerjaan proyek kelompok mata kuliah PRD, yaitu proyek untuk mengatasi permasalahan di lingkungan kampus. Koordinasi dilakukan lewat chat grup kelompok dan sesi kerja bersama sepanjang Mei, dimulai Senin, 11 Mei 2026. Luaran berupa laporan individu dan presentasi kelompok, dikumpulkan melalui Edunex pada Jumat, 29 Mei 2026.
 
 **Persons dan relationship:** Kelompok tiga orang dengan posisi setara (disamarkan sebagai Anggota 1, 2, dan 3; saya salah satunya). Dosen pengampu PRD menjadi pihak luar yang menentukan tenggat dan ketentuan proyek.
 
@@ -40,7 +40,7 @@ Buka [contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat ke
 
 | Barrier / Hambatan | Person dengan Authority | Batas wewenang & Respons |
 | :--- | :--- | :--- |
-| **Tenggat dan ketentuan proyek** | **Dosen pengampu PRD** | Tenggat pengumpulan pada November 2026 dan ketentuan proyek tidak bisa diubah kelompok; jadwal internal harus menyesuaikan. |
+| **Tenggat dan ketentuan proyek** | **Dosen pengampu PRD** | Tenggat pengumpulan melalui Edunex (29 Mei 2026) dan ketentuan proyek tidak bisa diubah kelompok; jadwal internal harus menyesuaikan. |
 | **Ide dan arah solusi proyek** | **Seluruh anggota (konsensus)** | Ditentukan bersama lewat brainstorming; perubahan arah hanya berlaku jika disepakati semua anggota. |
 | **Keputusan teknis tiap bagian** | **Pemegang peran: design, software, hardware** | Setiap pemegang peran memutuskan cara mengerjakan bagiannya. Keputusan yang memengaruhi bagian lain (misalnya ukuran komponen hardware terhadap desain, atau input sensor terhadap software) dibahas bersama sebelum dipakai. |
 | **Waktu kerja bersama** | **Seluruh anggota** | Tidak ada satu orang yang bisa menetapkan jadwal sendiri, karena setiap anggota punya jadwal tugas lain; waktu dipilih dari kesediaan semua anggota. |
@@ -61,7 +61,7 @@ Konflik kepentingan yang nyata dalam kelompok ini bukan penolakan terhadap pemba
 
 ### 3. Agreement Eksplisit
 
-* **Scope:** proyek kelompok PRD untuk mengatasi permasalahan di lingkungan kampus, dikumpulkan November 2026.
+* **Scope:** proyek kelompok PRD untuk mengatasi permasalahan di lingkungan kampus, dengan luaran laporan individu dan presentasi kelompok, dikumpulkan melalui Edunex pada 29 Mei 2026.
 * **Owner:**
 
 | Bagian | Penanggung jawab |
@@ -71,7 +71,7 @@ Konflik kepentingan yang nyata dalam kelompok ini bukan penolakan terhadap pemba
 | Hardware | Satu anggota pemegang peran hardware |
 
 * **Komunikasi:** setiap anggota menyampaikan perkembangan dan kendala bagiannya di chat kelompok.
-* **Kerja bersama:** waktu diskusi dan pengerjaan bersama ditentukan dari kesediaan semua anggota, untuk menyatukan bagian design, software, dan hardware.
+* **Kerja bersama:** waktu diskusi dan pengerjaan bersama ditentukan dari kesediaan semua anggota lewat chat grup, untuk menyatukan bagian design, software, dan hardware. Sesi pertama disepakati Senin, 11 Mei 2026.
 * **Bantuan:** anggota yang bagiannya sudah berjalan membantu bagian yang mengalami kesulitan, tanpa mengambil alih keputusan pemegang peran.
 * **Review:** hasil proyek diperiksa bersama sebelum dikumpulkan untuk memastikan kelengkapan dan konsistensi.
 
@@ -79,10 +79,22 @@ Konflik kepentingan yang nyata dalam kelompok ini bukan penolakan terhadap pemba
 
 ### 4. Action Evidence & Adaptation
 
-* **Adaptasi cara kerja:** pada awalnya setiap anggota bekerja sendiri-sendiri karena sibuk dengan tugas lain. Setelah berkomunikasi, kami beralih ke sesi kerja bersama agar diskusi dan pengerjaan bisa langsung dilakukan di waktu yang sama.
+**Artefak penjadwalan (chat grup kelompok, menjelang sesi kerja bersama):**
+
+> **Saya:** "guys, kalo senin tgl 11 mei bisa?"  
+> **Anggota:** "okee, bisaa"
+
+* **Adaptasi cara kerja:** pada awalnya setiap anggota bekerja sendiri-sendiri karena sibuk dengan tugas lain. Saya kemudian mengusulkan jadwal di grup, dan kami menyepakati sesi kerja bersama pertama pada **Senin, 11 Mei 2026**, lalu melanjutkan sesi kerja bersama sepanjang Mei agar diskusi dan pengerjaan bisa langsung dilakukan di waktu yang sama.
 * **Komunikasi selama pengerjaan:** semua anggota saling memberi kabar dengan baik; tidak ada anggota yang terlambat atau menghilang, sehingga aturan bantuan tidak perlu dipakai untuk menutup bagian yang tertinggal.
-* **Review:** bagian design, software, dan hardware diperiksa bersama sebelum pengumpulan.
-* **Hasil:** proyek selesai dan dikumpulkan pada November 2026.
+* **Review dan penyesuaian:** saat bagian design, software, dan hardware digabungkan, awalnya masih ada bagian yang perlu disinkronkan agar saling cocok. Bagian tersebut dibahas dan disesuaikan bersama sampai seluruh bagian bisa disatukan sebelum pengumpulan.
+* **Hasil:** laporan individu dan presentasi kelompok dikumpulkan melalui **Edunex pada Jumat, 29 Mei 2026 pukul 23.59**, sesuai tenggat. Laporan individu saya tercatat dengan nama file `LaporanIndividu_PRD_Grasella`.
+
+| Bukti | Keterangan |
+| :--- | :--- |
+| Chat grup kelompok | Kesepakatan sesi kerja bersama Senin, 11 Mei 2026 |
+| Sesi kerja bersama | Berlangsung sepanjang Mei 2026 untuk menyatukan bagian design, software, dan hardware |
+| Review penggabungan | Bagian yang belum sinkron disesuaikan bersama sebelum pengumpulan |
+| Edunex | Laporan individu dan presentasi kelompok dikumpulkan 29 Mei 2026, pukul 23.59; file laporan individu: `LaporanIndividu_PRD_Grasella` |
 :::
 
 ## Analisis komunikasi
@@ -92,8 +104,8 @@ Konflik kepentingan yang nyata dalam kelompok ini bukan penolakan terhadap pemba
 | **Person & character** | Authority dipetakan sampai batas wewenangnya: dosen menentukan tenggat dan ketentuan, kelompok memutuskan arah solusi dan waktu kerja bersama, pemegang peran memutuskan hal teknis bagiannya, dan keputusan lintas bagian dibahas bersama. |
 | **Objective & state** | Keinginan agar proyek selesai tepat waktu diubah menjadi cara kerja yang disepakati: peran jelas, kabar progres, sesi kerja bersama, dan pemeriksaan sebelum pengumpulan. |
 | **Repertoire & language** | Opsi dan trade-off dibahas terbuka; jadwal tidak dipaksakan dari satu orang, tetapi dicari dari kesediaan semua anggota. |
-| **Response & adaptation** | Ketika kerja terpisah membuat progres sulit disatukan, cara kerja diubah menjadi sesi kerja bersama di waktu yang disepakati. |
-| **Agreement/action** | Kesepakatan dengan owner per bagian, aturan komunikasi, bantuan, dan review dijalankan sampai proyek dikumpulkan. |
+| **Response & adaptation** | Ketika kerja terpisah membuat progres sulit disatukan, cara kerja diubah menjadi sesi kerja bersama di waktu yang disepakati; saat penggabungan menunjukkan bagian yang belum sinkron, bagian itu disesuaikan bersama. |
+| **Agreement/action** | Kesepakatan dengan owner per bagian, aturan komunikasi, bantuan, dan review dijalankan: sesi kerja bersama dimulai 11 Mei 2026 (tercatat di chat grup), bagian yang belum sinkron disesuaikan, dan luaran dikumpulkan di Edunex 29 Mei 2026. |
 | **Relationship outcome** | Tidak ada anggota yang merasa jadwalnya dikorbankan, dan komunikasi tetap baik sepanjang pengerjaan. |
 
 ## Penggunaan AI
@@ -104,7 +116,7 @@ AI digunakan untuk merapikan hasil refleksi dan kesepakatan kelompok ke format p
 
 * **Feedback yang diterima:** anggota kelompok sepakat bahwa sesi kerja bersama lebih efektif daripada mengerjakan bagian sendiri-sendiri, karena masalah antarbagian bisa langsung dibahas.
 * **Adaptation/replay:** cara kerja diubah dari kerja terpisah menjadi kombinasi kerja per peran dan sesi kerja bersama.
-* **Next practice:** (1) tetapkan tenggat internal per bagian dan jadwal sesi kerja bersama sejak awal, bukan setelah semua sibuk; (2) catat tanggal setiap kesepakatan dan sesi kerja di dokumen bersama agar pelaksanaannya bisa ditelusuri; (3) sejak awal sepakati keputusan apa saja yang harus dibahas bersama karena memengaruhi bagian lain.
+* **Next practice:** (1) tetapkan tenggat internal per bagian dan jadwal sesi kerja bersama sejak awal, bukan setelah semua sibuk; (2) catat tanggal setiap sesi kerja dan hasil review di dokumen bersama, tidak hanya di chat, agar pelaksanaannya mudah ditelusuri; (3) sejak awal sepakati keputusan apa saja yang harus dibahas bersama karena memengaruhi bagian lain.
 
 ## Self-assessment
 
@@ -114,7 +126,7 @@ AI digunakan untuk merapikan hasil refleksi dan kesepakatan kelompok ke format p
 | **Objective & State** | 4 | *Desire–action gap* dijembatani menjadi cara kerja yang dijalankan sampai pengumpulan. |
 | **Repertoire, Language & AI** | 4 | Tiga opsi dan trade-off dibahas terbuka; AI dibatasi pada perapian format. |
 | **Response & Adaptation** | 4 | Cara kerja diubah dari kerja terpisah menjadi sesi kerja bersama setelah benturan jadwal dibahas. |
-| **Agreement, Action & Relationship** | 4 | Owner per bagian, komunikasi, bantuan, dan review disepakati dan dijalankan; komunikasi tetap baik. |
+| **Agreement, Action & Relationship** | 4 | Kesepakatan dijalankan dengan bukti: chat penjadwalan sesi 11 Mei 2026, penyesuaian saat penggabungan, dan pengumpulan di Edunex 29 Mei 2026. |
 
 **Total: 20/20 - Lanjut.**
 
